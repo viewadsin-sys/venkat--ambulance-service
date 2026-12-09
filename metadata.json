@@ -1,0 +1,6 @@
+{
+  "name": "Venkat Ambulance Service Nellore",
+  "description": "24/7 Ambulance Transportation and Freezer Box Services in Nellore and across Andhra Pradesh. Call 6304935877.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

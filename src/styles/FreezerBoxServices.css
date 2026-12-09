@@ -1,0 +1,13 @@
+/* Custom styles for Freezer Box Services Landing Page */
+.freezer-services-hero {
+  background: linear-gradient(135deg, #142B49 0%, #163255 100%);
+}
+
+.freezer-service-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.freezer-service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(20, 43, 73, 0.12);
+}

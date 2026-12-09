@@ -1,0 +1,64 @@
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { Header } from './components/Header';
+import { Footer } from './components/Footer';
+import { MobileBookingBar } from './components/MobileBookingBar';
+import { FloatingWhatsApp } from './components/FloatingWhatsApp';
+import { Home } from './pages/Home';
+import { AboutUs } from './pages/AboutUs';
+import { AmbulanceServices } from './pages/AmbulanceServices';
+import { Contact } from './pages/Contact';
+import { OmniAmbulance } from './pages/OmniAmbulance';
+import { EecoAmbulance } from './pages/EecoAmbulance';
+import { ForceTempoAmbulance } from './pages/ForceTempoAmbulance';
+import { FreezerBoxAmbulance } from './pages/FreezerBoxAmbulance';
+import { FreezerBoxServices } from './pages/FreezerBoxServices';
+import { Locations } from './pages/Locations';
+import { AmbulanceAndhraPradesh } from './pages/AmbulanceAndhraPradesh';
+import { CityAmbulance } from './pages/CityAmbulance';
+import { citiesData } from './data/cities';
+import { IntercityRoutePage } from './pages/routes/IntercityRoutePage';
+
+export default function App() {
+  return (
+    <Router>
+      <div className="flex flex-col min-h-screen">
+        <Header />
+        <main className="flex-grow">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about-us/" element={<AboutUs />} />
+            <Route path="/ambulance-services/" element={<AmbulanceServices />} />
+            <Route path="/contact-us/" element={<Contact />} />
+            
+            {/* Dedicated Service Landing Pages */}
+            <Route path="/omni-ambulance-service-nellore/" element={<OmniAmbulance />} />
+            <Route path="/eeco-ambulance-service-nellore/" element={<EecoAmbulance />} />
+            <Route path="/force-tempo-ambulance-service-nellore/" element={<ForceTempoAmbulance />} />
+            <Route path="/freezer-box-ambulance-service-nellore/" element={<FreezerBoxAmbulance />} />
+            <Route path="/freezer-box-services-nellore/" element={<FreezerBoxServices />} />
+
+            {/* Locations Directory, City Pages & Intercity Route Pages */}
+            <Route path="/ambulance-service-locations/" element={<Locations />} />
+            <Route path="/ambulance-service-andhra-pradesh/" element={<AmbulanceAndhraPradesh />} />
+            {citiesData.map((city) => (
+              <Route
+                key={city.slug}
+                path={`/ambulance-service-in-${city.slug}/`}
+                element={<CityAmbulance city={city} />}
+              />
+            ))}
+            {/* Intercity route pages use single-segment URLs (/ambulance-from-nellore-to-tirupati/),
+                so they must be matched by a catch-all: React Router only allows :params and *
+                to occupy a whole path segment. */}
+            <Route path="*" element={<IntercityRoutePage />} />
+
+          </Routes>
+        </main>
+        <Footer />
+        <MobileBookingBar />
+        <FloatingWhatsApp />
+      </div>
+    </Router>
+  );
+}

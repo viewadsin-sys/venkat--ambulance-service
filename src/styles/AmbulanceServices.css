@@ -1,0 +1,13 @@
+/* Custom styles for Ambulance Services Directory Page */
+.ambulance-services-hero {
+  background: linear-gradient(135deg, #142B49 0%, #1a385d 100%);
+}
+
+.ambulance-service-card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ambulance-service-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(20, 43, 73, 0.12);
+}
