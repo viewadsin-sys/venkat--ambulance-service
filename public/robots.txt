@@ -1,0 +1,7 @@
+# robots.txt for Venkat Ambulance Service, Nellore
+# Static site: there are no admin, API or search-result URLs to exclude.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://venkatambulanceservicenellore.com/sitemap.xml

@@ -192,7 +192,11 @@ unknown paths. Otherwise refreshing a page like
   built from the current origin, so canonicals follow whichever domain serves the
   site.
 - Route pages include `Service` JSON-LD structured data.
-- No `sitemap.xml` or `robots.txt` is included yet.
+- `public/sitemap.xml` lists all 40 published URLs and `public/robots.txt` points
+to it. Both are written against `https://venkatambulanceservicenellore.com`, so if
+the site is ever served from a different domain, update the `loc` values and the
+`Sitemap:` line. When adding a city or route to the data files, add its URL to the
+sitemap too.
 - Copy avoids invented prices, distances, travel times and vehicle availability
   claims; bookings are always "subject to confirmation".
 
