@@ -172,7 +172,9 @@ unknown paths. Otherwise refreshing a page like
 
 - **Netlify / Cloudflare Pages** — already handled: `public/_redirects` contains
   `/*  /index.html  200`, and Vite copies it into `dist/`.
-- **Vercel** — add a rewrite of `/(.*)` to `/index.html`.
+- **Vercel** — handled: `vercel.json` rewrites every unknown path to
+  `/index.html`. Static files (JS, CSS, `/gallery/*.jpeg`) are still served
+directly, because Vercel checks the filesystem before it applies a rewrite.
 - **GitHub Pages** — needs a copy of `dist/index.html` as `404.html`, or a
   SPA-friendly host.
 - **cPanel / shared hosting** — add a `.htaccess` fallback:
