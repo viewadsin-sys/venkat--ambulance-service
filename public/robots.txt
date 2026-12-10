@@ -4,4 +4,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://venkyambulanceservicesnellore.com/sitemap.xml
+Sitemap: https://venkat-ambulance-service.vercel.app/sitemap.xml

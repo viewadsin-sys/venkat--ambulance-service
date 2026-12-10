@@ -191,9 +191,9 @@ directly, because Vercel checks the filesystem before it applies a rewrite.
   site.
 - Route pages include `Service` JSON-LD structured data.
 - `public/sitemap.xml` lists all 40 published URLs and `public/robots.txt` points
-to it. Both are written against `https://venkyambulanceservicesnellore.com`, so if
-the site is ever served from a different domain, update the `loc` values and the
-`Sitemap:` line. When adding a city or route to the data files, add its URL to the
+to it. Both are written against `https://venkat-ambulance-service.vercel.app`, the
+address the site is live on today. If the site moves to a custom domain, update
+the `loc` values and the `Sitemap:` line. When adding a city or route to the data files, add its URL to the
 sitemap too.
 - Copy avoids invented prices, distances, travel times and vehicle availability
   claims; bookings are always "subject to confirmation".
