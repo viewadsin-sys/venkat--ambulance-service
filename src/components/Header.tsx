@@ -36,7 +36,7 @@ export const Header: React.FC = () => {
             </div>
             <div>
               <span className="text-lg sm:text-xl font-black tracking-tight block leading-tight">
-                VENKAT <span className="text-[#D92332]">AMBULANCE</span>
+                VENKY <span className="text-[#D92332]">AMBULANCE</span>
               </span>
               <span className="text-[11px] text-gray-300 font-semibold tracking-wider uppercase block">
                 Nellore • Andhra Pradesh
@@ -96,6 +96,10 @@ export const Header: React.FC = () => {
               <MapPin className="w-3.5 h-3.5 text-[#D92332]" /> Locations
             </Link>
 
+            <Link to="/gallery/" className="text-sm font-semibold hover:text-[#D92332] transition py-2">
+              Gallery
+            </Link>
+
             <Link to="/contact-us/" className="text-sm font-semibold hover:text-[#D92332] transition py-2">
               Contact Us
             </Link>
@@ -104,7 +108,7 @@ export const Header: React.FC = () => {
           {/* Right Action Buttons */}
           <div className="hidden lg:flex items-center gap-3 flex-shrink-0">
             <a
-              href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20need%20booking%20assistance."
+              href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20need%20booking%20assistance."
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 bg-[#16834A] hover:bg-[#126b3b] text-white px-4 py-2.5 rounded-xl text-xs font-bold shadow-md transition transform hover:scale-105"
@@ -190,6 +194,13 @@ export const Header: React.FC = () => {
             <MapPin className="w-4 h-4 text-[#D92332]" /> Ambulance Service Locations
           </Link>
           <Link
+            to="/gallery/"
+            onClick={() => setMobileMenuOpen(false)}
+            className="block py-2.5 px-3 rounded-lg text-sm font-semibold hover:bg-white/10 transition"
+          >
+            Gallery
+          </Link>
+          <Link
             to="/contact-us/"
             onClick={() => setMobileMenuOpen(false)}
             className="block py-2.5 px-3 rounded-lg text-sm font-semibold hover:bg-white/10 transition"
@@ -198,7 +209,7 @@ export const Header: React.FC = () => {
           </Link>
           <div className="pt-3 flex flex-col sm:flex-row gap-2.5">
             <a
-              href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20need%20booking%20assistance."
+              href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20need%20booking%20assistance."
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 bg-[#16834A] hover:bg-[#126b3b] text-white py-3 px-4 rounded-xl text-sm font-bold shadow"

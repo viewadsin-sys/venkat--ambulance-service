@@ -4,10 +4,10 @@ import { CTASection } from '../components/CTASection';
 import { EnquiryForm } from '../components/EnquiryForm';
 export const About: React.FC = () => {
   useEffect(() => {
-    document.title = "About Venkat Ambulance Service | Nellore, Andhra Pradesh";
+    document.title = "About Venky Ambulance Services | Nellore, Andhra Pradesh";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', 'Learn about Venkat Ambulance Service in Nellore, offering 24/7 ambulance transportation and freezer box service enquiries across Andhra Pradesh.');
+      metaDesc.setAttribute('content', 'Learn about Venky Ambulance Services in Nellore, offering 24/7 ambulance transportation and freezer box service enquiries across Andhra Pradesh.');
     }
     window.scrollTo(0, 0);
   }, []);
@@ -22,7 +22,7 @@ export const About: React.FC = () => {
             About Our Business
           </span>
           <h1 className="text-3xl sm:text-5xl font-black mb-4">
-            About Venkat Ambulance Service
+            About Venky Ambulance Services
           </h1>
           <p className="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
             Your trusted partner for 24/7 emergency ambulance transportation and freezer box services in Nellore and across Andhra Pradesh.
@@ -39,7 +39,7 @@ export const About: React.FC = () => {
                 Dedicated Patient Shifting & Freezer Box Services in Nellore
               </h2>
               <p className="text-base text-gray-600 leading-relaxed">
-                Venkat Ambulance Service operates as a dedicated emergency transportation provider based in Nellore, Andhra Pradesh. We specialize in providing reliable ambulance vehicle options including Omni Ambulance, Eeco Ambulance, and Force Tempo Ambulance, alongside specialized freezer box ambulance and standalone freezer box rentals.
+                Venky Ambulance Services operates as a dedicated emergency transportation provider based in Nellore, Andhra Pradesh. We specialize in providing reliable ambulance vehicle options including Omni Ambulance, Eeco Ambulance, and Force Tempo Ambulance, alongside specialized freezer box ambulance and standalone freezer box rentals.
               </p>
               <p className="text-base text-gray-600 leading-relaxed">
                 Our mission is to make emergency transportation and mortuary transit readily accessible, straightforward, and dependable for individuals and families when they need it most.
@@ -64,7 +64,7 @@ export const About: React.FC = () => {
             <div className="lg:col-span-6">
               <div className="rounded-3xl overflow-hidden shadow-2xl border border-gray-100">
                 <img
-                  src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=80"
+                  src="/gallery/venky-ambulance-omni-and-force-tempo-nellore.jpeg"
                   alt="Ambulance service vehicle"
                   className="w-full h-[400px] object-cover"
                 />

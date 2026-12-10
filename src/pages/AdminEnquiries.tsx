@@ -37,7 +37,7 @@ export const AdminEnquiries: React.FC = () => {
   };
 
   useEffect(() => {
-    document.title = "Admin Enquiries Dashboard | Venkat Ambulance Service";
+    document.title = "Admin Enquiries Dashboard | Venky Ambulance Services";
     fetchEnquiries();
   }, []);
 
@@ -135,7 +135,7 @@ export const AdminEnquiries: React.FC = () => {
                     <Phone className="w-4 h-4" /> Call Customer
                   </a>
                   <a
-                    href={`https://wa.me/91${enq.phone}?text=Hello%20${encodeURIComponent(enq.name)},%20regarding%20your%20ambulance%20enquiry%20with%20Venkat%20Ambulance%20Service:`}
+                    href={`https://wa.me/91${enq.phone}?text=Hello%20${encodeURIComponent(enq.name)},%20regarding%20your%20ambulance%20enquiry%20with%20Venky%20Ambulance%20Services:`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full flex items-center justify-center gap-2 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold py-2.5 px-6 rounded-xl text-xs shadow transition"

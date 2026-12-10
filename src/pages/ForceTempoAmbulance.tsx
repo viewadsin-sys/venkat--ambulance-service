@@ -18,10 +18,10 @@ export const ForceTempoAmbulance: React.FC = () => {
   });
 
   useEffect(() => {
-    document.title = "Force Tempo Ambulance Service in Nellore | Venkat Ambulance";
+    document.title = "Force Tempo Ambulance Service in Nellore | Venky Ambulance";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', 'Need a Force Tempo Ambulance in Nellore? Contact Venkat Ambulance Service for 24/7 booking assistance across Nellore and Andhra Pradesh. Call 6304935877.');
+      metaDesc.setAttribute('content', 'Need a Force Tempo Ambulance in Nellore? Contact Venky Ambulance Services for 24/7 booking assistance across Nellore and Andhra Pradesh. Call 6304935877.');
     }
     window.scrollTo(0, 0);
   }, []);
@@ -32,7 +32,7 @@ export const ForceTempoAmbulance: React.FC = () => {
 
   const handleFormSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const whatsappText = `Hello Venkat Ambulance Service,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0AService: Force Tempo Ambulance Service in Nellore%0APickup: ${encodeURIComponent(formData.pickup)}%0ADestination: ${encodeURIComponent(formData.destination)}%0ADate: ${encodeURIComponent(formData.date || 'Immediate')}%0ARequirements: ${encodeURIComponent(formData.requirements)}`;
+    const whatsappText = `Hello Venky Ambulance Services,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0AService: Force Tempo Ambulance Service in Nellore%0APickup: ${encodeURIComponent(formData.pickup)}%0ADestination: ${encodeURIComponent(formData.destination)}%0ADate: ${encodeURIComponent(formData.date || 'Immediate')}%0ARequirements: ${encodeURIComponent(formData.requirements)}`;
     openWhatsApp(`https://wa.me/916304935877?text=${whatsappText}`);
     void sendEnquiryEmail({
       name: formData.name,
@@ -49,7 +49,7 @@ export const ForceTempoAmbulance: React.FC = () => {
   const tempoFaqs = [
     {
       question: "How can I book a Force Tempo Ambulance in Nellore?",
-      answer: "You can book or enquire about a Force Tempo ambulance by calling Venkat Ambulance Service at 6304935877, messaging us on WhatsApp, or submitting our website enquiry form."
+      answer: "You can book or enquire about a Force Tempo ambulance by calling Venky Ambulance Services at 6304935877, messaging us on WhatsApp, or submitting our website enquiry form."
     },
     {
       question: "What is the contact number for Force Tempo Ambulance Service?",
@@ -57,7 +57,7 @@ export const ForceTempoAmbulance: React.FC = () => {
     },
     {
       question: "Is Force Tempo ambulance booking assistance available 24/7?",
-      answer: "Yes, Venkat Ambulance Service provides 24/7 booking assistance and enquiry support for Force Tempo ambulance transportation."
+      answer: "Yes, Venky Ambulance Services provides 24/7 booking assistance and enquiry support for Force Tempo ambulance transportation."
     },
     {
       question: "Can I enquire about outstation Force Tempo ambulance transportation?",
@@ -93,7 +93,7 @@ export const ForceTempoAmbulance: React.FC = () => {
           "serviceType": "Force Tempo Ambulance Service",
           "provider": {
             "@type": "LocalBusiness",
-            "name": "Venkat Ambulance Service",
+            "name": "Venky Ambulance Services",
             "telephone": "+916304935877",
             "address": {
               "@type": "PostalAddress",
@@ -112,7 +112,7 @@ export const ForceTempoAmbulance: React.FC = () => {
       <section className="tempo-hero-bg text-white py-20 lg:py-28 relative overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <img
-            src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1920&q=80"
+            src="/gallery/force-tempo-mobile-icu-ambulance-night-nellore.jpeg"
             alt="Force Tempo Ambulance Service in Nellore"
             className="w-full h-full object-cover"
           />
@@ -131,7 +131,7 @@ export const ForceTempoAmbulance: React.FC = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-gray-200 leading-relaxed max-w-2xl">
-                Looking for a Force Tempo Ambulance Service in Nellore? Venkat Ambulance Service helps customers enquire about Force Tempo ambulance transportation for local and outstation journeys across Nellore and Andhra Pradesh. Contact us to discuss your pickup location, destination and vehicle availability.
+                Looking for a Force Tempo Ambulance Service in Nellore? Venky Ambulance Services helps customers enquire about Force Tempo ambulance transportation for local and outstation journeys across Nellore and Andhra Pradesh. Contact us to discuss your pickup location, destination and vehicle availability.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
@@ -143,7 +143,7 @@ export const ForceTempoAmbulance: React.FC = () => {
                   <span>Call Now – 6304935877</span>
                 </a>
                 <a
-                  href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20enquire%20about%20Force%20Tempo%20Ambulance%20Service%20in%20Nellore."
+                  href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20enquire%20about%20Force%20Tempo%20Ambulance%20Service%20in%20Nellore."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl transition transform hover:scale-105"
@@ -166,7 +166,7 @@ export const ForceTempoAmbulance: React.FC = () => {
               <div className="bg-white rounded-3xl p-6 sm:p-8 text-[#182230] shadow-2xl border border-gray-100">
                 <div className="rounded-2xl overflow-hidden mb-6 shadow-md">
                   <img
-                    src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80"
+                    src="/gallery/force-tempo-ambulance-side-view-nellore.jpeg"
                     alt="Force Tempo Ambulance Vehicle"
                     className="w-full h-56 object-cover"
                   />
@@ -198,7 +198,7 @@ export const ForceTempoAmbulance: React.FC = () => {
               Force Tempo Ambulance Booking in Nellore
             </h2>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-              Arranging suitable patient transportation requires attention to the journey, pickup location and vehicle requirements. Venkat Ambulance Service provides booking assistance for customers looking for Force Tempo ambulance transportation in Nellore.
+              Arranging suitable patient transportation requires attention to the journey, pickup location and vehicle requirements. Venky Ambulance Services provides booking assistance for customers looking for Force Tempo ambulance transportation in Nellore.
             </p>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
               Whether you are planning a local journey or enquiring about transportation to another destination in Andhra Pradesh, contact our team with your requirements. We can help you check vehicle availability and discuss the booking arrangements.
@@ -219,7 +219,7 @@ export const ForceTempoAmbulance: React.FC = () => {
                 About Our Force Tempo Ambulance Service
               </h2>
               <p className="text-base text-gray-600 leading-relaxed">
-                The Force Tempo (Traveller) ambulance provides generous interior space, robust build quality, and comfort for long-distance and outstation journeys across Andhra Pradesh. Venkat Ambulance Service coordinates well-maintained Force Tempo vehicles to accommodate patients and family attendants.
+                The Force Tempo (Traveller) ambulance provides generous interior space, robust build quality, and comfort for long-distance and outstation journeys across Andhra Pradesh. Venky Ambulance Services coordinates well-maintained Force Tempo vehicles to accommodate patients and family attendants.
               </p>
               <ul className="space-y-3 pt-2">
                 <li className="flex items-start gap-3 text-sm text-gray-700">
@@ -243,7 +243,7 @@ export const ForceTempoAmbulance: React.FC = () => {
             <div className="lg:col-span-6">
               <div className="rounded-3xl overflow-hidden shadow-2xl border border-gray-200">
                 <img
-                  src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=80"
+                  src="/gallery/force-tempo-ambulance-rear-door-open-nellore.jpeg"
                   alt="Force Tempo Ambulance Vehicle"
                   className="w-full h-[400px] object-cover"
                 />
@@ -290,7 +290,7 @@ export const ForceTempoAmbulance: React.FC = () => {
         </div>
       </section>
 
-      {/* SECTION 5 – WHY CHOOSE VENKAT AMBULANCE SERVICE? */}
+      {/* SECTION 5 – WHY CHOOSE VENKY AMBULANCE SERVICES? */}
       <section className="py-16 sm:py-24 bg-[#F5F7FA]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
@@ -298,7 +298,7 @@ export const ForceTempoAmbulance: React.FC = () => {
               Verified Commitments
             </span>
             <h2 className="text-3xl sm:text-4xl font-black text-[#142B49] mb-4">
-              Contact Venkat Ambulance Service in Nellore
+              Contact Venky Ambulance Services in Nellore
             </h2>
             <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
               We provide transparent, straightforward, and reliable assistance backed by verified business commitments:
@@ -336,7 +336,7 @@ export const ForceTempoAmbulance: React.FC = () => {
             Force Tempo Ambulance Booking Across Nellore and Andhra Pradesh
           </h2>
           <p className="text-base sm:text-lg text-gray-300 leading-relaxed">
-            Customers can contact Venkat Ambulance Service for transportation enquiries within Nellore and across Andhra Pradesh. Please share your pickup location, destination, preferred travel date, and vehicle requirements when reaching out.
+            Customers can contact Venky Ambulance Services for transportation enquiries within Nellore and across Andhra Pradesh. Please share your pickup location, destination, preferred travel date, and vehicle requirements when reaching out.
           </p>
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
@@ -363,7 +363,7 @@ export const ForceTempoAmbulance: React.FC = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
             {[
-              { step: 'Step 1', title: 'Call or WhatsApp', desc: 'Contact Venkat Ambulance Service at 6304935877.' },
+              { step: 'Step 1', title: 'Call or WhatsApp', desc: 'Contact Venky Ambulance Services at 6304935877.' },
               { step: 'Step 2', title: 'Share Details', desc: 'Provide pickup and destination locations.' },
               { step: 'Step 3', title: 'Discuss Suitability', desc: 'Review vehicle suitability and availability.' },
               { step: 'Step 4', title: 'Confirm Booking', desc: 'Finalize booking details with our team.' }
@@ -386,7 +386,7 @@ export const ForceTempoAmbulance: React.FC = () => {
               <Phone className="w-5 h-5" /> Call Now – 6304935877
             </a>
             <a
-              href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20book%20Force%20Tempo%20Ambulance."
+              href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20book%20Force%20Tempo%20Ambulance."
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#16834A] hover:bg-[#126b3b] text-white font-bold px-8 py-4 rounded-2xl shadow-lg transition flex items-center gap-2"
@@ -515,7 +515,7 @@ export const ForceTempoAmbulance: React.FC = () => {
       {/* SECTION 10 – FINAL CTA */}
       <CTASection 
         title="Looking for a Force Tempo Ambulance in Nellore?" 
-        description="Contact Venkat Ambulance Service for Force Tempo ambulance booking assistance. Share your journey details and enquire about availability across Nellore and Andhra Pradesh." 
+        description="Contact Venky Ambulance Services for Force Tempo ambulance booking assistance. Share your journey details and enquire about availability across Nellore and Andhra Pradesh." 
       />
 
       {/* INTERNAL LINKS */}

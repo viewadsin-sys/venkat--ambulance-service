@@ -9,7 +9,7 @@ export const generalFaqs: FAQItem[] = [
     answer: 'Call 6304935877 or contact us through WhatsApp. Share your pickup location, destination and transportation requirements so our team can check availability and assist with booking.'
   },
   {
-    question: 'Is Venkat Ambulance Service available 24/7?',
+    question: 'Is Venky Ambulance Services available 24/7?',
     answer: 'Our team provides 24/7 booking and enquiry assistance. Vehicle availability and dispatch arrangements depend on the service requirement and confirmation at the time of enquiry.'
   },
   {
@@ -41,7 +41,7 @@ export const generalFaqs: FAQItem[] = [
     answer: 'Yes, you can enquire about transportation from Nellore to other cities and from other locations to Nellore. Each journey is subject to route and vehicle availability confirmation.'
   },
   {
-    question: 'How can I contact Venkat Ambulance Service?',
+    question: 'How can I contact Venky Ambulance Services?',
     answer: 'Call 6304935877 or send your enquiry through WhatsApp. Our team provides 24/7 booking assistance.'
   }
 ];

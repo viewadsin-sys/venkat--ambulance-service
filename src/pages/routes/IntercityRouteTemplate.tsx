@@ -59,7 +59,7 @@ export const IntercityRouteTemplate: React.FC<IntercityRouteTemplateProps> = ({ 
 
   const handleFormSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const whatsappText = `Hello Venkat Ambulance Service,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0ARoute: ${encodeURIComponent(route.fromCity)} to ${encodeURIComponent(route.toCity)}%0AService Required: ${encodeURIComponent(formData.service)}%0APickup Address: ${encodeURIComponent(formData.pickupLocation)} (${formData.pickupCity})%0ADestination Address: ${encodeURIComponent(formData.destination)} (${formData.destinationCity})%0APreferred Date: ${encodeURIComponent(formData.date || 'Immediate')}%0APreferred Time: ${encodeURIComponent(formData.time || 'Anytime')}%0ARequirements: ${encodeURIComponent(formData.requirements)}%0A%0A(Booking enquiry for ${route.fromCity} to ${route.toCity} - Subject to availability confirmation)`;
+    const whatsappText = `Hello Venky Ambulance Services,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0ARoute: ${encodeURIComponent(route.fromCity)} to ${encodeURIComponent(route.toCity)}%0AService Required: ${encodeURIComponent(formData.service)}%0APickup Address: ${encodeURIComponent(formData.pickupLocation)} (${formData.pickupCity})%0ADestination Address: ${encodeURIComponent(formData.destination)} (${formData.destinationCity})%0APreferred Date: ${encodeURIComponent(formData.date || 'Immediate')}%0APreferred Time: ${encodeURIComponent(formData.time || 'Anytime')}%0ARequirements: ${encodeURIComponent(formData.requirements)}%0A%0A(Booking enquiry for ${route.fromCity} to ${route.toCity} - Subject to availability confirmation)`;
     openWhatsApp(`https://wa.me/916304935877?text=${whatsappText}`);
     void sendEnquiryEmail({
       name: formData.name,
@@ -93,7 +93,7 @@ export const IntercityRouteTemplate: React.FC<IntercityRouteTemplateProps> = ({ 
           "serviceType": route.primaryKeyword,
           "provider": {
             "@type": "LocalBusiness",
-            "name": "Venkat Ambulance Service",
+            "name": "Venky Ambulance Services",
             "telephone": "+916304935877",
             "address": {
               "@type": "PostalAddress",
@@ -111,7 +111,7 @@ export const IntercityRouteTemplate: React.FC<IntercityRouteTemplateProps> = ({ 
       <section className="bg-gradient-to-r from-[#142B49] via-[#1a385d] to-[#142B49] text-white py-20 lg:py-28 relative overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <img
-            src="https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=1920&q=80"
+            src="/gallery/force-tempo-ambulance-side-view-nellore.jpeg"
             alt={route.primaryKeyword}
             className="w-full h-full object-cover"
           />
@@ -146,7 +146,7 @@ export const IntercityRouteTemplate: React.FC<IntercityRouteTemplateProps> = ({ 
                   <span>Call 6304935877</span>
                 </a>
                 <a
-                  href={`https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20enquire%20about%20ambulance%20from%20${encodeURIComponent(route.fromCity)}%20to%20${encodeURIComponent(route.toCity)}.`}
+                  href={`https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20enquire%20about%20ambulance%20from%20${encodeURIComponent(route.fromCity)}%20to%20${encodeURIComponent(route.toCity)}.`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl transition transform hover:scale-105"
@@ -173,7 +173,7 @@ export const IntercityRouteTemplate: React.FC<IntercityRouteTemplateProps> = ({ 
               <div className="bg-white rounded-3xl p-6 sm:p-8 text-[#182230] shadow-2xl border border-gray-100">
                 <div className="rounded-2xl overflow-hidden mb-6 shadow-md h-56">
                   <img
-                    src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80"
+                    src="/gallery/ambulance-stretcher-interior-nellore.jpeg"
                     alt={`${route.fromCity} to ${route.toCity} Ambulance`}
                     className="w-full h-full object-cover"
                   />
@@ -344,7 +344,7 @@ export const IntercityRouteTemplate: React.FC<IntercityRouteTemplateProps> = ({ 
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { step: '01', title: 'Contact Us', desc: 'Call Venkat Ambulance Service at 6304935877 or WhatsApp.' },
+              { step: '01', title: 'Contact Us', desc: 'Call Venky Ambulance Services at 6304935877 or WhatsApp.' },
               { step: '02', title: 'Share Pickup Address', desc: `Provide exact pickup location in ${route.fromCity}.` },
               { step: '03', title: 'Share Destination', desc: `Provide drop hospital or address in ${route.toCity}.` },
               { step: '04', title: 'Select Service', desc: 'Choose required ambulance type (Omni, Eeco, Force, Freezer Box).' },
@@ -364,7 +364,7 @@ export const IntercityRouteTemplate: React.FC<IntercityRouteTemplateProps> = ({ 
         </div>
       </section>
 
-      {/* WHY CONTACT VENKAT AMBULANCE SERVICE */}
+      {/* WHY CONTACT VENKY AMBULANCE SERVICES */}
       <section className="py-16 sm:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
@@ -372,7 +372,7 @@ export const IntercityRouteTemplate: React.FC<IntercityRouteTemplateProps> = ({ 
               Verified Commitments
             </span>
             <h2 className="text-3xl sm:text-4xl font-black text-[#142B49] mb-4">
-              Why Contact Venkat Ambulance Service?
+              Why Contact Venky Ambulance Services?
             </h2>
           </div>
 

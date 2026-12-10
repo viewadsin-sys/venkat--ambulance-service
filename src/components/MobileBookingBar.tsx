@@ -30,7 +30,7 @@ export const MobileBookingBar: React.FC<MobileBookingBarProps> = ({ onEnquireCli
       </a>
       <div className="w-px h-8 bg-gray-600 mx-1"></div>
       <a
-        href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20need%20urgent%20booking%20assistance."
+        href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20need%20urgent%20booking%20assistance."
         target="_blank"
         rel="noopener noreferrer"
         className="flex-1 flex flex-col items-center justify-center bg-[#16834A] text-white py-2 px-1 rounded-xl font-bold text-xs shadow hover:bg-[#126b3b] transition"

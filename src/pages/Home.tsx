@@ -38,7 +38,7 @@ const homeServices = [
   },
   {
     title: 'Freezer Box Services',
-    desc: 'Contact Venkat Ambulance Service for enquiries about freezer box services in Nellore. Share your requirements and location so our team can explain the available arrangements.',
+    desc: 'Contact Venky Ambulance Services for enquiries about freezer box services in Nellore. Share your requirements and location so our team can explain the available arrangements.',
     cta: 'Explore Freezer Box Services',
     to: '/freezer-box-services-nellore/',
     icon: Sparkles
@@ -96,10 +96,10 @@ const popularRoutes = intercityRoutesData.filter((route) => route.fromCity === '
 
 export const Home: React.FC = () => {
   useEffect(() => {
-    document.title = "Venkat Ambulance Service Nellore | 24/7 Ambulance & Freezer Box";
+    document.title = "Venky Ambulance Services Nellore | 24/7 Ambulance & Freezer Box";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', 'Looking for ambulance service in Nellore? Venkat Ambulance Service offers 24/7 Omni, Eeco, Force Tempo Ambulance and Freezer Box Services across Andhra Pradesh. Call 6304935877.');
+      metaDesc.setAttribute('content', 'Looking for ambulance service in Nellore? Venky Ambulance Services offers 24/7 Omni, Eeco, Force Tempo Ambulance and Freezer Box Services across Andhra Pradesh. Call 6304935877.');
     }
     window.scrollTo(0, 0);
   }, []);
@@ -132,7 +132,7 @@ export const Home: React.FC = () => {
                 <Phone className="w-5 h-5" /> Call 6304935877
               </a>
               <a
-                href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20need%20assistance."
+                href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20need%20assistance."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-[#142B49] text-white font-bold px-6 py-3.5 rounded-xl shadow-lg hover:bg-[#1a385d] transition"
@@ -150,13 +150,13 @@ export const Home: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
               <span className="text-[#D92332] font-bold text-xs sm:text-sm uppercase tracking-wider block">
-                About Venkat Ambulance Service
+                About Venky Ambulance Services
               </span>
               <h2 className="text-3xl sm:text-4xl font-black text-[#142B49] leading-tight">
                 Ambulance Transportation Support You Can Contact with Confidence
               </h2>
               <p className="text-base text-gray-600 leading-relaxed">
-                Venkat Ambulance Service is based in Nellore and provides ambulance transportation and freezer box service assistance for local and outstation requirements.
+                Venky Ambulance Services is based in Nellore and provides ambulance transportation and freezer box service assistance for local and outstation requirements.
               </p>
               <p className="text-base text-gray-600 leading-relaxed">
                 We offer different vehicle options, including Omni Ambulance, Eeco Ambulance and Force Tempo Ambulance, along with Freezer Box Ambulance services. Our team helps customers understand the available options, communicate their transportation requirements and coordinate bookings.
@@ -193,8 +193,8 @@ export const Home: React.FC = () => {
             <div className="relative">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
                 <img
-                  src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1000&q=80"
-                  alt="Ambulance vehicle exterior"
+                  src="/gallery/venky-ambulance-omni-and-force-tempo-nellore.jpeg"
+                  alt="Omni and Force Tempo ambulances parked in Nellore"
                   className="w-full h-[400px] object-cover"
                 />
               </div>
@@ -253,7 +253,7 @@ export const Home: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-[#D92332] font-bold text-xs sm:text-sm uppercase tracking-wider block mb-2">
-              Why Venkat Ambulance Service?
+              Why Venky Ambulance Services?
             </span>
             <h2 className="text-3xl sm:text-4xl font-black text-[#142B49] mb-4">
               Responsive Assistance When It Matters
@@ -289,7 +289,7 @@ export const Home: React.FC = () => {
                 Ambulance Transportation from Nellore to Major Cities
               </h2>
               <p className="text-base text-gray-300 leading-relaxed">
-                Venkat Ambulance Service is based in Nellore and accepts enquiries for local and outstation ambulance transportation requirements.
+                Venky Ambulance Services is based in Nellore and accepts enquiries for local and outstation ambulance transportation requirements.
               </p>
               <p className="text-base text-gray-300 leading-relaxed">
                 If you need transportation from Nellore to another city, or from another location to Nellore, contact our team with your journey details. Service availability will be confirmed based on the pickup location, destination and vehicle requirements.
@@ -365,7 +365,7 @@ export const Home: React.FC = () => {
                 Freezer Box Ambulance &amp; Freezer Box Service Enquiries
               </h2>
               <p className="text-base text-gray-600 leading-relaxed">
-                Venkat Ambulance Service provides enquiries and booking assistance for Freezer Box Ambulance transportation and related freezer box service requirements in Nellore.
+                Venky Ambulance Services provides enquiries and booking assistance for Freezer Box Ambulance transportation and related freezer box service requirements in Nellore.
               </p>
               <p className="text-base text-gray-600 leading-relaxed">
                 We understand the importance of respectful and dignified arrangements during difficult times. Contact our team, explain your requirement and share your location to discuss the available service options.
@@ -406,8 +406,8 @@ export const Home: React.FC = () => {
             </div>
             <div className="lg:col-span-5">
               <img
-                src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=800&q=80"
-                alt="Freezer box services"
+                src="/gallery/ambulance-interior-rear-doors-open-nellore.jpeg"
+                alt="Ambulance interior with stretcher"
                 className="w-full h-80 object-cover rounded-2xl shadow-lg"
               />
             </div>
@@ -431,7 +431,7 @@ export const Home: React.FC = () => {
       {/* SECTION 11 – FINAL CTA */}
       <CTASection
         title="Need Ambulance or Freezer Box Service Assistance?"
-        description="For ambulance transportation and freezer box service enquiries in Nellore, contact Venkat Ambulance Service. Share your requirements with our team to check availability and coordinate the next steps."
+        description="For ambulance transportation and freezer box service enquiries in Nellore, contact Venky Ambulance Services. Share your requirements with our team to check availability and coordinate the next steps."
       />
     </div>
   );

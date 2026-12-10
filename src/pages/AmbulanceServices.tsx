@@ -18,10 +18,10 @@ export const AmbulanceServices: React.FC = () => {
   });
 
   useEffect(() => {
-    document.title = "Ambulance Services in Nellore | Venkat Ambulance Service";
+    document.title = "Ambulance Services in Nellore | Venky Ambulance Services";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', 'Explore ambulance and freezer box services from Venkat Ambulance Service in Nellore. Contact us for booking assistance across Andhra Pradesh. Call 6304935877.');
+      metaDesc.setAttribute('content', 'Explore ambulance and freezer box services from Venky Ambulance Services in Nellore. Contact us for booking assistance across Andhra Pradesh. Call 6304935877.');
     }
     window.scrollTo(0, 0);
   }, []);
@@ -32,7 +32,7 @@ export const AmbulanceServices: React.FC = () => {
 
   const handleFormSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const whatsappText = `Hello Venkat Ambulance Service,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0AService Required: ${encodeURIComponent(formData.service)}%0APickup Location: ${encodeURIComponent(formData.pickup)}%0ADestination: ${encodeURIComponent(formData.destination)}%0APreferred Date: ${encodeURIComponent(formData.date || 'Immediate')}%0ARequirements: ${encodeURIComponent(formData.requirements)}`;
+    const whatsappText = `Hello Venky Ambulance Services,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0AService Required: ${encodeURIComponent(formData.service)}%0APickup Location: ${encodeURIComponent(formData.pickup)}%0ADestination: ${encodeURIComponent(formData.destination)}%0APreferred Date: ${encodeURIComponent(formData.date || 'Immediate')}%0ARequirements: ${encodeURIComponent(formData.requirements)}`;
     openWhatsApp(`https://wa.me/916304935877?text=${whatsappText}`);
     void sendEnquiryEmail({
       name: formData.name,
@@ -48,7 +48,7 @@ export const AmbulanceServices: React.FC = () => {
 
   const ambulanceServicesFaqs = [
     {
-      question: "Which ambulance services are available through Venkat Ambulance Service?",
+      question: "Which ambulance services are available through Venky Ambulance Services?",
       answer: "We offer Omni Ambulance Service, Eeco Ambulance Service, Force Tempo Ambulance Service, Freezer Box Ambulance Service, and standalone Freezer Box Services."
     },
     {
@@ -61,7 +61,7 @@ export const AmbulanceServices: React.FC = () => {
     },
     {
       question: "Is booking assistance available 24/7?",
-      answer: "Yes, Venkat Ambulance Service provides 24/7 booking assistance and enquiry support every day of the year."
+      answer: "Yes, Venky Ambulance Services provides 24/7 booking assistance and enquiry support every day of the year."
     },
     {
       question: "Can I enquire about ambulance transportation outside Nellore?",
@@ -91,7 +91,7 @@ export const AmbulanceServices: React.FC = () => {
           "serviceType": "Ambulance Services",
           "provider": {
             "@type": "LocalBusiness",
-            "name": "Venkat Ambulance Service",
+            "name": "Venky Ambulance Services",
             "telephone": "+916304935877",
             "address": {
               "@type": "PostalAddress",
@@ -109,7 +109,7 @@ export const AmbulanceServices: React.FC = () => {
       <section className="ambulance-services-hero text-white py-20 lg:py-28 relative overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <img
-            src="https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=1920&q=80"
+            src="/gallery/venky-ambulance-omni-and-force-tempo-nellore.jpeg"
             alt="Ambulance Services in Nellore"
             className="w-full h-full object-cover"
           />
@@ -124,11 +124,11 @@ export const AmbulanceServices: React.FC = () => {
               </span>
 
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight">
-                Ambulance Services in Nellore – <span className="text-[#D92332]">Venkat Ambulance Service</span>
+                Ambulance Services in Nellore – <span className="text-[#D92332]">Venky Ambulance Services</span>
               </h1>
 
               <p className="text-base sm:text-lg text-gray-200 leading-relaxed max-w-2xl">
-                Looking for ambulance transportation or freezer box services in Nellore? Venkat Ambulance Service provides booking assistance for different ambulance vehicle options and freezer box service enquiries. Contact us to discuss your transportation requirements and enquire about availability across Nellore and Andhra Pradesh.
+                Looking for ambulance transportation or freezer box services in Nellore? Venky Ambulance Services provides booking assistance for different ambulance vehicle options and freezer box service enquiries. Contact us to discuss your transportation requirements and enquire about availability across Nellore and Andhra Pradesh.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
@@ -140,7 +140,7 @@ export const AmbulanceServices: React.FC = () => {
                   <span>Call Now – 6304935877</span>
                 </a>
                 <a
-                  href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20enquire%20about%20your%20ambulance%20services."
+                  href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20enquire%20about%20your%20ambulance%20services."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl transition transform hover:scale-105"
@@ -163,7 +163,7 @@ export const AmbulanceServices: React.FC = () => {
               <div className="bg-white rounded-3xl p-6 sm:p-8 text-[#182230] shadow-2xl border border-gray-100">
                 <div className="rounded-2xl overflow-hidden mb-6 shadow-md">
                   <img
-                    src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80"
+                    src="/gallery/omni-ambulance-front-three-quarter-nellore.jpeg"
                     alt="Ambulance Fleet"
                     className="w-full h-56 object-cover"
                   />
@@ -195,7 +195,7 @@ export const AmbulanceServices: React.FC = () => {
               Explore Our Ambulance and Freezer Box Services
             </h2>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-              Different transportation requirements may call for different vehicle arrangements. Venkat Ambulance Service helps customers in Nellore enquire about ambulance transportation and freezer box services.
+              Different transportation requirements may call for different vehicle arrangements. Venky Ambulance Services helps customers in Nellore enquire about ambulance transportation and freezer box services.
             </p>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
               Explore our available service categories below. Each service has a dedicated page explaining its booking enquiries, relevant requirements and contact options.
@@ -227,11 +227,11 @@ export const AmbulanceServices: React.FC = () => {
             <div className="ambulance-service-card-hover bg-white rounded-3xl p-6 shadow-sm border border-gray-200 flex flex-col justify-between">
               <div>
                 <div className="rounded-2xl overflow-hidden mb-4 h-48">
-                  <img src="https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=800&q=80" alt="Omni Ambulance Service in Nellore" className="w-full h-full object-cover" />
+                  <img src="/gallery/omni-ambulance-side-view-checkered-nellore.jpeg" alt="Omni Ambulance Service in Nellore" className="w-full h-full object-cover" />
                 </div>
                 <h3 className="text-xl font-bold text-[#142B49] mb-2">Omni Ambulance Service in Nellore</h3>
                 <p className="text-xs text-gray-600 mb-6 leading-relaxed">
-                  Looking for Omni ambulance transportation in Nellore? Contact Venkat Ambulance Service to enquire about booking arrangements, pickup details and vehicle availability.
+                  Looking for Omni ambulance transportation in Nellore? Contact Venky Ambulance Services to enquire about booking arrangements, pickup details and vehicle availability.
                 </p>
               </div>
               <Link
@@ -247,7 +247,7 @@ export const AmbulanceServices: React.FC = () => {
             <div className="ambulance-service-card-hover bg-white rounded-3xl p-6 shadow-sm border border-gray-200 flex flex-col justify-between">
               <div>
                 <div className="rounded-2xl overflow-hidden mb-4 h-48">
-                  <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80" alt="Eeco Ambulance Service in Nellore" className="w-full h-full object-cover" />
+                  <img src="/gallery/ambulance-rear-view-eeco-nellore.jpeg" alt="Eeco Ambulance Service in Nellore" className="w-full h-full object-cover" />
                 </div>
                 <h3 className="text-xl font-bold text-[#142B49] mb-2">Eeco Ambulance Service in Nellore</h3>
                 <p className="text-xs text-gray-600 mb-6 leading-relaxed">
@@ -267,11 +267,11 @@ export const AmbulanceServices: React.FC = () => {
             <div className="ambulance-service-card-hover bg-white rounded-3xl p-6 shadow-sm border border-gray-200 flex flex-col justify-between">
               <div>
                 <div className="rounded-2xl overflow-hidden mb-4 h-48">
-                  <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="Force Tempo Ambulance Service in Nellore" className="w-full h-full object-cover" />
+                  <img src="/gallery/force-tempo-ambulance-side-view-nellore.jpeg" alt="Force Tempo Ambulance Service in Nellore" className="w-full h-full object-cover" />
                 </div>
                 <h3 className="text-xl font-bold text-[#142B49] mb-2">Force Tempo Ambulance Service in Nellore</h3>
                 <p className="text-xs text-gray-600 mb-6 leading-relaxed">
-                  Contact Venkat Ambulance Service for Force Tempo ambulance booking enquiries. Share your journey details and discuss vehicle suitability and availability.
+                  Contact Venky Ambulance Services for Force Tempo ambulance booking enquiries. Share your journey details and discuss vehicle suitability and availability.
                 </p>
               </div>
               <Link
@@ -287,7 +287,7 @@ export const AmbulanceServices: React.FC = () => {
             <div className="ambulance-service-card-hover bg-white rounded-3xl p-6 shadow-sm border border-gray-200 flex flex-col justify-between">
               <div>
                 <div className="rounded-2xl overflow-hidden mb-4 h-48">
-                  <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=800&q=80" alt="Freezer Box Ambulance Service in Nellore" className="w-full h-full object-cover" />
+                  <img src="/gallery/force-tempo-ambulance-rear-door-open-nellore.jpeg" alt="Ambulance van with rear door open" className="w-full h-full object-cover" />
                 </div>
                 <h3 className="text-xl font-bold text-[#142B49] mb-2">Freezer Box Ambulance Service in Nellore</h3>
                 <p className="text-xs text-gray-600 mb-6 leading-relaxed">
@@ -307,11 +307,11 @@ export const AmbulanceServices: React.FC = () => {
             <div className="ambulance-service-card-hover bg-white rounded-3xl p-6 shadow-sm border border-gray-200 flex flex-col justify-between lg:col-span-2 lg:max-w-md lg:mx-auto">
               <div>
                 <div className="rounded-2xl overflow-hidden mb-4 h-48">
-                  <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=800&q=80" alt="Freezer Box Services in Nellore" className="w-full h-full object-cover" />
+                  <img src="/gallery/ambulance-interior-rear-doors-open-nellore.jpeg" alt="Ambulance interior with stretcher" className="w-full h-full object-cover" />
                 </div>
                 <h3 className="text-xl font-bold text-[#142B49] mb-2">Freezer Box Services in Nellore</h3>
                 <p className="text-xs text-gray-600 mb-6 leading-relaxed">
-                  Looking for freezer box service arrangements? Contact Venkat Ambulance Service to discuss your requirements, location and service availability.
+                  Looking for freezer box service arrangements? Contact Venky Ambulance Services to discuss your requirements, location and service availability.
                 </p>
               </div>
               <Link
@@ -376,7 +376,7 @@ export const AmbulanceServices: React.FC = () => {
             Ambulance Service Enquiries in Nellore and Andhra Pradesh
           </h2>
           <p className="text-base sm:text-lg text-gray-300 leading-relaxed">
-            Venkat Ambulance Service is based in Nellore and accepts enquiries for ambulance and freezer box services across Andhra Pradesh. Whether your requirement is within Nellore or involves travel to another destination, contact our team to discuss the pickup location, destination and availability.
+            Venky Ambulance Services is based in Nellore and accepts enquiries for ambulance and freezer box services across Andhra Pradesh. Whether your requirement is within Nellore or involves travel to another destination, contact our team to discuss the pickup location, destination and availability.
           </p>
           <div className="pt-4">
             <a
@@ -389,7 +389,7 @@ export const AmbulanceServices: React.FC = () => {
         </div>
       </section>
 
-      {/* SECTION 6: WHY CONTACT VENKAT AMBULANCE SERVICE? */}
+      {/* SECTION 6: WHY CONTACT VENKY AMBULANCE SERVICES? */}
       <section className="py-16 sm:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
@@ -440,7 +440,7 @@ export const AmbulanceServices: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
             {[
               { step: 'Step 1', title: 'Explore Required Service', desc: 'Explore the required service.' },
-              { step: 'Step 2', title: 'Contact Business', desc: 'Contact Venkat Ambulance Service.' },
+              { step: 'Step 2', title: 'Contact Business', desc: 'Contact Venky Ambulance Services.' },
               { step: 'Step 3', title: 'Share Details', desc: 'Share pickup and destination details.' },
               { step: 'Step 4', title: 'Confirm Arrangements', desc: 'Discuss availability and confirm booking arrangements.' }
             ].map((item, idx) => (
@@ -462,7 +462,7 @@ export const AmbulanceServices: React.FC = () => {
               <Phone className="w-5 h-5" /> Call Now – 6304935877
             </a>
             <a
-              href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20enquire%20about%20ambulance%20services."
+              href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20enquire%20about%20ambulance%20services."
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#16834A] hover:bg-[#126b3b] text-white font-bold px-8 py-4 rounded-2xl shadow-lg transition flex items-center gap-2"
@@ -609,7 +609,7 @@ export const AmbulanceServices: React.FC = () => {
       {/* SECTION 10: FINAL CTA */}
       <CTASection 
         title="Looking for Ambulance Services in Nellore?" 
-        description="Contact Venkat Ambulance Service for ambulance and freezer box service booking assistance. Share your requirements and discuss available arrangements across Nellore and Andhra Pradesh." 
+        description="Contact Venky Ambulance Services for ambulance and freezer box service booking assistance. Share your requirements and discuss available arrangements across Nellore and Andhra Pradesh." 
       />
     </div>
   );

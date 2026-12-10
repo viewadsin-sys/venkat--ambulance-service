@@ -1,7 +1,7 @@
 import React from 'react';
 
 const WHATSAPP_HREF =
-  'https://wa.me/916304935877?text=Hey%20Venkat%20Ambulance%2C%20I%20need%20ambulance%20booking%20assistance.';
+  'https://wa.me/916304935877?text=Hey%20Venky%20Ambulance%2C%20I%20need%20ambulance%20booking%20assistance.';
 
 export const FloatingWhatsApp: React.FC = () => {
   return (
@@ -9,7 +9,7 @@ export const FloatingWhatsApp: React.FC = () => {
       href={WHATSAPP_HREF}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with Venkat Ambulance Service on WhatsApp"
+      aria-label="Chat with Venky Ambulance Services on WhatsApp"
       className="group fixed right-4 bottom-[76px] md:right-6 md:bottom-6 z-50 inline-flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1EBE5A] text-white shadow-xl ring-1 ring-black/10 transition-transform duration-200 hover:scale-105 focus:outline-none focus-visible:ring-4 focus-visible:ring-[#25D366]/50"
     >
       <span className="relative flex items-center justify-center w-14 h-14">

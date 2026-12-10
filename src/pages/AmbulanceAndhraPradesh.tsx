@@ -21,10 +21,10 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
   });
 
   useEffect(() => {
-    document.title = "Ambulance Service in Andhra Pradesh | Venkat Ambulance";
+    document.title = "Ambulance Service in Andhra Pradesh | Venky Ambulance";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', 'Looking for ambulance services in Andhra Pradesh? Contact Venkat Ambulance Service in Nellore for 24/7 ambulance and freezer box booking enquiries. Call 6304935877.');
+      metaDesc.setAttribute('content', 'Looking for ambulance services in Andhra Pradesh? Contact Venky Ambulance Services in Nellore for 24/7 ambulance and freezer box booking enquiries. Call 6304935877.');
     }
     window.scrollTo(0, 0);
   }, []);
@@ -44,7 +44,7 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
 
   const handleFormSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const whatsappText = `Hello Venkat Ambulance Service,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0AService Required: ${encodeURIComponent(formData.service)}%0APickup City/Location: ${encodeURIComponent(formData.pickup)}%0ADestination: ${encodeURIComponent(formData.destination)}%0APreferred Date: ${encodeURIComponent(formData.date || 'Immediate')}%0ARequirements: ${encodeURIComponent(formData.requirements)}%0A%0A(Statewide AP Service Enquiry)`;
+    const whatsappText = `Hello Venky Ambulance Services,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0AService Required: ${encodeURIComponent(formData.service)}%0APickup City/Location: ${encodeURIComponent(formData.pickup)}%0ADestination: ${encodeURIComponent(formData.destination)}%0APreferred Date: ${encodeURIComponent(formData.date || 'Immediate')}%0ARequirements: ${encodeURIComponent(formData.requirements)}%0A%0A(Statewide AP Service Enquiry)`;
     openWhatsApp(`https://wa.me/916304935877?text=${whatsappText}`);
     void sendEnquiryEmail({
       name: formData.name,
@@ -60,11 +60,11 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
 
   const apFaqs = [
     {
-      question: "Does Venkat Ambulance Service accept enquiries across Andhra Pradesh?",
-      answer: "Yes, Venkat Ambulance Service accepts service enquiries for patient shifting and freezer box transportation across all major districts and cities of Andhra Pradesh, coordinated from our Nellore headquarters."
+      question: "Does Venky Ambulance Services accept enquiries across Andhra Pradesh?",
+      answer: "Yes, Venky Ambulance Services accepts service enquiries for patient shifting and freezer box transportation across all major districts and cities of Andhra Pradesh, coordinated from our Nellore headquarters."
     },
     {
-      question: "Where is Venkat Ambulance Service based?",
+      question: "Where is Venky Ambulance Services based?",
       answer: "Our main base is located in Nellore, Andhra Pradesh, enabling rapid coordination for both local transits and long-distance inter-district journeys."
     },
     {
@@ -89,7 +89,7 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
     },
     {
       question: "What is the direct contact number for statewide enquiries?",
-      answer: "You can reach Venkat Ambulance Service anytime at 6304935877 via phone call or WhatsApp."
+      answer: "You can reach Venky Ambulance Services anytime at 6304935877 via phone call or WhatsApp."
     }
   ];
 
@@ -116,7 +116,7 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
           "serviceType": "Ambulance Service in Andhra Pradesh",
           "provider": {
             "@type": "LocalBusiness",
-            "name": "Venkat Ambulance Service",
+            "name": "Venky Ambulance Services",
             "telephone": "+916304935877",
             "address": {
               "@type": "PostalAddress",
@@ -134,7 +134,7 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
       <section className="ap-hero-gradient text-white py-20 lg:py-28 relative overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <img
-            src="https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=1920&q=80"
+            src="/gallery/venky-ambulance-omni-and-force-tempo-nellore.jpeg"
             alt="Ambulance Service in Andhra Pradesh"
             className="w-full h-full object-cover"
           />
@@ -153,7 +153,7 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-gray-200 leading-relaxed max-w-2xl">
-                Venkat Ambulance Service coordinates 24/7 emergency ambulance transportation and freezer box services across Nellore and all major districts of Andhra Pradesh. Whether you need local patient shifting or long-distance outstation transit, our team is ready to assist.
+                Venky Ambulance Services coordinates 24/7 emergency ambulance transportation and freezer box services across Nellore and all major districts of Andhra Pradesh. Whether you need local patient shifting or long-distance outstation transit, our team is ready to assist.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
@@ -165,7 +165,7 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
                   <span>Call Now – 6304935877</span>
                 </a>
                 <a
-                  href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20need%20urgent%20ambulance%20booking%20assistance%20in%20Andhra%20Pradesh."
+                  href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20need%20urgent%20ambulance%20booking%20assistance%20in%20Andhra%20Pradesh."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl transition transform hover:scale-105"
@@ -258,7 +258,7 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
               Ambulance Transportation Enquiries Across Andhra Pradesh
             </h2>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-              Arranging transportation for a patient or organizing mortuary freezer box services across districts requires dependable coordination. Venkat Ambulance Service provides a dedicated 24/7 contact point for transportation enquiries originating from Nellore and connecting to all major cities and towns in Andhra Pradesh.
+              Arranging transportation for a patient or organizing mortuary freezer box services across districts requires dependable coordination. Venky Ambulance Services provides a dedicated 24/7 contact point for transportation enquiries originating from Nellore and connecting to all major cities and towns in Andhra Pradesh.
             </p>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
               Whether you are transferring a patient from Tirupati to Nellore, Vijayawada to Guntur, or need long-distance transit across AP, our team is ready to discuss vehicle availability, route details, and booking arrangements.
@@ -316,10 +316,10 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
                 Headquarters
               </span>
               <h2 className="text-3xl sm:text-4xl font-black text-[#142B49]">
-                Contact Venkat Ambulance Service in Nellore
+                Contact Venky Ambulance Services in Nellore
               </h2>
               <p className="text-base text-gray-600 leading-relaxed">
-                Venkat Ambulance Service is headquartered in Nellore, Andhra Pradesh. Our central base allows us to mobilize vehicle dispatch swiftly across local neighborhoods and major state highways connecting to all AP districts.
+                Venky Ambulance Services is headquartered in Nellore, Andhra Pradesh. Our central base allows us to mobilize vehicle dispatch swiftly across local neighborhoods and major state highways connecting to all AP districts.
               </p>
               <p className="text-base text-gray-600 leading-relaxed">
                 Whether your journey originates in Nellore or requires outstation pickup from another AP city, call our 24/7 hotline to discuss your precise route and vehicle requirements.
@@ -336,7 +336,7 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
             <div className="lg:col-span-6">
               <div className="rounded-3xl overflow-hidden shadow-2xl border border-gray-200">
                 <img
-                  src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=80"
+                  src="/gallery/force-tempo-mobile-icu-ambulance-night-nellore.jpeg"
                   alt="Nellore Ambulance Base"
                   className="w-full h-[400px] object-cover"
                 />
@@ -389,7 +389,7 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
 
           <div className="bg-white/5 border border-white/10 p-6 rounded-2xl text-center max-w-3xl mx-auto">
             <p className="text-xs sm:text-sm text-gray-300 italic leading-relaxed">
-              <strong>Note:</strong> Vehicle availability and transportation arrangements must be confirmed with Venkat Ambulance Service for each pickup and destination.
+              <strong>Note:</strong> Vehicle availability and transportation arrangements must be confirmed with Venky Ambulance Services for each pickup and destination.
             </p>
           </div>
         </div>
@@ -400,7 +400,7 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-[#D92332] font-bold text-xs sm:text-sm uppercase tracking-wider block mb-2">
-              Why Venkat Ambulance
+              Why Venky Ambulance
             </span>
             <h2 className="text-3xl sm:text-4xl font-black text-[#142B49] mb-4">
               Booking Assistance for Your Transportation Requirements
@@ -465,7 +465,7 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
               href="tel:+916304935877"
               className="inline-flex items-center gap-2 bg-[#D92332] hover:bg-[#b51c28] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl transition animate-pulse"
             >
-              <Phone className="w-5 h-5" /> Contact Venkat Ambulance Service
+              <Phone className="w-5 h-5" /> Contact Venky Ambulance Services
             </a>
           </div>
         </div>
@@ -607,7 +607,7 @@ export const AmbulanceAndhraPradesh: React.FC = () => {
       {/* FINAL CTA */}
       <CTASection 
         title="Looking for Ambulance Service in Andhra Pradesh?" 
-        description="Contact Venkat Ambulance Service in Nellore for ambulance and freezer box service enquiries. Share your location and requirements to discuss availability and booking arrangements." 
+        description="Contact Venky Ambulance Services in Nellore for ambulance and freezer box service enquiries. Share your location and requirements to discuss availability and booking arrangements." 
       />
 
       {/* INTERNAL LINKS */}

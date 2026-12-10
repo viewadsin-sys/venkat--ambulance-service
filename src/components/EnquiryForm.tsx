@@ -26,7 +26,7 @@ export const EnquiryForm: React.FC = () => {
 
   const buildWhatsAppUrl = (phone = formData.phone) => {
     const text = [
-      'Hello Venkat Ambulance Service,',
+      'Hello Venky Ambulance Services,',
       '',
       `My Name: ${formData.name.trim() || 'Customer'}`,
       `Phone: ${phone}`,
@@ -117,7 +117,7 @@ export const EnquiryForm: React.FC = () => {
           </div>
           <h3 className="text-2xl font-bold text-[#142B49]">Continue in WhatsApp</h3>
           <p className="text-sm text-gray-700 max-w-md mx-auto">
-            WhatsApp has been opened in a new tab with your enquiry filled in. Press <strong>Send</strong> there to deliver it to Venkat Ambulance Service at 6304935877.
+            WhatsApp has been opened in a new tab with your enquiry filled in. Press <strong>Send</strong> there to deliver it to Venky Ambulance Services at 6304935877.
           </p>
           {emailStatus !== 'idle' && (
             <p className="text-xs text-gray-500 max-w-md mx-auto">

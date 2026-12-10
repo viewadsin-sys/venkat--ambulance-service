@@ -1,6 +1,6 @@
-# Venkat Ambulance Service — Nellore
+# Venky Ambulance Services — Nellore
 
-Marketing website for **Venkat Ambulance Service**, an ambulance and freezer box
+Marketing website for **Venky Ambulance Services**, an ambulance and freezer box
 service based in Nellore, Andhra Pradesh.
 
 - Phone: **6304935877** — [`tel:+916304935877`](tel:+916304935877)
@@ -72,6 +72,7 @@ All URLs are client-side routes with a trailing slash.
 | `/freezer-box-ambulance-service-nellore/` | Freezer box ambulance |
 | `/freezer-box-services-nellore/` | Standalone freezer box services |
 | `/contact-us/` | Contact page |
+| `/gallery/` | Ambulance photo gallery (`public/gallery/`, listed in `src/data/gallery.ts`) |
 | `/ambulance-service-in-<city>/` | 10 city pages: Nellore, Tirupati, Vijayawada, Guntur, Visakhapatnam, Kurnool, Kadapa, Ongole, Chittoor, Rajahmundry |
 | `/ambulance-from-<from>-to-<to>/` | 19 intercity route pages, e.g. `/ambulance-from-nellore-to-tirupati/` |
 | anything else | "Page Not Found" / "Route Not Found" screen with call and navigation links |
@@ -193,7 +194,7 @@ unknown paths. Otherwise refreshing a page like
   site.
 - Route pages include `Service` JSON-LD structured data.
 - `public/sitemap.xml` lists all 40 published URLs and `public/robots.txt` points
-to it. Both are written against `https://venkatambulanceservicenellore.com`, so if
+to it. Both are written against `https://venkyambulanceservicesnellore.com`, so if
 the site is ever served from a different domain, update the `loc` values and the
 `Sitemap:` line. When adding a city or route to the data files, add its URL to the
 sitemap too.

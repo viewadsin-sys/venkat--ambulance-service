@@ -8,7 +8,7 @@ interface CTASectionProps {
 
 export const CTASection: React.FC<CTASectionProps> = ({
   title = "Need Ambulance or Freezer Box Services?",
-  description = "Contact Venkat Ambulance Service for 24/7 booking assistance in Nellore and across Andhra Pradesh. Our team is ready to assist you immediately."
+  description = "Contact Venky Ambulance Services for 24/7 booking assistance in Nellore and across Andhra Pradesh. Our team is ready to assist you immediately."
 }) => {
   return (
     <section className="py-16 bg-[#142B49] text-white relative overflow-hidden">
@@ -36,7 +36,7 @@ export const CTASection: React.FC<CTASectionProps> = ({
             <span>Call 6304935877</span>
           </a>
           <a
-            href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20need%20urgent%20booking%20assistance."
+            href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20need%20urgent%20booking%20assistance."
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl transition transform hover:scale-105"

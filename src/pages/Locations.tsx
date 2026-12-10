@@ -21,7 +21,7 @@ export const Locations: React.FC = () => {
   });
 
   useEffect(() => {
-    document.title = "Ambulance Service Locations from Nellore | Venkat Ambulance";
+    document.title = "Ambulance Service Locations from Nellore | Venky Ambulance";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
       metaDesc.setAttribute('content', 'Explore ambulance booking enquiry locations from Nellore to Tirupati, Vijayawada, Guntur, Visakhapatnam, Kurnool, Kadapa, Ongole, Chittoor, Rajahmundry and Hyderabad. Call 6304935877.');
@@ -35,7 +35,7 @@ export const Locations: React.FC = () => {
 
   const handleFormSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const whatsappText = `Hello Venkat Ambulance Service,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0ARoute: Nellore to ${encodeURIComponent(formData.destinationCity)}%0AService Required: ${encodeURIComponent(formData.service)}%0APickup Address: ${encodeURIComponent(formData.pickupLocation)} (Nellore)%0ADestination Address: ${encodeURIComponent(formData.destination)} (${formData.destinationCity})%0APreferred Date: ${encodeURIComponent(formData.date || 'Immediate')}%0APreferred Time: ${encodeURIComponent(formData.time || 'Anytime')}%0ARequirements: ${encodeURIComponent(formData.requirements)}%0A%0A(Booking enquiry - Subject to availability confirmation)`;
+    const whatsappText = `Hello Venky Ambulance Services,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0ARoute: Nellore to ${encodeURIComponent(formData.destinationCity)}%0AService Required: ${encodeURIComponent(formData.service)}%0APickup Address: ${encodeURIComponent(formData.pickupLocation)} (Nellore)%0ADestination Address: ${encodeURIComponent(formData.destination)} (${formData.destinationCity})%0APreferred Date: ${encodeURIComponent(formData.date || 'Immediate')}%0APreferred Time: ${encodeURIComponent(formData.time || 'Anytime')}%0ARequirements: ${encodeURIComponent(formData.requirements)}%0A%0A(Booking enquiry - Subject to availability confirmation)`;
     openWhatsApp(`https://wa.me/916304935877?text=${whatsappText}`);
     void sendEnquiryEmail({
       name: formData.name,
@@ -100,7 +100,7 @@ export const Locations: React.FC = () => {
           "serviceType": "Ambulance Service Locations from Nellore",
           "provider": {
             "@type": "LocalBusiness",
-            "name": "Venkat Ambulance Service",
+            "name": "Venky Ambulance Services",
             "telephone": "+916304935877",
             "address": {
               "@type": "PostalAddress",
@@ -118,7 +118,7 @@ export const Locations: React.FC = () => {
       <section className="bg-gradient-to-r from-[#142B49] via-[#1a385d] to-[#142B49] text-white py-20 lg:py-28 relative overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <img
-            src="https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=1920&q=80"
+            src="/gallery/venky-ambulance-omni-and-force-tempo-nellore.jpeg"
             alt="Ambulance Service Locations from Nellore"
             className="w-full h-full object-cover"
           />
@@ -137,7 +137,7 @@ export const Locations: React.FC = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-gray-200 leading-relaxed max-w-2xl">
-                Looking for ambulance transportation from Nellore to another city? Venkat Ambulance Service provides booking assistance for enquiries across multiple destinations. Explore our location pages, select your destination and contact us to check available ambulance options and booking arrangements.
+                Looking for ambulance transportation from Nellore to another city? Venky Ambulance Services provides booking assistance for enquiries across multiple destinations. Explore our location pages, select your destination and contact us to check available ambulance options and booking arrangements.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
@@ -149,7 +149,7 @@ export const Locations: React.FC = () => {
                   <span>Call 6304935877</span>
                 </a>
                 <a
-                  href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20enquire%20about%20intercity%20ambulance%20booking."
+                  href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20enquire%20about%20intercity%20ambulance%20booking."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl transition transform hover:scale-105"
@@ -172,7 +172,7 @@ export const Locations: React.FC = () => {
               <div className="bg-white rounded-3xl p-6 sm:p-8 text-[#182230] shadow-2xl border border-gray-100 space-y-6">
                 <div className="rounded-2xl overflow-hidden shadow-md h-48">
                   <img
-                    src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80"
+                    src="/gallery/omni-ambulance-front-three-quarter-nellore.jpeg"
                     alt="Intercity Ambulance Transport"
                     className="w-full h-full object-cover"
                   />
@@ -208,7 +208,7 @@ export const Locations: React.FC = () => {
               Our Ambulance Booking Enquiry Locations
             </h2>
             <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
-              Explore the destinations for which you can contact Venkat Ambulance Service regarding ambulance transportation from Nellore.
+              Explore the destinations for which you can contact Venky Ambulance Services regarding ambulance transportation from Nellore.
             </p>
           </div>
 
@@ -236,7 +236,7 @@ export const Locations: React.FC = () => {
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                   <a
-                    href={`https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20enquire%20about%20ambulance%20from%20Nellore%20to%20${encodeURIComponent(card.city)}.`}
+                    href={`https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20enquire%20about%20ambulance%20from%20Nellore%20to%20${encodeURIComponent(card.city)}.`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-1.5 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold py-3 px-4 rounded-xl text-xs transition"
@@ -499,7 +499,7 @@ export const Locations: React.FC = () => {
         </div>
       </section>
 
-      {/* WHY CONTACT VENKAT AMBULANCE SERVICE */}
+      {/* WHY CONTACT VENKY AMBULANCE SERVICES */}
       <section className="py-16 sm:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
@@ -507,7 +507,7 @@ export const Locations: React.FC = () => {
               Verified Commitments
             </span>
             <h2 className="text-3xl sm:text-4xl font-black text-[#142B49]">
-              Why Contact Venkat Ambulance Service?
+              Why Contact Venky Ambulance Services?
             </h2>
           </div>
 
@@ -542,7 +542,7 @@ export const Locations: React.FC = () => {
       {/* FINAL CTA */}
       <CTASection 
         title="Need Ambulance Booking Assistance from Nellore?" 
-        description="Select your destination and contact Venkat Ambulance Service to enquire about available ambulance options and intercity booking arrangements." 
+        description="Select your destination and contact Venky Ambulance Services to enquire about available ambulance options and intercity booking arrangements." 
       />
     </div>
   );

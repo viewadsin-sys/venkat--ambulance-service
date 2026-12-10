@@ -24,7 +24,7 @@ export const citiesData: CityItem[] = [
     region: 'Potti Sriramulu Nellore District / HQ',
     tagline: 'Headquarters dispatch for Nellore city',
     intro1:
-      'Nellore is our headquarters, and it is where the most ambulance and freezer box enquiries originate. Venkat Ambulance Service handles booking assistance for patient shifting, hospital discharge transport and mortuary freezer box requirements within Nellore city and the surrounding mandals.',
+      'Nellore is our headquarters, and it is where the most ambulance and freezer box enquiries originate. Venky Ambulance Services handles booking assistance for patient shifting, hospital discharge transport and mortuary freezer box requirements within Nellore city and the surrounding mandals.',
     intro2:
       'Because we operate from Nellore, pickup coordination is straightforward: you share the exact pickup point, the destination hospital or residence, and the preferred time, and our team confirms vehicle availability before dispatch.',
     areas: [
@@ -66,9 +66,9 @@ export const citiesData: CityItem[] = [
           'Yes. Outstation patient shifting from Nellore to other Andhra Pradesh cities is coordinated through the same helpline, with charges confirmed before dispatch.'
       }
     ],
-    seoTitle: 'Ambulance Service in Nellore | Venkat Ambulance Service',
+    seoTitle: 'Ambulance Service in Nellore | Venky Ambulance Services',
     metaDescription:
-      'Looking for an ambulance service in Nellore? Venkat Ambulance Service provides 24/7 booking assistance for patient shifting, hospital transfers and freezer box services. Call 6304935877.'
+      'Looking for an ambulance service in Nellore? Venky Ambulance Services provides 24/7 booking assistance for patient shifting, hospital transfers and freezer box services. Call 6304935877.'
   },
   {
     name: 'Tirupati',
@@ -76,7 +76,7 @@ export const citiesData: CityItem[] = [
     region: 'Tirupati District / Rayalaseema',
     tagline: 'Patient shifting to and from Tirupati hospitals',
     intro1:
-      'Tirupati attracts patients from across the state for treatment, and also serves as a starting point for journeys back to Nellore and other districts. Venkat Ambulance Service accepts booking enquiries for ambulance transportation connected with Tirupati hospitals and residential areas.',
+      'Tirupati attracts patients from across the state for treatment, and also serves as a starting point for journeys back to Nellore and other districts. Venky Ambulance Services accepts booking enquiries for ambulance transportation connected with Tirupati hospitals and residential areas.',
     intro2:
       'Families often contact us after a discharge or a referral, when the priority is a confirmed vehicle and a clear pickup time. Share the hospital name, ward or block, and the drop address, and our team will discuss suitable vehicle options.',
     areas: [
@@ -118,9 +118,9 @@ export const citiesData: CityItem[] = [
           'Yes, freezer box ambulance transport can be enquired about for Tirupati pickups and moved to another district, subject to confirmation.'
       }
     ],
-    seoTitle: 'Ambulance Service in Tirupati | Venkat Ambulance Service',
+    seoTitle: 'Ambulance Service in Tirupati | Venky Ambulance Services',
     metaDescription:
-      'Need an ambulance in Tirupati? Venkat Ambulance Service provides 24/7 booking assistance for patient shifting, hospital discharges and freezer box transport. Call 6304935877.'
+      'Need an ambulance in Tirupati? Venky Ambulance Services provides 24/7 booking assistance for patient shifting, hospital discharges and freezer box transport. Call 6304935877.'
   },
   {
     name: 'Vijayawada',
@@ -128,7 +128,7 @@ export const citiesData: CityItem[] = [
     region: 'NTR District / Central Andhra Pradesh',
     tagline: 'Long-distance patient transport coordination',
     intro1:
-      'Vijayawada is a major referral centre for advanced treatment in Andhra Pradesh, so most enquiries we receive involve long-distance journeys between Vijayawada and Nellore or other districts. Venkat Ambulance Service coordinates these transfers with confirmed timings before dispatch.',
+      'Vijayawada is a major referral centre for advanced treatment in Andhra Pradesh, so most enquiries we receive involve long-distance journeys between Vijayawada and Nellore or other districts. Venky Ambulance Services coordinates these transfers with confirmed timings before dispatch.',
     intro2:
       'For journeys of this distance we usually discuss vehicle category first, since the choice between Omni, Eeco and Force Tempo affects comfort and space for attendants. Share your route, patient requirements and preferred date so options can be compared.',
     areas: [
@@ -170,9 +170,9 @@ export const citiesData: CityItem[] = [
           'Yes, freezer box ambulance transport for Vijayawada pickups is coordinated on request, with availability confirmed before the journey.'
       }
     ],
-    seoTitle: 'Ambulance Service in Vijayawada | Venkat Ambulance Service',
+    seoTitle: 'Ambulance Service in Vijayawada | Venky Ambulance Services',
     metaDescription:
-      'Looking for ambulance booking assistance in Vijayawada? Venkat Ambulance Service coordinates patient transport and freezer box enquiries, including Vijayawada to Nellore. Call 6304935877.'
+      'Looking for ambulance booking assistance in Vijayawada? Venky Ambulance Services coordinates patient transport and freezer box enquiries, including Vijayawada to Nellore. Call 6304935877.'
   },
   {
     name: 'Guntur',
@@ -180,7 +180,7 @@ export const citiesData: CityItem[] = [
     region: 'Guntur District / Central Andhra Pradesh',
     tagline: 'Hospital transfer enquiries across Guntur',
     intro1:
-      'Guntur has a dense cluster of hospitals and diagnostic centres, and families frequently need a vehicle at short notice for admission, referral or discharge. Venkat Ambulance Service accepts booking enquiries for ambulance transportation in and around Guntur.',
+      'Guntur has a dense cluster of hospitals and diagnostic centres, and families frequently need a vehicle at short notice for admission, referral or discharge. Venky Ambulance Services accepts booking enquiries for ambulance transportation in and around Guntur.',
     intro2:
       'If the journey starts in Guntur and ends elsewhere in Andhra Pradesh, the same helpline handles it. Share the pickup hospital or residence, the destination, and any attendant requirements so an appropriate vehicle can be suggested.',
     areas: [
@@ -222,9 +222,9 @@ export const citiesData: CityItem[] = [
           'Charges depend on the vehicle type, the distance between pickup and destination, and any waiting time. A quotation is shared before you confirm.'
       }
     ],
-    seoTitle: 'Ambulance Service in Guntur | Venkat Ambulance Service',
+    seoTitle: 'Ambulance Service in Guntur | Venky Ambulance Services',
     metaDescription:
-      'Need ambulance booking assistance in Guntur? Venkat Ambulance Service handles patient shifting, hospital transfers and freezer box enquiries across Guntur district. Call 6304935877.'
+      'Need ambulance booking assistance in Guntur? Venky Ambulance Services handles patient shifting, hospital transfers and freezer box enquiries across Guntur district. Call 6304935877.'
   },
   {
     name: 'Visakhapatnam',
@@ -232,7 +232,7 @@ export const citiesData: CityItem[] = [
     region: 'Visakhapatnam District / North Coastal AP',
     tagline: 'Coastal AP ambulance coordination',
     intro1:
-      'Visakhapatnam is the referral hub for north coastal Andhra Pradesh, and journeys to and from the city are often long. Venkat Ambulance Service accepts booking enquiries for ambulance transportation connected with Visakhapatnam hospitals and localities.',
+      'Visakhapatnam is the referral hub for north coastal Andhra Pradesh, and journeys to and from the city are often long. Venky Ambulance Services accepts booking enquiries for ambulance transportation connected with Visakhapatnam hospitals and localities.',
     intro2:
       'Because of the distance involved, we encourage advance enquiries where possible. Sharing the hospital block, preferred departure time and the patient condition helps the team confirm a vehicle and a realistic arrival estimate.',
     areas: [
@@ -274,9 +274,9 @@ export const citiesData: CityItem[] = [
           'Yes, freezer box ambulance transport to or from Visakhapatnam can be enquired about, with availability and travel time confirmed in advance.'
       }
     ],
-    seoTitle: 'Ambulance Service in Visakhapatnam | Venkat Ambulance Service',
+    seoTitle: 'Ambulance Service in Visakhapatnam | Venky Ambulance Services',
     metaDescription:
-      'Looking for ambulance booking assistance in Visakhapatnam? Venkat Ambulance Service coordinates patient transport and freezer box enquiries across north coastal AP. Call 6304935877.'
+      'Looking for ambulance booking assistance in Visakhapatnam? Venky Ambulance Services coordinates patient transport and freezer box enquiries across north coastal AP. Call 6304935877.'
   },
   {
     name: 'Kurnool',
@@ -284,7 +284,7 @@ export const citiesData: CityItem[] = [
     region: 'Kurnool District / Rayalaseema',
     tagline: 'Highway transit and hospital transfer enquiries',
     intro1:
-      'Kurnool sits on a major highway corridor, which makes it a frequent point for patient transfers between Rayalaseema and the rest of Andhra Pradesh. Venkat Ambulance Service accepts booking enquiries for ambulance transportation connected with Kurnool hospitals and nearby towns.',
+      'Kurnool sits on a major highway corridor, which makes it a frequent point for patient transfers between Rayalaseema and the rest of Andhra Pradesh. Venky Ambulance Services accepts booking enquiries for ambulance transportation connected with Kurnool hospitals and nearby towns.',
     intro2:
       'For highway journeys, confirming the pickup point and expected departure time in advance avoids last-minute delays. Our team discusses the route, vehicle category and charges before the booking is finalised.',
     areas: [
@@ -326,9 +326,9 @@ export const citiesData: CityItem[] = [
           'Driver and vehicle details are shared after the booking is confirmed, so the family knows who to expect at the pickup point.'
       }
     ],
-    seoTitle: 'Ambulance Service in Kurnool | Venkat Ambulance Service',
+    seoTitle: 'Ambulance Service in Kurnool | Venky Ambulance Services',
     metaDescription:
-      'Need ambulance booking assistance in Kurnool? Venkat Ambulance Service handles patient transport, highway transfers and freezer box enquiries across Kurnool district. Call 6304935877.'
+      'Need ambulance booking assistance in Kurnool? Venky Ambulance Services handles patient transport, highway transfers and freezer box enquiries across Kurnool district. Call 6304935877.'
   },
   {
     name: 'Kadapa',
@@ -336,7 +336,7 @@ export const citiesData: CityItem[] = [
     region: 'YSR Kadapa District / Rayalaseema',
     tagline: 'Ambulance enquiries for YSR district',
     intro1:
-      'Kadapa (YSR district) relies on a mix of government and private facilities for treatment, and families often need a vehicle for referral travel to bigger centres. Venkat Ambulance Service accepts booking enquiries for ambulance transportation in and around Kadapa.',
+      'Kadapa (YSR district) relies on a mix of government and private facilities for treatment, and families often need a vehicle for referral travel to bigger centres. Venky Ambulance Services accepts booking enquiries for ambulance transportation in and around Kadapa.',
     intro2:
       'Share whether the journey is local within Kadapa or outstation to another district, since that decides the vehicle category and the time required. Our team then confirms availability and a quotation.',
     areas: [
@@ -378,9 +378,9 @@ export const citiesData: CityItem[] = [
           'The pickup address, destination hospital or residence, patient condition, preferred time and a contact number are enough for the team to begin.'
       }
     ],
-    seoTitle: 'Ambulance Service in Kadapa | Venkat Ambulance Service',
+    seoTitle: 'Ambulance Service in Kadapa | Venky Ambulance Services',
     metaDescription:
-      'Looking for ambulance booking assistance in Kadapa (YSR district)? Venkat Ambulance Service handles patient transport and freezer box enquiries. Call 6304935877.'
+      'Looking for ambulance booking assistance in Kadapa (YSR district)? Venky Ambulance Services handles patient transport and freezer box enquiries. Call 6304935877.'
   },
   {
     name: 'Ongole',
@@ -388,7 +388,7 @@ export const citiesData: CityItem[] = [
     region: 'Prakasam District / Coastal Andhra Pradesh',
     tagline: 'Midway point between Nellore and Vijayawada',
     intro1:
-      'Ongole sits between Nellore and Vijayawada, so it is a common midpoint for patient journeys along the coastal corridor. Venkat Ambulance Service accepts booking enquiries for ambulance transportation connected with Ongole hospitals and nearby towns.',
+      'Ongole sits between Nellore and Vijayawada, so it is a common midpoint for patient journeys along the coastal corridor. Venky Ambulance Services accepts booking enquiries for ambulance transportation connected with Ongole hospitals and nearby towns.',
     intro2:
       'If a patient is being moved from Ongole towards Nellore or further north, sharing the departure time helps the team plan the vehicle and estimate the arrival window more accurately.',
     areas: [
@@ -430,9 +430,9 @@ export const citiesData: CityItem[] = [
           'Share the pickup and destination points and the vehicle category you prefer; the team will share a quotation before you confirm.'
       }
     ],
-    seoTitle: 'Ambulance Service in Ongole | Venkat Ambulance Service',
+    seoTitle: 'Ambulance Service in Ongole | Venky Ambulance Services',
     metaDescription:
-      'Need ambulance booking assistance in Ongole? Venkat Ambulance Service coordinates patient shifting and freezer box enquiries across Prakasam district. Call 6304935877.'
+      'Need ambulance booking assistance in Ongole? Venky Ambulance Services coordinates patient shifting and freezer box enquiries across Prakasam district. Call 6304935877.'
   },
   {
     name: 'Chittoor',
@@ -440,7 +440,7 @@ export const citiesData: CityItem[] = [
     region: 'Chittoor District / Rayalaseema Border',
     tagline: 'Border district transport enquiries',
     intro1:
-      'Chittoor district sits on the state border, and journeys here often cross into neighbouring regions for treatment. Venkat Ambulance Service accepts booking enquiries for ambulance transportation connected with Chittoor district hospitals and towns.',
+      'Chittoor district sits on the state border, and journeys here often cross into neighbouring regions for treatment. Venky Ambulance Services accepts booking enquiries for ambulance transportation connected with Chittoor district hospitals and towns.',
     intro2:
       'Because routes here can involve hill roads and longer distances, we ask for the exact pickup point and destination so a realistic travel estimate can be shared before booking.',
     areas: [
@@ -482,9 +482,9 @@ export const citiesData: CityItem[] = [
           'Freezer box ambulance transport can be discussed for Chittoor district pickups, depending on the vehicle available for the requested time.'
       }
     ],
-    seoTitle: 'Ambulance Service in Chittoor | Venkat Ambulance Service',
+    seoTitle: 'Ambulance Service in Chittoor | Venky Ambulance Services',
     metaDescription:
-      'Looking for ambulance booking assistance in Chittoor? Venkat Ambulance Service handles patient transport and freezer box enquiries across Chittoor district. Call 6304935877.'
+      'Looking for ambulance booking assistance in Chittoor? Venky Ambulance Services handles patient transport and freezer box enquiries across Chittoor district. Call 6304935877.'
   },
   {
     name: 'Rajahmundry',
@@ -492,7 +492,7 @@ export const citiesData: CityItem[] = [
     region: 'East Godavari District / Godavari Region',
     tagline: 'Godavari region ambulance enquiries',
     intro1:
-      'Rajahmundry serves the Godavari districts and receives patients from a wide surrounding area. Venkat Ambulance Service accepts booking enquiries for ambulance transportation connected with Rajahmundry hospitals and nearby towns.',
+      'Rajahmundry serves the Godavari districts and receives patients from a wide surrounding area. Venky Ambulance Services accepts booking enquiries for ambulance transportation connected with Rajahmundry hospitals and nearby towns.',
     intro2:
       'Journeys from this region to Nellore or other districts are long, so early coordination helps. Provide the pickup address, destination and any oxygen or attendant requirements when you call.',
     areas: [
@@ -534,9 +534,9 @@ export const citiesData: CityItem[] = [
           'Freezer box ambulance transport for Godavari region pickups can be enquired about, with availability confirmed for your date.'
       }
     ],
-    seoTitle: 'Ambulance Service in Rajahmundry | Venkat Ambulance Service',
+    seoTitle: 'Ambulance Service in Rajahmundry | Venky Ambulance Services',
     metaDescription:
-      'Need ambulance booking assistance in Rajahmundry? Venkat Ambulance Service coordinates patient transport and freezer box enquiries across the Godavari region. Call 6304935877.'
+      'Need ambulance booking assistance in Rajahmundry? Venky Ambulance Services coordinates patient transport and freezer box enquiries across the Godavari region. Call 6304935877.'
   }
 ];
 

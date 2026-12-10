@@ -25,8 +25,8 @@ const slides: HeroSlide[] = [
     description:
       'Enquire about Omni ambulance transportation for local and outstation patient shifting. Contact our team to check vehicle availability.',
     whatsappLabel: 'WhatsApp Booking',
-    image: 'https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=1920&q=80',
-    imageAlt: 'Representative ambulance vehicle parked on a road'
+    image: '/gallery/omni-ambulance-side-view-nellore.jpeg',
+    imageAlt: 'Omni ambulance side view with booking phone numbers in Nellore'
   },
   {
     id: 'eeco',
@@ -35,8 +35,8 @@ const slides: HeroSlide[] = [
     description:
       'Contact our team for Eeco ambulance transportation enquiries and booking assistance. Share your pickup and destination details to check availability.',
     whatsappLabel: 'WhatsApp Booking',
-    image: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1920&q=80',
-    imageAlt: 'Representative ambulance exterior waiting outside a hospital'
+    image: '/gallery/eeco-ambulance-interior-stretcher-nellore.jpeg',
+    imageAlt: 'Eeco ambulance interior with stretcher and bench in Nellore'
   },
   {
     id: 'force-tempo',
@@ -45,8 +45,8 @@ const slides: HeroSlide[] = [
     description:
       'Discuss your long-distance patient transportation requirements and enquire about Force Tempo ambulance availability.',
     whatsappLabel: 'WhatsApp Booking',
-    image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1920&q=80',
-    imageAlt: 'Medical support equipment being prepared for patient transport'
+    image: '/gallery/force-tempo-mobile-icu-ambulance-night-nellore.jpeg',
+    imageAlt: 'Force Tempo mobile ICU ambulance at night in Nellore'
   },
   {
     id: 'freezer-box-ambulance',
@@ -55,18 +55,18 @@ const slides: HeroSlide[] = [
     description:
       'Enquire about respectful freezer box ambulance transportation arrangements in Nellore and for outstation journeys.',
     whatsappLabel: 'WhatsApp Booking',
-    image: 'https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1920&q=80',
-    imageAlt: 'Representative ambulance interior prepared for dignified transport'
+    image: '/gallery/force-tempo-ambulance-rear-door-open-nellore.jpeg',
+    imageAlt: 'Force Tempo ambulance with the rear door open'
   },
   {
     id: 'freezer-box-services',
     label: 'Freezer Box Assistance',
     heading: 'Freezer Box Services in Nellore',
     description:
-      'Contact Venkat Ambulance Service to discuss your freezer box requirements and available service arrangements.',
+      'Contact Venky Ambulance Services to discuss your freezer box requirements and available service arrangements.',
     whatsappLabel: 'WhatsApp Enquiry',
-    image: 'https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=1920&q=80',
-    imageAlt: 'Medical support setting representing freezer box service arrangements'
+    image: '/gallery/ambulance-interior-rear-doors-open-nellore.jpeg',
+    imageAlt: 'Ambulance interior with both rear doors open'
   }
 ];
 
@@ -147,7 +147,7 @@ export const HeroSlider: React.FC = () => {
       className="hero-slider"
       role="region"
       aria-roledescription="carousel"
-      aria-label="Venkat Ambulance Service highlights"
+      aria-label="Venky Ambulance Services highlights"
       onPointerEnter={handlePointerEnter}
       onPointerLeave={handlePointerLeave}
       onTouchStart={handleTouchStart}

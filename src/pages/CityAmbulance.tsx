@@ -33,7 +33,7 @@ export const CityAmbulance: React.FC<CityAmbulanceProps> = ({ city }) => {
           "serviceType": `Ambulance Service in ${city.name}`,
           "provider": {
             "@type": "LocalBusiness",
-            "name": "Venkat Ambulance Service",
+            "name": "Venky Ambulance Services",
             "telephone": "+916304935877",
             "address": {
               "@type": "PostalAddress",
@@ -51,7 +51,7 @@ export const CityAmbulance: React.FC<CityAmbulanceProps> = ({ city }) => {
       <section className="bg-[#142B49] text-white py-20 lg:py-28 relative overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-25">
           <img
-            src="https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=1920&q=80"
+            src="/gallery/venky-ambulance-omni-and-force-tempo-nellore.jpeg"
             alt={`Ambulance Service in ${city.name}`}
             className="w-full h-full object-cover"
           />
@@ -82,7 +82,7 @@ export const CityAmbulance: React.FC<CityAmbulanceProps> = ({ city }) => {
                   <span>Call 6304935877</span>
                 </a>
                 <a
-                  href={`https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20need%20booking%20assistance%20in%20${encodeURIComponent(city.name)}.`}
+                  href={`https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20need%20booking%20assistance%20in%20${encodeURIComponent(city.name)}.`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl transition transform hover:scale-105"
@@ -153,7 +153,7 @@ export const CityAmbulance: React.FC<CityAmbulanceProps> = ({ city }) => {
                     <Phone className="w-5 h-5" /> 6304935877
                   </a>
                   <a
-                    href={`https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20enquire%20about%20ambulance%20service%20in%20${encodeURIComponent(city.name)}.`}
+                    href={`https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20enquire%20about%20ambulance%20service%20in%20${encodeURIComponent(city.name)}.`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full flex items-center justify-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold py-4 px-6 rounded-2xl shadow-lg transition text-base"
@@ -184,7 +184,7 @@ export const CityAmbulance: React.FC<CityAmbulanceProps> = ({ city }) => {
               {city.intro2}
             </p>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-              Venkat Ambulance Service operates from Nellore and accepts enquiries for {city.name} and the surrounding district. Booking assistance is available 24/7 by phone, WhatsApp or the website enquiry form.
+              Venky Ambulance Services operates from Nellore and accepts enquiries for {city.name} and the surrounding district. Booking assistance is available 24/7 by phone, WhatsApp or the website enquiry form.
             </p>
           </div>
         </div>
@@ -311,7 +311,7 @@ export const CityAmbulance: React.FC<CityAmbulanceProps> = ({ city }) => {
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             {[
-              { step: 'Step 1', title: 'Call or WhatsApp', desc: 'Contact Venkat Ambulance Service at 6304935877.' },
+              { step: 'Step 1', title: 'Call or WhatsApp', desc: 'Contact Venky Ambulance Services at 6304935877.' },
               { step: 'Step 2', title: 'Share Locations', desc: `Provide your pickup address in ${city.name} and the destination.` },
               { step: 'Step 3', title: 'Choose a Vehicle', desc: 'Discuss Omni, Eeco, Force Tempo or freezer box options.' },
               { step: 'Step 4', title: 'Confirm the Booking', desc: 'Confirm availability, timing and charges with our team.' }
@@ -370,7 +370,7 @@ export const CityAmbulance: React.FC<CityAmbulanceProps> = ({ city }) => {
 
       <CTASection
         title={`Need an Ambulance in ${city.name}?`}
-        description={`Contact Venkat Ambulance Service for booking assistance in ${city.name}. Share your pickup point and destination to discuss availability and arrangements.`}
+        description={`Contact Venky Ambulance Services for booking assistance in ${city.name}. Share your pickup point and destination to discuss availability and arrangements.`}
       />
     </div>
   );

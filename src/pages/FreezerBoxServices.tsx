@@ -18,10 +18,10 @@ export const FreezerBoxServices: React.FC = () => {
   });
 
   useEffect(() => {
-    document.title = "Freezer Box Services in Nellore | Venkat Ambulance";
+    document.title = "Freezer Box Services in Nellore | Venky Ambulance";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', 'Looking for Freezer Box Services in Nellore? Contact Venkat Ambulance Service for booking assistance and service enquiries across Nellore and Andhra Pradesh. Call 6304935877.');
+      metaDesc.setAttribute('content', 'Looking for Freezer Box Services in Nellore? Contact Venky Ambulance Services for booking assistance and service enquiries across Nellore and Andhra Pradesh. Call 6304935877.');
     }
     window.scrollTo(0, 0);
   }, []);
@@ -32,7 +32,7 @@ export const FreezerBoxServices: React.FC = () => {
 
   const handleFormSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const whatsappText = `Hello Venkat Ambulance Service,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0ARequired Service: ${encodeURIComponent(formData.service)}%0APickup Location: ${encodeURIComponent(formData.pickup)}%0ADestination: ${encodeURIComponent(formData.destination || 'N/A')}%0APreferred Date: ${encodeURIComponent(formData.date || 'Immediate')}%0ARequirements: ${encodeURIComponent(formData.requirements)}`;
+    const whatsappText = `Hello Venky Ambulance Services,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0ARequired Service: ${encodeURIComponent(formData.service)}%0APickup Location: ${encodeURIComponent(formData.pickup)}%0ADestination: ${encodeURIComponent(formData.destination || 'N/A')}%0APreferred Date: ${encodeURIComponent(formData.date || 'Immediate')}%0ARequirements: ${encodeURIComponent(formData.requirements)}`;
     openWhatsApp(`https://wa.me/916304935877?text=${whatsappText}`);
     void sendEnquiryEmail({
       name: formData.name,
@@ -49,7 +49,7 @@ export const FreezerBoxServices: React.FC = () => {
   const freezerServiceFaqs = [
     {
       question: "How can I enquire about freezer box services in Nellore?",
-      answer: "You can enquire about freezer box services by calling Venkat Ambulance Service at 6304935877, messaging us on WhatsApp, or submitting our website enquiry form."
+      answer: "You can enquire about freezer box services by calling Venky Ambulance Services at 6304935877, messaging us on WhatsApp, or submitting our website enquiry form."
     },
     {
       question: "What is the contact number for freezer box service?",
@@ -57,7 +57,7 @@ export const FreezerBoxServices: React.FC = () => {
     },
     {
       question: "Is freezer box booking assistance available 24/7?",
-      answer: "Yes, Venkat Ambulance Service provides round-the-clock booking assistance and enquiry support for freezer box services."
+      answer: "Yes, Venky Ambulance Services provides round-the-clock booking assistance and enquiry support for freezer box services."
     },
     {
       question: "Can I enquire about freezer box services outside Nellore?",
@@ -91,7 +91,7 @@ export const FreezerBoxServices: React.FC = () => {
           "serviceType": "Freezer Box Services",
           "provider": {
             "@type": "LocalBusiness",
-            "name": "Venkat Ambulance Service",
+            "name": "Venky Ambulance Services",
             "telephone": "+916304935877",
             "address": {
               "@type": "PostalAddress",
@@ -110,8 +110,8 @@ export const FreezerBoxServices: React.FC = () => {
       <section className="freezer-services-hero text-white py-20 lg:py-28 relative overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <img
-            src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=1920&q=80"
-            alt="Freezer Box Services in Nellore"
+            src="/gallery/ambulance-interior-rear-doors-open-nellore.jpeg"
+            alt="Ambulance interior with stretcher in Nellore"
             className="w-full h-full object-cover"
           />
         </div>
@@ -129,7 +129,7 @@ export const FreezerBoxServices: React.FC = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-gray-200 leading-relaxed max-w-2xl">
-                During difficult times, families may need assistance arranging freezer box services. Venkat Ambulance Service provides booking assistance for freezer box service enquiries in Nellore and across Andhra Pradesh. Contact our team to discuss your requirements, location and service availability.
+                During difficult times, families may need assistance arranging freezer box services. Venky Ambulance Services provides booking assistance for freezer box service enquiries in Nellore and across Andhra Pradesh. Contact our team to discuss your requirements, location and service availability.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
@@ -141,7 +141,7 @@ export const FreezerBoxServices: React.FC = () => {
                   <span>Call Now – 6304935877</span>
                 </a>
                 <a
-                  href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20enquire%20about%20Freezer%20Box%20Services%20in%20Nellore."
+                  href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20enquire%20about%20Freezer%20Box%20Services%20in%20Nellore."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl transition transform hover:scale-105"
@@ -164,8 +164,8 @@ export const FreezerBoxServices: React.FC = () => {
               <div className="bg-white rounded-3xl p-6 sm:p-8 text-[#182230] shadow-2xl border border-gray-100">
                 <div className="rounded-2xl overflow-hidden mb-6 shadow-md">
                   <img
-                    src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=800&q=80"
-                    alt="Freezer Box Setup"
+                    src="/gallery/ambulance-interior-stretcher-night-nellore.jpeg"
+                    alt="Stretcher area inside an ambulance"
                     className="w-full h-56 object-cover"
                   />
                 </div>
@@ -196,7 +196,7 @@ export const FreezerBoxServices: React.FC = () => {
               Freezer Box Service in Nellore
             </h2>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-              Venkat Ambulance Service helps families enquire about freezer box services in Nellore. We understand that arranging these services can be difficult for families, so our team provides a direct contact option to discuss requirements and booking arrangements.
+              Venky Ambulance Services helps families enquire about freezer box services in Nellore. We understand that arranging these services can be difficult for families, so our team provides a direct contact option to discuss requirements and booking arrangements.
             </p>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
               Customers can contact us to enquire about service availability, transportation requirements and arrangements for their location.
@@ -245,8 +245,8 @@ export const FreezerBoxServices: React.FC = () => {
             <div className="lg:col-span-6">
               <div className="rounded-3xl overflow-hidden shadow-2xl border border-gray-200">
                 <img
-                  src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1000&q=80"
-                  alt="Freezer Box Unit"
+                  src="/gallery/force-tempo-ambulance-rear-door-open-nellore.jpeg"
+                  alt="Ambulance with rear door open"
                   className="w-full h-[400px] object-cover"
                 />
               </div>
@@ -292,7 +292,7 @@ export const FreezerBoxServices: React.FC = () => {
         </div>
       </section>
 
-      {/* SECTION 5 – WHY CONTACT VENKAT AMBULANCE SERVICE? */}
+      {/* SECTION 5 – WHY CONTACT VENKY AMBULANCE SERVICES? */}
       <section className="py-16 sm:py-24 bg-[#F5F7FA]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
@@ -300,7 +300,7 @@ export const FreezerBoxServices: React.FC = () => {
               Verified Commitments
             </span>
             <h2 className="text-3xl sm:text-4xl font-black text-[#142B49] mb-4">
-              Contact Venkat Ambulance Service for Freezer Box Enquiries
+              Contact Venky Ambulance Services for Freezer Box Enquiries
             </h2>
             <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
               We provide transparent, straightforward, and respectful assistance backed by verified business commitments:
@@ -338,7 +338,7 @@ export const FreezerBoxServices: React.FC = () => {
             Freezer Box Services in Nellore and Across Andhra Pradesh
           </h2>
           <p className="text-base sm:text-lg text-gray-300 leading-relaxed">
-            Customers can contact Venkat Ambulance Service for freezer box service enquiries from Nellore and other locations across Andhra Pradesh.
+            Customers can contact Venky Ambulance Services for freezer box service enquiries from Nellore and other locations across Andhra Pradesh.
           </p>
           <div className="bg-white/10 p-6 rounded-2xl border border-white/20">
             <p className="text-base font-bold text-white mb-2">Share your location and requirements to discuss availability.</p>
@@ -366,7 +366,7 @@ export const FreezerBoxServices: React.FC = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
             {[
-              { step: 'Step 1', title: 'Contact Business', desc: 'Contact Venkat Ambulance Service by phone or WhatsApp.' },
+              { step: 'Step 1', title: 'Contact Business', desc: 'Contact Venky Ambulance Services by phone or WhatsApp.' },
               { step: 'Step 2', title: 'Explain Requirements', desc: 'Explain your freezer box service requirements.' },
               { step: 'Step 3', title: 'Share Location', desc: 'Share your location and preferred arrangements.' },
               { step: 'Step 4', title: 'Confirm Availability', desc: 'Confirm service availability and booking details.' }
@@ -389,7 +389,7 @@ export const FreezerBoxServices: React.FC = () => {
               <Phone className="w-5 h-5" /> Call Now – 6304935877
             </a>
             <a
-              href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20enquire%20about%20Freezer%20Box%20Services."
+              href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20enquire%20about%20Freezer%20Box%20Services."
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#16834A] hover:bg-[#126b3b] text-white font-bold px-8 py-4 rounded-2xl shadow-lg transition flex items-center gap-2"
@@ -532,7 +532,7 @@ export const FreezerBoxServices: React.FC = () => {
       {/* SECTION 10 – FINAL CTA */}
       <CTASection 
         title="Need Freezer Box Services in Nellore?" 
-        description="Contact Venkat Ambulance Service for freezer box service booking assistance. Share your requirements and location to discuss availability and arrangements." 
+        description="Contact Venky Ambulance Services for freezer box service booking assistance. Share your requirements and location to discuss availability and arrangements." 
       />
 
       {/* INTERNAL LINKS */}

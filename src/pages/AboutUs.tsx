@@ -8,34 +8,34 @@ import '../styles/AboutUs.css';
 
 export const AboutUs: React.FC = () => {
   useEffect(() => {
-    document.title = "About Venkat Ambulance Service | Nellore, Andhra Pradesh";
+    document.title = "About Venky Ambulance Services | Nellore, Andhra Pradesh";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', 'Learn about Venkat Ambulance Service in Nellore. Contact us for ambulance and freezer box service enquiries across Nellore and Andhra Pradesh.');
+      metaDesc.setAttribute('content', 'Learn about Venky Ambulance Services in Nellore. Contact us for ambulance and freezer box service enquiries across Nellore and Andhra Pradesh.');
     }
     window.scrollTo(0, 0);
   }, []);
 
   const aboutFaqs = [
     {
-      question: "Where is Venkat Ambulance Service located?",
-      answer: "Venkat Ambulance Service is based in Nellore, Andhra Pradesh, India, providing booking assistance for local and statewide transport enquiries."
+      question: "Where is Venky Ambulance Services located?",
+      answer: "Venky Ambulance Services is based in Nellore, Andhra Pradesh, India, providing booking assistance for local and statewide transport enquiries."
     },
     {
       question: "Which ambulance services can I enquire about?",
       answer: "You can enquire about Omni Ambulance, Eeco Ambulance, Force Tempo Ambulance, Freezer Box Ambulance, and standalone Freezer Box Services."
     },
     {
-      question: "Does Venkat Ambulance Service accept enquiries across Andhra Pradesh?",
+      question: "Does Venky Ambulance Services accept enquiries across Andhra Pradesh?",
       answer: "Yes, while based in Nellore, we accept service enquiries connecting Nellore to other cities and districts across Andhra Pradesh."
     },
     {
-      question: "How can I contact Venkat Ambulance Service?",
+      question: "How can I contact Venky Ambulance Services?",
       answer: "You can contact us via phone call at 6304935877, message us on WhatsApp, or fill out our website enquiry form."
     },
     {
       question: "Is booking assistance available 24/7?",
-      answer: "Yes, Venkat Ambulance Service provides 24/7 booking assistance and enquiry support every day of the year."
+      answer: "Yes, Venky Ambulance Services provides 24/7 booking assistance and enquiry support every day of the year."
     },
     {
       question: "Can I enquire about freezer box services?",
@@ -58,7 +58,7 @@ export const AboutUs: React.FC = () => {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
-          "name": "Venkat Ambulance Service",
+          "name": "Venky Ambulance Services",
           "telephone": "+916304935877",
           "address": {
             "@type": "PostalAddress",
@@ -67,7 +67,7 @@ export const AboutUs: React.FC = () => {
             "addressCountry": "IN"
           },
           "areaServed": ["Nellore", "Andhra Pradesh"],
-          "description": "Venkat Ambulance Service is based in Nellore, Andhra Pradesh, providing 24/7 booking assistance for ambulance transportation and freezer box service enquiries."
+          "description": "Venky Ambulance Services is based in Nellore, Andhra Pradesh, providing 24/7 booking assistance for ambulance transportation and freezer box service enquiries."
         })}
       </script>
 
@@ -76,8 +76,8 @@ export const AboutUs: React.FC = () => {
       <section className="about-hero-bg text-white py-20 lg:py-28 relative overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <img
-            src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1920&q=80"
-            alt="Venkat Ambulance Service Nellore"
+            src="/gallery/venky-ambulance-omni-and-force-tempo-nellore.jpeg"
+            alt="Venky Ambulance Services Nellore"
             className="w-full h-full object-cover"
           />
         </div>
@@ -87,15 +87,15 @@ export const AboutUs: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7 space-y-6">
               <span className="bg-[#D92332] text-white px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-wider inline-block shadow">
-                About Venkat Ambulance Service
+                About Venky Ambulance Services
               </span>
 
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight">
-                About Venkat Ambulance Service – <span className="text-[#D92332]">Supporting Transportation Needs in Nellore</span>
+                About Venky Ambulance Services – <span className="text-[#D92332]">Supporting Transportation Needs in Nellore</span>
               </h1>
 
               <p className="text-base sm:text-lg text-gray-200 leading-relaxed max-w-2xl">
-                Venkat Ambulance Service is based in Nellore, Andhra Pradesh, and provides booking assistance for ambulance transportation and freezer box service enquiries. We help customers discuss their transportation requirements, share journey details and enquire about available arrangements across Nellore and Andhra Pradesh.
+                Venky Ambulance Services is based in Nellore, Andhra Pradesh, and provides booking assistance for ambulance transportation and freezer box service enquiries. We help customers discuss their transportation requirements, share journey details and enquire about available arrangements across Nellore and Andhra Pradesh.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
@@ -107,7 +107,7 @@ export const AboutUs: React.FC = () => {
                   <span>Call Us: 6304935877</span>
                 </a>
                 <a
-                  href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20would%20like%20to%20know%20more%20about%20your%20services."
+                  href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20would%20like%20to%20know%20more%20about%20your%20services."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl transition transform hover:scale-105"
@@ -123,7 +123,7 @@ export const AboutUs: React.FC = () => {
               <div className="bg-white rounded-3xl p-6 sm:p-8 text-[#182230] shadow-2xl border border-gray-100">
                 <div className="rounded-2xl overflow-hidden mb-6 shadow-md">
                   <img
-                    src="https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=800&q=80"
+                    src="/gallery/omni-ambulance-front-three-quarter-nellore.jpeg"
                     alt="Ambulance Vehicle"
                     className="w-full h-56 object-cover"
                   />
@@ -155,7 +155,7 @@ export const AboutUs: React.FC = () => {
               Your Contact Point for Ambulance Service Enquiries in Nellore
             </h2>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-              Arranging ambulance transportation or related services can be challenging, particularly when time and coordination matter. Venkat Ambulance Service provides a direct contact point for customers looking for ambulance and freezer box service arrangements.
+              Arranging ambulance transportation or related services can be challenging, particularly when time and coordination matter. Venky Ambulance Services provides a direct contact point for customers looking for ambulance and freezer box service arrangements.
             </p>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
               Based in Nellore, we accept service enquiries for Nellore and locations across Andhra Pradesh. Customers can contact our team by phone, WhatsApp or the website enquiry form to discuss their requirements.
@@ -252,7 +252,7 @@ export const AboutUs: React.FC = () => {
             Serving Nellore and Accepting Enquiries Across Andhra Pradesh
           </h2>
           <p className="text-base sm:text-lg text-gray-300 leading-relaxed">
-            Venkat Ambulance Service is based in Nellore and accepts enquiries for ambulance and freezer box services across Andhra Pradesh. Customers can contact us with their pickup location and destination to discuss service availability and travel arrangements.
+            Venky Ambulance Services is based in Nellore and accepts enquiries for ambulance and freezer box services across Andhra Pradesh. Customers can contact us with their pickup location and destination to discuss service availability and travel arrangements.
           </p>
           <div className="pt-4">
             <a
@@ -273,7 +273,7 @@ export const AboutUs: React.FC = () => {
               Verified Commitments
             </span>
             <h2 className="text-3xl sm:text-4xl font-black text-[#142B49] mb-4">
-              Why Contact Venkat Ambulance Service?
+              Why Contact Venky Ambulance Services?
             </h2>
             <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
               We provide transparent, straightforward, and reliable assistance backed by verified business details:
@@ -316,7 +316,7 @@ export const AboutUs: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
             {[
               { step: 'Step 1', title: 'Choose Service', desc: 'Choose the required ambulance or freezer box service.' },
-              { step: 'Step 2', title: 'Call or WhatsApp', desc: 'Call or WhatsApp Venkat Ambulance Service.' },
+              { step: 'Step 2', title: 'Call or WhatsApp', desc: 'Call or WhatsApp Venky Ambulance Services.' },
               { step: 'Step 3', title: 'Share Details', desc: 'Share your pickup location, destination and requirements.' },
               { step: 'Step 4', title: 'Confirm Arrangements', desc: 'Discuss availability and confirm booking details.' }
             ].map((item, idx) => (
@@ -344,14 +344,14 @@ export const AboutUs: React.FC = () => {
       {/* SECTION 8: FREQUENTLY ASKED QUESTIONS */}
       <FAQSection 
         faqs={aboutFaqs} 
-        title="Frequently Asked Questions About Venkat Ambulance Service" 
+        title="Frequently Asked Questions About Venky Ambulance Services" 
         subtitle="Original and honest answers regarding our ambulance transportation and freezer box service enquiries in Nellore and Andhra Pradesh." 
       />
 
       {/* SECTION 9: CONTACT CTA */}
       <CTASection 
         title="Need Ambulance or Freezer Box Service Assistance?" 
-        description="Contact Venkat Ambulance Service in Nellore to discuss your transportation or freezer box service requirements. Our team accepts enquiries across Andhra Pradesh." 
+        description="Contact Venky Ambulance Services in Nellore to discuss your transportation or freezer box service requirements. Our team accepts enquiries across Andhra Pradesh." 
       />
     </div>
   );

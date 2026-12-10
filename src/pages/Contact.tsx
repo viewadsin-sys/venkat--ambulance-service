@@ -5,10 +5,10 @@ import { CTASection } from '../components/CTASection';
 
 export const Contact: React.FC = () => {
   useEffect(() => {
-    document.title = "Contact Venkat Ambulance Service Nellore | Call 6304935877";
+    document.title = "Contact Venky Ambulance Services Nellore | Call 6304935877";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', 'Contact Venkat Ambulance Service for 24/7 ambulance and freezer box booking enquiries in Nellore and Andhra Pradesh. Call 6304935877.');
+      metaDesc.setAttribute('content', 'Contact Venky Ambulance Services for 24/7 ambulance and freezer box booking enquiries in Nellore and Andhra Pradesh. Call 6304935877.');
     }
     window.scrollTo(0, 0);
   }, []);
@@ -23,7 +23,7 @@ export const Contact: React.FC = () => {
             24/7 Helpline
           </span>
           <h1 className="text-3xl sm:text-5xl font-black mb-4">
-            Contact Venkat Ambulance Service
+            Contact Venky Ambulance Services
           </h1>
           <p className="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
             Reach out to our team anytime for immediate ambulance booking assistance, patient shifting, or freezer box service enquiries in Nellore and across Andhra Pradesh.
@@ -58,7 +58,7 @@ export const Contact: React.FC = () => {
               <h3 className="text-xl font-bold text-[#142B49] mb-2">WhatsApp Booking</h3>
               <p className="text-sm text-gray-600 mb-6">Send your requirements instantly over WhatsApp for quick coordination.</p>
               <a
-                href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20need%20booking%20assistance."
+                href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20need%20booking%20assistance."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block bg-[#16834A] hover:bg-[#126b3b] text-white font-black text-lg px-8 py-3.5 rounded-2xl shadow transition"

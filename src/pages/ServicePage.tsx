@@ -41,7 +41,7 @@ export const ServicePage: React.FC = () => {
     },
     {
       question: `Is ${service.title} available 24 hours?`,
-      answer: `Yes, Venkat Ambulance Service provides round-the-clock availability for ${service.title} in Nellore and across Andhra Pradesh.`
+      answer: `Yes, Venky Ambulance Services provides round-the-clock availability for ${service.title} in Nellore and across Andhra Pradesh.`
     },
     {
       question: `What are the key benefits of choosing ${service.title}?`,
@@ -88,7 +88,7 @@ export const ServicePage: React.FC = () => {
                   <span>Call 6304935877</span>
                 </a>
                 <a
-                  href={`https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20enquire%20about%20${encodeURIComponent(service.title)}`}
+                  href={`https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20enquire%20about%20${encodeURIComponent(service.title)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl transition"
@@ -129,7 +129,7 @@ export const ServicePage: React.FC = () => {
                 Professional {service.title} Coordination
               </h2>
               <p className="text-base text-gray-600 leading-relaxed">
-                Venkat Ambulance Service provides dependable {service.title} in Nellore with professional drivers and responsive customer support. Whether you require local hospital shifting or outstation transportation across Andhra Pradesh, our team ensures prompt assistance.
+                Venky Ambulance Services provides dependable {service.title} in Nellore with professional drivers and responsive customer support. Whether you require local hospital shifting or outstation transportation across Andhra Pradesh, our team ensures prompt assistance.
               </p>
               <p className="text-base text-gray-600 leading-relaxed">
                 Contact us at any hour of the day or night to verify vehicle availability, discuss your pickup and destination requirements, and arrange immediate transit.

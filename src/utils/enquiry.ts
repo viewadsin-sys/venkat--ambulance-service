@@ -73,7 +73,7 @@ export async function sendEnquiryEmail(fields: EnquiryFields): Promise<boolean> 
 /** Builds a wa.me link with the enquiry details pre-filled. */
 export function buildWhatsAppUrl(lines: string[]): string {
   return `https://wa.me/916304935877?text=${encodeURIComponent(
-    ['Hello Venkat Ambulance Service,', '', ...lines].join('\n')
+    ['Hello Venky Ambulance Services,', '', ...lines].join('\n')
   )}`;
 }
 

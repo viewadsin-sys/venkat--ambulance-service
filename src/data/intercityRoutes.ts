@@ -30,18 +30,18 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Nellore',
     toCity: 'Tirupati',
     urlSlug: 'ambulance-from-nellore-to-tirupati',
-    seoTitle: 'Ambulance from Nellore to Tirupati | Venkat Ambulance',
+    seoTitle: 'Ambulance from Nellore to Tirupati | Venky Ambulance',
     metaDescription:
-      'Looking for an ambulance from Nellore to Tirupati? Contact Venkat Ambulance Service for ambulance booking enquiries, vehicle options and route availability. Call 6304935877.',
+      'Looking for an ambulance from Nellore to Tirupati? Contact Venky Ambulance Services for ambulance booking enquiries, vehicle options and route availability. Call 6304935877.',
     primaryKeyword: 'Ambulance from Nellore to Tirupati',
     h1: 'Ambulance Service from Nellore to Tirupati',
     heroDescription:
-      'Need ambulance transportation from Nellore to Tirupati? Contact Venkat Ambulance Service to enquire about suitable ambulance options for your journey. Share your pickup location, destination and preferred travel date to check availability and booking arrangements.',
+      'Need ambulance transportation from Nellore to Tirupati? Contact Venky Ambulance Services to enquire about suitable ambulance options for your journey. Share your pickup location, destination and preferred travel date to check availability and booking arrangements.',
     sections: [
       {
         title: 'Ambulance Booking from Nellore to Tirupati',
         paragraphs: [
-          'When arranging ambulance transportation from Nellore to Tirupati, it is important to share accurate pickup and destination details. Venkat Ambulance Service accepts booking enquiries for this route. Customers can enquire about Omni, Eeco, Force Tempo and freezer box ambulance services based on their requirements.',
+          'When arranging ambulance transportation from Nellore to Tirupati, it is important to share accurate pickup and destination details. Venky Ambulance Services accepts booking enquiries for this route. Customers can enquire about Omni, Eeco, Force Tempo and freezer box ambulance services based on their requirements.',
           'Our team can help you understand the available options and confirm the booking details before proceeding.'
         ]
       },
@@ -55,7 +55,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I enquire about an ambulance from Nellore to Tirupati?',
-        answer: 'Yes. Contact Venkat Ambulance Service with your pickup and destination details to enquire about this route.'
+        answer: 'Yes. Contact Venky Ambulance Services with your pickup and destination details to enquire about this route.'
       },
       {
         question: 'Which ambulance types can I request?',
@@ -72,7 +72,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     ],
     ctaHeading: 'Need an Ambulance from Nellore to Tirupati?',
     ctaDescription:
-      'Contact Venkat Ambulance Service to enquire about ambulance options and booking arrangements for your journey.'
+      'Contact Venky Ambulance Services to enquire about ambulance options and booking arrangements for your journey.'
   },
 
   // 2. Tirupati -> Nellore
@@ -80,18 +80,18 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Tirupati',
     toCity: 'Nellore',
     urlSlug: 'ambulance-from-tirupati-to-nellore',
-    seoTitle: 'Ambulance from Tirupati to Nellore | Venkat Ambulance',
+    seoTitle: 'Ambulance from Tirupati to Nellore | Venky Ambulance',
     metaDescription:
-      'Need an ambulance from Tirupati to Nellore? Contact Venkat Ambulance Service for booking enquiries and available vehicle options. Call 6304935877.',
+      'Need an ambulance from Tirupati to Nellore? Contact Venky Ambulance Services for booking enquiries and available vehicle options. Call 6304935877.',
     primaryKeyword: 'Ambulance from Tirupati to Nellore',
     h1: 'Ambulance Service from Tirupati to Nellore',
     heroDescription:
-      'Looking for ambulance transportation from Tirupati to Nellore? Get in touch with Venkat Ambulance Service to enquire about your return journey. Share your exact pickup address in Tirupati and destination in Nellore to check vehicle availability.',
+      'Looking for ambulance transportation from Tirupati to Nellore? Get in touch with Venky Ambulance Services to enquire about your return journey. Share your exact pickup address in Tirupati and destination in Nellore to check vehicle availability.',
     sections: [
       {
         title: 'Ambulance Booking from Tirupati to Nellore',
         paragraphs: [
-          'If you need to arrange ambulance transportation from Tirupati to Nellore, start by confirming the pickup address and the destination address. Venkat Ambulance Service accepts enquiries for this route and can provide information about its ambulance service categories.',
+          'If you need to arrange ambulance transportation from Tirupati to Nellore, start by confirming the pickup address and the destination address. Venky Ambulance Services accepts enquiries for this route and can provide information about its ambulance service categories.',
           'Customers can enquire about Omni, Eeco, Force Tempo and freezer box ambulance options according to their requirements and availability.'
         ]
       },
@@ -105,7 +105,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I request an ambulance from Tirupati to Nellore?',
-        answer: 'You can contact Venkat Ambulance Service to enquire about transportation for this direction.'
+        answer: 'You can contact Venky Ambulance Services to enquire about transportation for this direction.'
       },
       {
         question: 'Where should I provide my pickup address?',
@@ -122,7 +122,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     ],
     ctaHeading: 'Looking for an Ambulance from Tirupati to Nellore?',
     ctaDescription:
-      'Share your journey details with Venkat Ambulance Service and enquire about available transportation options.'
+      'Share your journey details with Venky Ambulance Services and enquire about available transportation options.'
   },
 
   // 3. Nellore -> Vijayawada
@@ -130,13 +130,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Nellore',
     toCity: 'Vijayawada',
     urlSlug: 'ambulance-from-nellore-to-vijayawada',
-    seoTitle: 'Ambulance from Nellore to Vijayawada | Venkat Ambulance',
+    seoTitle: 'Ambulance from Nellore to Vijayawada | Venky Ambulance',
     metaDescription:
-      'Enquire about ambulance transportation from Nellore to Vijayawada. Contact Venkat Ambulance Service for vehicle options and booking confirmation. Call 6304935877.',
+      'Enquire about ambulance transportation from Nellore to Vijayawada. Contact Venky Ambulance Services for vehicle options and booking confirmation. Call 6304935877.',
     primaryKeyword: 'Ambulance from Nellore to Vijayawada',
     h1: 'Ambulance Service from Nellore to Vijayawada',
     heroDescription:
-      'Planning ambulance transportation from Nellore to Vijayawada? Venkat Ambulance Service provides booking enquiry assistance for this route. Contact our team with your pickup location, Vijayawada destination and preferred travel date.',
+      'Planning ambulance transportation from Nellore to Vijayawada? Venky Ambulance Services provides booking enquiry assistance for this route. Contact our team with your pickup location, Vijayawada destination and preferred travel date.',
     sections: [
       {
         title: 'Nellore to Vijayawada Ambulance Booking',
@@ -171,7 +171,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Need Ambulance Transportation to Vijayawada?',
-    ctaDescription: 'Contact Venkat Ambulance Service for Nellore to Vijayawada booking enquiries.'
+    ctaDescription: 'Contact Venky Ambulance Services for Nellore to Vijayawada booking enquiries.'
   },
 
   // 4. Vijayawada -> Nellore
@@ -179,13 +179,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Vijayawada',
     toCity: 'Nellore',
     urlSlug: 'ambulance-from-vijayawada-to-nellore',
-    seoTitle: 'Ambulance from Vijayawada to Nellore | Venkat Ambulance',
+    seoTitle: 'Ambulance from Vijayawada to Nellore | Venky Ambulance',
     metaDescription:
-      'Looking for an ambulance from Vijayawada to Nellore? Enquire with Venkat Ambulance Service about vehicle options and booking arrangements. Call 6304935877.',
+      'Looking for an ambulance from Vijayawada to Nellore? Enquire with Venky Ambulance Services about vehicle options and booking arrangements. Call 6304935877.',
     primaryKeyword: 'Ambulance from Vijayawada to Nellore',
     h1: 'Ambulance Service from Vijayawada to Nellore',
     heroDescription:
-      'Need to arrange ambulance transportation from Vijayawada to Nellore? Contact Venkat Ambulance Service with your Vijayawada pickup address and Nellore destination details to enquire about vehicle availability.',
+      'Need to arrange ambulance transportation from Vijayawada to Nellore? Contact Venky Ambulance Services with your Vijayawada pickup address and Nellore destination details to enquire about vehicle availability.',
     sections: [
       {
         title: 'Vijayawada to Nellore Ambulance Booking',
@@ -204,7 +204,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I enquire about Vijayawada to Nellore ambulance transportation?',
-        answer: 'Yes. Contact Venkat Ambulance Service and share your journey details.'
+        answer: 'Yes. Contact Venky Ambulance Services and share your journey details.'
       },
       {
         question: 'Can I specify a hospital as my destination?',
@@ -221,7 +221,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     ],
     ctaHeading: 'Enquire About an Ambulance from Vijayawada to Nellore',
     ctaDescription:
-      'Call or WhatsApp Venkat Ambulance Service to discuss your transportation requirements.'
+      'Call or WhatsApp Venky Ambulance Services to discuss your transportation requirements.'
   },
 
   // 5. Nellore -> Guntur
@@ -229,18 +229,18 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Nellore',
     toCity: 'Guntur',
     urlSlug: 'ambulance-from-nellore-to-guntur',
-    seoTitle: 'Ambulance from Nellore to Guntur | Venkat Ambulance',
+    seoTitle: 'Ambulance from Nellore to Guntur | Venky Ambulance',
     metaDescription:
-      'Need ambulance transportation from Nellore to Guntur? Contact Venkat Ambulance Service for booking enquiries and vehicle availability. Call 6304935877.',
+      'Need ambulance transportation from Nellore to Guntur? Contact Venky Ambulance Services for booking enquiries and vehicle availability. Call 6304935877.',
     primaryKeyword: 'Ambulance from Nellore to Guntur',
     h1: 'Ambulance Service from Nellore to Guntur',
     heroDescription:
-      'Searching for ambulance transportation from Nellore to Guntur? Contact Venkat Ambulance Service to enquire about vehicle options and journey arrangements. Share your exact pickup and destination details to check availability.',
+      'Searching for ambulance transportation from Nellore to Guntur? Contact Venky Ambulance Services to enquire about vehicle options and journey arrangements. Share your exact pickup and destination details to check availability.',
     sections: [
       {
         title: 'Ambulance Transportation from Nellore to Guntur',
         paragraphs: [
-          'Customers planning a journey from Nellore to Guntur can contact Venkat Ambulance Service to discuss their transportation requirements. Provide the pickup address in Nellore and the complete destination address in Guntur.',
+          'Customers planning a journey from Nellore to Guntur can contact Venky Ambulance Services to discuss their transportation requirements. Provide the pickup address in Nellore and the complete destination address in Guntur.',
           'You can enquire about Omni, Eeco, Force Tempo and freezer box ambulance service categories, depending on the requirements of your journey.'
         ]
       },
@@ -271,7 +271,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     ],
     ctaHeading: 'Book an Ambulance Enquiry from Nellore to Guntur',
     ctaDescription:
-      'Contact Venkat Ambulance Service to discuss your route and requested ambulance service.'
+      'Contact Venky Ambulance Services to discuss your route and requested ambulance service.'
   },
 
   // 6. Guntur -> Nellore
@@ -279,13 +279,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Guntur',
     toCity: 'Nellore',
     urlSlug: 'ambulance-from-guntur-to-nellore',
-    seoTitle: 'Ambulance from Guntur to Nellore | Venkat Ambulance',
+    seoTitle: 'Ambulance from Guntur to Nellore | Venky Ambulance',
     metaDescription:
-      'Enquire about ambulance transportation from Guntur to Nellore with Venkat Ambulance Service. Call 6304935877 for booking and availability information.',
+      'Enquire about ambulance transportation from Guntur to Nellore with Venky Ambulance Services. Call 6304935877 for booking and availability information.',
     primaryKeyword: 'Ambulance from Guntur to Nellore',
     h1: 'Ambulance Service from Guntur to Nellore',
     heroDescription:
-      'Looking for an ambulance from Guntur to Nellore? Venkat Ambulance Service accepts enquiries for intercity transportation. Share your Guntur pickup location and Nellore destination to discuss the available booking options.',
+      'Looking for an ambulance from Guntur to Nellore? Venky Ambulance Services accepts enquiries for intercity transportation. Share your Guntur pickup location and Nellore destination to discuss the available booking options.',
     sections: [
       {
         title: 'Guntur to Nellore Ambulance Transportation',
@@ -304,7 +304,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I request ambulance transportation from Guntur to Nellore?',
-        answer: 'Contact Venkat Ambulance Service to check arrangements for this route.'
+        answer: 'Contact Venky Ambulance Services to check arrangements for this route.'
       },
       {
         question: 'Can I share my pickup location through WhatsApp?',
@@ -320,7 +320,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Need an Ambulance from Guntur to Nellore?',
-    ctaDescription: 'Send your booking enquiry to Venkat Ambulance Service today.'
+    ctaDescription: 'Send your booking enquiry to Venky Ambulance Services today.'
   },
 
   // 7. Nellore -> Visakhapatnam
@@ -328,13 +328,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Nellore',
     toCity: 'Visakhapatnam',
     urlSlug: 'ambulance-from-nellore-to-visakhapatnam',
-    seoTitle: 'Ambulance from Nellore to Visakhapatnam | Venkat Ambulance',
+    seoTitle: 'Ambulance from Nellore to Visakhapatnam | Venky Ambulance',
     metaDescription:
-      'Looking for ambulance transportation from Nellore to Visakhapatnam? Contact Venkat Ambulance Service to enquire about vehicle options. Call 6304935877.',
+      'Looking for ambulance transportation from Nellore to Visakhapatnam? Contact Venky Ambulance Services to enquire about vehicle options. Call 6304935877.',
     primaryKeyword: 'Ambulance from Nellore to Visakhapatnam',
     h1: 'Ambulance Service from Nellore to Visakhapatnam',
     heroDescription:
-      'Need ambulance transportation from Nellore to Visakhapatnam? Contact Venkat Ambulance Service to discuss your intercity journey. Share your pickup location, destination address and requested ambulance type to check availability.',
+      'Need ambulance transportation from Nellore to Visakhapatnam? Contact Venky Ambulance Services to discuss your intercity journey. Share your pickup location, destination address and requested ambulance type to check availability.',
     sections: [
       {
         title: 'Nellore to Visakhapatnam Ambulance Booking',
@@ -353,7 +353,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I enquire about an ambulance from Nellore to Visakhapatnam?',
-        answer: 'Yes. Contact Venkat Ambulance Service with your journey details.'
+        answer: 'Yes. Contact Venky Ambulance Services with your journey details.'
       },
       {
         question: 'Can I provide a hospital destination?',
@@ -369,7 +369,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Enquire About Nellore to Visakhapatnam Ambulance Service',
-    ctaDescription: 'Contact Venkat Ambulance Service to discuss your transportation requirements.'
+    ctaDescription: 'Contact Venky Ambulance Services to discuss your transportation requirements.'
   },
 
   // 8. Visakhapatnam -> Nellore
@@ -377,13 +377,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Visakhapatnam',
     toCity: 'Nellore',
     urlSlug: 'ambulance-from-visakhapatnam-to-nellore',
-    seoTitle: 'Ambulance from Visakhapatnam to Nellore | Venkat Ambulance',
+    seoTitle: 'Ambulance from Visakhapatnam to Nellore | Venky Ambulance',
     metaDescription:
-      'Need an ambulance from Visakhapatnam to Nellore? Contact Venkat Ambulance Service for booking enquiries and route availability confirmation. Call 6304935877.',
+      'Need an ambulance from Visakhapatnam to Nellore? Contact Venky Ambulance Services for booking enquiries and route availability confirmation. Call 6304935877.',
     primaryKeyword: 'Ambulance from Visakhapatnam to Nellore',
     h1: 'Ambulance Service from Visakhapatnam to Nellore',
     heroDescription:
-      'Planning ambulance transportation from Visakhapatnam to Nellore? Contact Venkat Ambulance Service to enquire about the requested journey. Share your exact pickup address in Visakhapatnam and destination address in Nellore.',
+      'Planning ambulance transportation from Visakhapatnam to Nellore? Contact Venky Ambulance Services to enquire about the requested journey. Share your exact pickup address in Visakhapatnam and destination address in Nellore.',
     sections: [
       {
         title: 'Visakhapatnam to Nellore Ambulance Booking',
@@ -402,7 +402,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'How can I enquire about Visakhapatnam to Nellore ambulance service?',
-        answer: 'Contact Venkat Ambulance Service at 6304935877.'
+        answer: 'Contact Venky Ambulance Services at 6304935877.'
       },
       {
         question: 'Can I request a specific pickup address in Visakhapatnam?',
@@ -418,7 +418,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Arrange an Ambulance Enquiry from Visakhapatnam to Nellore',
-    ctaDescription: 'Call or WhatsApp Venkat Ambulance Service with your journey details.'
+    ctaDescription: 'Call or WhatsApp Venky Ambulance Services with your journey details.'
   },
 
   // 9. Nellore -> Kurnool
@@ -426,13 +426,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Nellore',
     toCity: 'Kurnool',
     urlSlug: 'ambulance-from-nellore-to-kurnool',
-    seoTitle: 'Ambulance from Nellore to Kurnool | Venkat Ambulance',
+    seoTitle: 'Ambulance from Nellore to Kurnool | Venky Ambulance',
     metaDescription:
-      'Enquire about ambulance transportation from Nellore to Kurnool. Contact Venkat Ambulance Service for vehicle options and booking confirmation. Call 6304935877.',
+      'Enquire about ambulance transportation from Nellore to Kurnool. Contact Venky Ambulance Services for vehicle options and booking confirmation. Call 6304935877.',
     primaryKeyword: 'Ambulance from Nellore to Kurnool',
     h1: 'Ambulance Service from Nellore to Kurnool',
     heroDescription:
-      'Looking for ambulance transportation from Nellore to Kurnool? Venkat Ambulance Service accepts booking enquiries for this route. Share your pickup location and Kurnool destination to check available service options.',
+      'Looking for ambulance transportation from Nellore to Kurnool? Venky Ambulance Services accepts booking enquiries for this route. Share your pickup location and Kurnool destination to check available service options.',
     sections: [
       {
         title: 'Nellore to Kurnool Ambulance Service',
@@ -451,7 +451,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I enquire about Nellore to Kurnool ambulance service?',
-        answer: 'Yes. Call or WhatsApp Venkat Ambulance Service with your journey details.'
+        answer: 'Yes. Call or WhatsApp Venky Ambulance Services with your journey details.'
       },
       {
         question: 'Can I request an Eeco ambulance?',
@@ -467,7 +467,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Need Ambulance Transportation from Nellore to Kurnool?',
-    ctaDescription: 'Contact Venkat Ambulance Service to enquire about your journey.'
+    ctaDescription: 'Contact Venky Ambulance Services to enquire about your journey.'
   },
 
   // 10. Kurnool -> Nellore
@@ -475,13 +475,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Kurnool',
     toCity: 'Nellore',
     urlSlug: 'ambulance-from-kurnool-to-nellore',
-    seoTitle: 'Ambulance from Kurnool to Nellore | Venkat Ambulance',
+    seoTitle: 'Ambulance from Kurnool to Nellore | Venky Ambulance',
     metaDescription:
-      'Looking for an ambulance from Kurnool to Nellore? Enquire with Venkat Ambulance Service about vehicle options and booking arrangements. Call 6304935877.',
+      'Looking for an ambulance from Kurnool to Nellore? Enquire with Venky Ambulance Services about vehicle options and booking arrangements. Call 6304935877.',
     primaryKeyword: 'Ambulance from Kurnool to Nellore',
     h1: 'Ambulance Service from Kurnool to Nellore',
     heroDescription:
-      'Need to arrange an ambulance from Kurnool to Nellore? Contact Venkat Ambulance Service and provide your Kurnool pickup address and Nellore destination to enquire about transportation arrangements.',
+      'Need to arrange an ambulance from Kurnool to Nellore? Contact Venky Ambulance Services and provide your Kurnool pickup address and Nellore destination to enquire about transportation arrangements.',
     sections: [
       {
         title: 'Kurnool to Nellore Ambulance Booking',
@@ -500,7 +500,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I request ambulance transportation from Kurnool to Nellore?',
-        answer: 'Contact Venkat Ambulance Service to enquire about this route.'
+        answer: 'Contact Venky Ambulance Services to enquire about this route.'
       },
       {
         question: 'How do I share my location?',
@@ -516,7 +516,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Enquire About Kurnool to Nellore Ambulance Service',
-    ctaDescription: 'Share your journey information and contact Venkat Ambulance Service.'
+    ctaDescription: 'Share your journey information and contact Venky Ambulance Services.'
   },
 
   // 11. Nellore -> Kadapa
@@ -524,18 +524,18 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Nellore',
     toCity: 'Kadapa',
     urlSlug: 'ambulance-from-nellore-to-kadapa',
-    seoTitle: 'Ambulance from Nellore to Kadapa | Venkat Ambulance',
+    seoTitle: 'Ambulance from Nellore to Kadapa | Venky Ambulance',
     metaDescription:
-      'Need an ambulance from Nellore to Kadapa? Contact Venkat Ambulance Service for transportation enquiries, vehicle options and booking confirmation. Call 6304935877.',
+      'Need an ambulance from Nellore to Kadapa? Contact Venky Ambulance Services for transportation enquiries, vehicle options and booking confirmation. Call 6304935877.',
     primaryKeyword: 'Ambulance from Nellore to Kadapa',
     h1: 'Ambulance Service from Nellore to Kadapa',
     heroDescription:
-      'Looking for an ambulance from Nellore to Kadapa? Contact Venkat Ambulance Service to enquire about intercity transportation. Share your pickup and destination details to check the requested vehicle and booking arrangements.',
+      'Looking for an ambulance from Nellore to Kadapa? Contact Venky Ambulance Services to enquire about intercity transportation. Share your pickup and destination details to check the requested vehicle and booking arrangements.',
     sections: [
       {
         title: 'Ambulance Booking from Nellore to Kadapa',
         paragraphs: [
-          'Customers planning transportation from Nellore to Kadapa can enquire about the ambulance service categories offered by Venkat Ambulance Service.',
+          'Customers planning transportation from Nellore to Kadapa can enquire about the ambulance service categories offered by Venky Ambulance Services.',
           'Provide your full pickup address in Nellore and destination address in Kadapa. Mention whether you prefer Omni, Eeco, Force Tempo or freezer box ambulance service.'
         ]
       },
@@ -549,7 +549,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I book an ambulance enquiry from Nellore to Kadapa?',
-        answer: 'Yes. Contact Venkat Ambulance Service with your journey details.'
+        answer: 'Yes. Contact Venky Ambulance Services with your journey details.'
       },
       {
         question: 'Can I enquire about Force Tempo ambulance service?',
@@ -565,7 +565,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Need an Ambulance from Nellore to Kadapa?',
-    ctaDescription: 'Contact Venkat Ambulance Service for booking assistance.'
+    ctaDescription: 'Contact Venky Ambulance Services for booking assistance.'
   },
 
   // 12. Kadapa -> Nellore
@@ -573,13 +573,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Kadapa',
     toCity: 'Nellore',
     urlSlug: 'ambulance-from-kadapa-to-nellore',
-    seoTitle: 'Ambulance from Kadapa to Nellore | Venkat Ambulance',
+    seoTitle: 'Ambulance from Kadapa to Nellore | Venky Ambulance',
     metaDescription:
-      'Enquire about ambulance transportation from Kadapa to Nellore with Venkat Ambulance Service. Call 6304935877 for booking information.',
+      'Enquire about ambulance transportation from Kadapa to Nellore with Venky Ambulance Services. Call 6304935877 for booking information.',
     primaryKeyword: 'Ambulance from Kadapa to Nellore',
     h1: 'Ambulance Service from Kadapa to Nellore',
     heroDescription:
-      'Need ambulance transportation from Kadapa to Nellore? Contact Venkat Ambulance Service with your pickup location in Kadapa and destination details in Nellore to enquire about available options.',
+      'Need ambulance transportation from Kadapa to Nellore? Contact Venky Ambulance Services with your pickup location in Kadapa and destination details in Nellore to enquire about available options.',
     sections: [
       {
         title: 'Kadapa to Nellore Ambulance Transportation',
@@ -614,7 +614,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Arrange Your Kadapa to Nellore Booking Enquiry',
-    ctaDescription: 'Contact Venkat Ambulance Service to discuss your transportation needs.'
+    ctaDescription: 'Contact Venky Ambulance Services to discuss your transportation needs.'
   },
 
   // 13. Nellore -> Ongole
@@ -622,13 +622,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Nellore',
     toCity: 'Ongole',
     urlSlug: 'ambulance-from-nellore-to-ongole',
-    seoTitle: 'Ambulance from Nellore to Ongole | Venkat Ambulance',
+    seoTitle: 'Ambulance from Nellore to Ongole | Venky Ambulance',
     metaDescription:
-      'Looking for an ambulance from Nellore to Ongole? Contact Venkat Ambulance Service for booking enquiries and vehicle availability. Call 6304935877.',
+      'Looking for an ambulance from Nellore to Ongole? Contact Venky Ambulance Services for booking enquiries and vehicle availability. Call 6304935877.',
     primaryKeyword: 'Ambulance from Nellore to Ongole',
     h1: 'Ambulance Service from Nellore to Ongole',
     heroDescription:
-      'Need ambulance transportation from Nellore to Ongole? Contact Venkat Ambulance Service to discuss your journey requirements. Provide the exact pickup and destination details to enquire about available ambulance options.',
+      'Need ambulance transportation from Nellore to Ongole? Contact Venky Ambulance Services to discuss your journey requirements. Provide the exact pickup and destination details to enquire about available ambulance options.',
     sections: [
       {
         title: 'Nellore to Ongole Ambulance Booking',
@@ -647,7 +647,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I enquire about an ambulance from Nellore to Ongole?',
-        answer: 'Yes. Contact Venkat Ambulance Service with your journey information.'
+        answer: 'Yes. Contact Venky Ambulance Services with your journey information.'
       },
       {
         question: 'Can I request a particular pickup time?',
@@ -663,7 +663,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Ambulance Booking Enquiries from Nellore to Ongole',
-    ctaDescription: 'Call or WhatsApp Venkat Ambulance Service for your route enquiry.'
+    ctaDescription: 'Call or WhatsApp Venky Ambulance Services for your route enquiry.'
   },
 
   // 14. Ongole -> Nellore
@@ -671,13 +671,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Ongole',
     toCity: 'Nellore',
     urlSlug: 'ambulance-from-ongole-to-nellore',
-    seoTitle: 'Ambulance from Ongole to Nellore | Venkat Ambulance',
+    seoTitle: 'Ambulance from Ongole to Nellore | Venky Ambulance',
     metaDescription:
-      'Need ambulance transportation from Ongole to Nellore? Contact Venkat Ambulance Service for vehicle enquiries and booking confirmation. Call 6304935877.',
+      'Need ambulance transportation from Ongole to Nellore? Contact Venky Ambulance Services for vehicle enquiries and booking confirmation. Call 6304935877.',
     primaryKeyword: 'Ambulance from Ongole to Nellore',
     h1: 'Ambulance Service from Ongole to Nellore',
     heroDescription:
-      'Searching for an ambulance from Ongole to Nellore? Venkat Ambulance Service accepts enquiries for intercity ambulance transportation. Share your pickup address in Ongole and destination in Nellore to discuss booking arrangements.',
+      'Searching for an ambulance from Ongole to Nellore? Venky Ambulance Services accepts enquiries for intercity ambulance transportation. Share your pickup address in Ongole and destination in Nellore to discuss booking arrangements.',
     sections: [
       {
         title: 'Ongole to Nellore Ambulance Booking',
@@ -696,7 +696,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I enquire about Ongole to Nellore ambulance transportation?',
-        answer: 'Yes. Contact Venkat Ambulance Service to discuss your journey.'
+        answer: 'Yes. Contact Venky Ambulance Services to discuss your journey.'
       },
       {
         question: 'Can I specify a hospital pickup in Ongole?',
@@ -712,7 +712,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Need an Ambulance from Ongole to Nellore?',
-    ctaDescription: 'Contact Venkat Ambulance Service to check your booking arrangements.'
+    ctaDescription: 'Contact Venky Ambulance Services to check your booking arrangements.'
   },
 
   // 15. Nellore -> Chittoor
@@ -720,19 +720,19 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Nellore',
     toCity: 'Chittoor',
     urlSlug: 'ambulance-from-nellore-to-chittoor',
-    seoTitle: 'Ambulance from Nellore to Chittoor | Venkat Ambulance',
+    seoTitle: 'Ambulance from Nellore to Chittoor | Venky Ambulance',
     metaDescription:
-      'Enquire about ambulance transportation from Nellore to Chittoor with Venkat Ambulance Service. Contact 6304935877 for booking assistance.',
+      'Enquire about ambulance transportation from Nellore to Chittoor with Venky Ambulance Services. Contact 6304935877 for booking assistance.',
     primaryKeyword: 'Ambulance from Nellore to Chittoor',
     h1: 'Ambulance Service from Nellore to Chittoor',
     heroDescription:
-      'Looking for ambulance transportation from Nellore to Chittoor? Contact Venkat Ambulance Service to enquire about vehicle options and booking arrangements. Share your pickup and destination addresses to check availability.',
+      'Looking for ambulance transportation from Nellore to Chittoor? Contact Venky Ambulance Services to enquire about vehicle options and booking arrangements. Share your pickup and destination addresses to check availability.',
     sections: [
       {
         title: 'Nellore to Chittoor Ambulance Transportation',
         paragraphs: [
           'When arranging transportation from Nellore to Chittoor, provide the exact location where pickup is required and the full destination address.',
-          'Venkat Ambulance Service accepts enquiries for Omni, Eeco, Force Tempo and freezer box ambulance services. Customers can specify their preferred service and discuss availability.'
+          'Venky Ambulance Services accepts enquiries for Omni, Eeco, Force Tempo and freezer box ambulance services. Customers can specify their preferred service and discuss availability.'
         ]
       },
       {
@@ -745,7 +745,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I enquire about Nellore to Chittoor ambulance service?',
-        answer: 'Yes. Call or WhatsApp Venkat Ambulance Service.'
+        answer: 'Yes. Call or WhatsApp Venky Ambulance Services.'
       },
       {
         question: 'Can I provide a specific destination address?',
@@ -761,7 +761,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Enquire About Nellore to Chittoor Ambulance Service',
-    ctaDescription: 'Contact Venkat Ambulance Service for your intercity transportation enquiry.'
+    ctaDescription: 'Contact Venky Ambulance Services for your intercity transportation enquiry.'
   },
 
   // 16. Chittoor -> Nellore
@@ -769,13 +769,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Chittoor',
     toCity: 'Nellore',
     urlSlug: 'ambulance-from-chittoor-to-nellore',
-    seoTitle: 'Ambulance from Chittoor to Nellore | Venkat Ambulance',
+    seoTitle: 'Ambulance from Chittoor to Nellore | Venky Ambulance',
     metaDescription:
-      'Need an ambulance from Chittoor to Nellore? Contact Venkat Ambulance Service for booking enquiries and vehicle availability confirmation. Call 6304935877.',
+      'Need an ambulance from Chittoor to Nellore? Contact Venky Ambulance Services for booking enquiries and vehicle availability confirmation. Call 6304935877.',
     primaryKeyword: 'Ambulance from Chittoor to Nellore',
     h1: 'Ambulance Service from Chittoor to Nellore',
     heroDescription:
-      'Need to arrange ambulance transportation from Chittoor to Nellore? Contact Venkat Ambulance Service with your pickup and destination details to enquire about suitable vehicle options.',
+      'Need to arrange ambulance transportation from Chittoor to Nellore? Contact Venky Ambulance Services with your pickup and destination details to enquire about suitable vehicle options.',
     sections: [
       {
         title: 'Chittoor to Nellore Ambulance Booking',
@@ -794,7 +794,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I request an ambulance from Chittoor to Nellore?',
-        answer: 'Contact Venkat Ambulance Service to enquire about this route.'
+        answer: 'Contact Venky Ambulance Services to enquire about this route.'
       },
       {
         question: 'Can I request a hospital destination in Nellore?',
@@ -810,7 +810,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Ambulance Booking Enquiry from Chittoor to Nellore',
-    ctaDescription: 'Contact Venkat Ambulance Service to discuss your journey.'
+    ctaDescription: 'Contact Venky Ambulance Services to discuss your journey.'
   },
 
   // 17. Nellore -> Rajahmundry
@@ -818,13 +818,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Nellore',
     toCity: 'Rajahmundry',
     urlSlug: 'ambulance-from-nellore-to-rajahmundry',
-    seoTitle: 'Ambulance from Nellore to Rajahmundry | Venkat Ambulance',
+    seoTitle: 'Ambulance from Nellore to Rajahmundry | Venky Ambulance',
     metaDescription:
-      'Looking for an ambulance from Nellore to Rajahmundry? Contact Venkat Ambulance Service to enquire about transportation and vehicle availability. Call 6304935877.',
+      'Looking for an ambulance from Nellore to Rajahmundry? Contact Venky Ambulance Services to enquire about transportation and vehicle availability. Call 6304935877.',
     primaryKeyword: 'Ambulance from Nellore to Rajahmundry',
     h1: 'Ambulance Service from Nellore to Rajahmundry',
     heroDescription:
-      'Planning ambulance transportation from Nellore to Rajahmundry? Contact Venkat Ambulance Service to enquire about the requested journey. Share your pickup address, Rajahmundry destination and preferred booking date.',
+      'Planning ambulance transportation from Nellore to Rajahmundry? Contact Venky Ambulance Services to enquire about the requested journey. Share your pickup address, Rajahmundry destination and preferred booking date.',
     sections: [
       {
         title: 'Nellore to Rajahmundry Ambulance Service',
@@ -843,7 +843,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I enquire about ambulance transportation from Nellore to Rajahmundry?',
-        answer: 'Yes. Contact Venkat Ambulance Service with your route details.'
+        answer: 'Yes. Contact Venky Ambulance Services with your route details.'
       },
       {
         question: 'Can I request Force Tempo ambulance service?',
@@ -860,7 +860,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     ],
     ctaHeading: 'Need an Ambulance from Nellore to Rajahmundry?',
     ctaDescription:
-      'Call or WhatsApp Venkat Ambulance Service to discuss your booking requirements.'
+      'Call or WhatsApp Venky Ambulance Services to discuss your booking requirements.'
   },
 
   // 18. Rajahmundry -> Nellore
@@ -868,13 +868,13 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Rajahmundry',
     toCity: 'Nellore',
     urlSlug: 'ambulance-from-rajahmundry-to-nellore',
-    seoTitle: 'Ambulance from Rajahmundry to Nellore | Venkat Ambulance',
+    seoTitle: 'Ambulance from Rajahmundry to Nellore | Venky Ambulance',
     metaDescription:
-      'Need ambulance transportation from Rajahmundry to Nellore? Enquire with Venkat Ambulance Service about vehicle options and booking arrangements. Call 6304935877.',
+      'Need ambulance transportation from Rajahmundry to Nellore? Enquire with Venky Ambulance Services about vehicle options and booking arrangements. Call 6304935877.',
     primaryKeyword: 'Ambulance from Rajahmundry to Nellore',
     h1: 'Ambulance Service from Rajahmundry to Nellore',
     heroDescription:
-      'Looking for an ambulance from Rajahmundry to Nellore? Contact Venkat Ambulance Service to discuss your intercity transportation enquiry. Provide your exact pickup location in Rajahmundry and destination address in Nellore.',
+      'Looking for an ambulance from Rajahmundry to Nellore? Contact Venky Ambulance Services to discuss your intercity transportation enquiry. Provide your exact pickup location in Rajahmundry and destination address in Nellore.',
     sections: [
       {
         title: 'Rajahmundry to Nellore Ambulance Booking',
@@ -893,7 +893,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I enquire about Rajahmundry to Nellore ambulance service?',
-        answer: 'Yes. Contact Venkat Ambulance Service with your booking requirements.'
+        answer: 'Yes. Contact Venky Ambulance Services with your booking requirements.'
       },
       {
         question: 'Can I request transportation to a hospital in Nellore?',
@@ -909,7 +909,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
       }
     ],
     ctaHeading: 'Arrange an Ambulance Enquiry from Rajahmundry to Nellore',
-    ctaDescription: 'Contact Venkat Ambulance Service for booking information.'
+    ctaDescription: 'Contact Venky Ambulance Services for booking information.'
   },
 
   // 19. Nellore -> Hyderabad (no reverse page)
@@ -917,19 +917,19 @@ export const intercityRoutesData: IntercityRouteData[] = [
     fromCity: 'Nellore',
     toCity: 'Hyderabad',
     urlSlug: 'ambulance-from-nellore-to-hyderabad',
-    seoTitle: 'Ambulance from Nellore to Hyderabad | Venkat Ambulance',
+    seoTitle: 'Ambulance from Nellore to Hyderabad | Venky Ambulance',
     metaDescription:
-      'Need an ambulance from Nellore to Hyderabad? Contact Venkat Ambulance Service for intercity booking enquiries, vehicle options and route confirmation. Call 6304935877.',
+      'Need an ambulance from Nellore to Hyderabad? Contact Venky Ambulance Services for intercity booking enquiries, vehicle options and route confirmation. Call 6304935877.',
     primaryKeyword: 'Ambulance from Nellore to Hyderabad',
     h1: 'Ambulance Service from Nellore to Hyderabad',
     heroDescription:
-      'Looking for ambulance transportation from Nellore to Hyderabad? Contact Venkat Ambulance Service to enquire about intercity ambulance booking arrangements. Share your exact pickup location in Nellore and destination address in Hyderabad to check vehicle availability.',
+      'Looking for ambulance transportation from Nellore to Hyderabad? Contact Venky Ambulance Services to enquire about intercity ambulance booking arrangements. Share your exact pickup location in Nellore and destination address in Hyderabad to check vehicle availability.',
     sections: [
       {
         title: 'Ambulance Booking from Nellore to Hyderabad',
         paragraphs: [
           'If you are planning ambulance transportation from Nellore to Hyderabad, provide your complete pickup and destination addresses when contacting the team.',
-          'Venkat Ambulance Service accepts enquiries about its Omni, Eeco, Force Tempo and freezer box ambulance service categories. Customers can discuss the requested vehicle and journey requirements before confirming the booking.'
+          'Venky Ambulance Services accepts enquiries about its Omni, Eeco, Force Tempo and freezer box ambulance service categories. Customers can discuss the requested vehicle and journey requirements before confirming the booking.'
         ]
       },
       {
@@ -956,7 +956,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     faqs: [
       {
         question: 'Can I enquire about an ambulance from Nellore to Hyderabad?',
-        answer: 'Yes. Contact Venkat Ambulance Service to enquire about this intercity route.'
+        answer: 'Yes. Contact Venky Ambulance Services to enquire about this intercity route.'
       },
       {
         question: 'Can I request a hospital destination in Hyderabad?',
@@ -981,6 +981,6 @@ export const intercityRoutesData: IntercityRouteData[] = [
     ],
     ctaHeading: 'Need an Ambulance from Nellore to Hyderabad?',
     ctaDescription:
-      'Contact Venkat Ambulance Service to enquire about intercity ambulance transportation, available vehicle options and booking arrangements.'
+      'Contact Venky Ambulance Services to enquire about intercity ambulance transportation, available vehicle options and booking arrangements.'
   }
 ];

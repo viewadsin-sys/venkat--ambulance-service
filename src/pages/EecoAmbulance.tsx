@@ -18,10 +18,10 @@ export const EecoAmbulance: React.FC = () => {
   });
 
   useEffect(() => {
-    document.title = "Eeco Ambulance Service in Nellore | Venkat Ambulance";
+    document.title = "Eeco Ambulance Service in Nellore | Venky Ambulance";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', 'Looking for Eeco Ambulance Service in Nellore? Contact Venkat Ambulance Service for booking assistance across Nellore and Andhra Pradesh. Call 6304935877.');
+      metaDesc.setAttribute('content', 'Looking for Eeco Ambulance Service in Nellore? Contact Venky Ambulance Services for booking assistance across Nellore and Andhra Pradesh. Call 6304935877.');
     }
     window.scrollTo(0, 0);
   }, []);
@@ -32,7 +32,7 @@ export const EecoAmbulance: React.FC = () => {
 
   const handleFormSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const whatsappText = `Hello Venkat Ambulance Service,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0AService: Eeco Ambulance Service in Nellore%0APickup: ${encodeURIComponent(formData.pickup)}%0ADestination: ${encodeURIComponent(formData.destination)}%0ADate: ${encodeURIComponent(formData.date || 'Immediate')}%0ARequirements: ${encodeURIComponent(formData.requirements)}`;
+    const whatsappText = `Hello Venky Ambulance Services,%0A%0AMy Name: ${encodeURIComponent(formData.name)}%0APhone: ${encodeURIComponent(formData.phone)}%0AService: Eeco Ambulance Service in Nellore%0APickup: ${encodeURIComponent(formData.pickup)}%0ADestination: ${encodeURIComponent(formData.destination)}%0ADate: ${encodeURIComponent(formData.date || 'Immediate')}%0ARequirements: ${encodeURIComponent(formData.requirements)}`;
     openWhatsApp(`https://wa.me/916304935877?text=${whatsappText}`);
     void sendEnquiryEmail({
       name: formData.name,
@@ -49,7 +49,7 @@ export const EecoAmbulance: React.FC = () => {
   const eecoFaqs = [
     {
       question: "How can I book an Eeco ambulance in Nellore?",
-      answer: "You can book or enquire about an Eeco ambulance by calling Venkat Ambulance Service at 6304935877, messaging us on WhatsApp, or submitting our website enquiry form."
+      answer: "You can book or enquire about an Eeco ambulance by calling Venky Ambulance Services at 6304935877, messaging us on WhatsApp, or submitting our website enquiry form."
     },
     {
       question: "What is the contact number for Eeco ambulance booking?",
@@ -57,7 +57,7 @@ export const EecoAmbulance: React.FC = () => {
     },
     {
       question: "Is Eeco ambulance booking assistance available 24/7?",
-      answer: "Yes, Venkat Ambulance Service provides 24/7 booking assistance and enquiry support for Eeco ambulance transportation."
+      answer: "Yes, Venky Ambulance Services provides 24/7 booking assistance and enquiry support for Eeco ambulance transportation."
     },
     {
       question: "Can I enquire about Eeco ambulance transportation outside Nellore?",
@@ -93,7 +93,7 @@ export const EecoAmbulance: React.FC = () => {
           "serviceType": "Eeco Ambulance Service",
           "provider": {
             "@type": "LocalBusiness",
-            "name": "Venkat Ambulance Service",
+            "name": "Venky Ambulance Services",
             "telephone": "+916304935877",
             "address": {
               "@type": "PostalAddress",
@@ -112,7 +112,7 @@ export const EecoAmbulance: React.FC = () => {
       <section className="eeco-hero-bg text-white py-20 lg:py-28 relative overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20">
           <img
-            src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1920&q=80"
+            src="/gallery/ambulance-rear-view-eeco-nellore.jpeg"
             alt="Eeco Ambulance Service in Nellore"
             className="w-full h-full object-cover"
           />
@@ -131,7 +131,7 @@ export const EecoAmbulance: React.FC = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-gray-200 leading-relaxed max-w-2xl">
-                Looking for an Eeco ambulance service in Nellore? Venkat Ambulance Service provides booking assistance for Eeco ambulance transportation in Nellore and across Andhra Pradesh. Contact our team to enquire about vehicle availability, pickup details and your transportation requirements.
+                Looking for an Eeco ambulance service in Nellore? Venky Ambulance Services provides booking assistance for Eeco ambulance transportation in Nellore and across Andhra Pradesh. Contact our team to enquire about vehicle availability, pickup details and your transportation requirements.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
@@ -143,7 +143,7 @@ export const EecoAmbulance: React.FC = () => {
                   <span>Call Now – 6304935877</span>
                 </a>
                 <a
-                  href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20enquire%20about%20Eeco%20Ambulance%20Service%20in%20Nellore."
+                  href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20enquire%20about%20Eeco%20Ambulance%20Service%20in%20Nellore."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl transition transform hover:scale-105"
@@ -166,8 +166,8 @@ export const EecoAmbulance: React.FC = () => {
               <div className="bg-white rounded-3xl p-6 sm:p-8 text-[#182230] shadow-2xl border border-gray-100">
                 <div className="rounded-2xl overflow-hidden mb-6 shadow-md">
                   <img
-                    src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80"
-                    alt="Eeco Ambulance Vehicle"
+                    src="/gallery/eeco-ambulance-interior-stretcher-nellore.jpeg"
+                    alt="Eeco ambulance interior with stretcher and bench"
                     className="w-full h-56 object-cover"
                   />
                 </div>
@@ -198,7 +198,7 @@ export const EecoAmbulance: React.FC = () => {
               Reliable Eeco Ambulance Booking in Nellore
             </h2>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-              When arranging patient transportation, choosing a suitable vehicle and confirming the travel arrangements are important. Venkat Ambulance Service helps customers enquire about Eeco ambulance transportation in Nellore and other locations across Andhra Pradesh.
+              When arranging patient transportation, choosing a suitable vehicle and confirming the travel arrangements are important. Venky Ambulance Services helps customers enquire about Eeco ambulance transportation in Nellore and other locations across Andhra Pradesh.
             </p>
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
               Whether you need local transportation or wish to enquire about an outstation journey, contact our team with your pickup location, destination and preferred travel time. We can help you check the available arrangements and booking details.
@@ -219,7 +219,7 @@ export const EecoAmbulance: React.FC = () => {
                 About Our Eeco Ambulance Transportation Service
               </h2>
               <p className="text-base text-gray-600 leading-relaxed">
-                The Maruti Eeco ambulance provides an optimal balance of interior cabin space, economy, and reliable performance. Venkat Ambulance Service coordinates well-maintained Eeco ambulances designed for patient transfer and comfortable riding.
+                The Maruti Eeco ambulance provides an optimal balance of interior cabin space, economy, and reliable performance. Venky Ambulance Services coordinates well-maintained Eeco ambulances designed for patient transfer and comfortable riding.
               </p>
               <p className="text-base text-gray-600 leading-relaxed">
                 Customers can easily contact our team to enquire about vehicle suitability for their specific journey, check driver availability, and coordinate seamless transit arrangements in Nellore and AP.
@@ -238,8 +238,8 @@ export const EecoAmbulance: React.FC = () => {
             <div className="lg:col-span-6">
               <div className="rounded-3xl overflow-hidden shadow-2xl border border-gray-200">
                 <img
-                  src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=80"
-                  alt="Eeco Ambulance Vehicle"
+                  src="/gallery/ambulance-stretcher-interior-nellore.jpeg"
+                  alt="Ambulance interior with stretcher"
                   className="w-full h-[400px] object-cover"
                 />
               </div>
@@ -285,7 +285,7 @@ export const EecoAmbulance: React.FC = () => {
         </div>
       </section>
 
-      {/* SECTION 5 – WHY CONTACT VENKAT AMBULANCE SERVICE? */}
+      {/* SECTION 5 – WHY CONTACT VENKY AMBULANCE SERVICES? */}
       <section className="py-16 sm:py-24 bg-[#F5F7FA]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
@@ -293,7 +293,7 @@ export const EecoAmbulance: React.FC = () => {
               Why Choose Us
             </span>
             <h2 className="text-3xl sm:text-4xl font-black text-[#142B49] mb-4">
-              Why Choose Venkat Ambulance Service in Nellore?
+              Why Choose Venky Ambulance Services in Nellore?
             </h2>
             <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
               We provide transparent, straightforward, and reliable assistance backed by verified business commitments:
@@ -331,7 +331,7 @@ export const EecoAmbulance: React.FC = () => {
             Eeco Ambulance Booking in Nellore and Andhra Pradesh
           </h2>
           <p className="text-base sm:text-lg text-gray-300 leading-relaxed">
-            Customers can contact Venkat Ambulance Service for Nellore and other Andhra Pradesh location enquiries. Confirm availability for your specific pickup and destination by reaching out to our team today.
+            Customers can contact Venky Ambulance Services for Nellore and other Andhra Pradesh location enquiries. Confirm availability for your specific pickup and destination by reaching out to our team today.
           </p>
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
@@ -358,7 +358,7 @@ export const EecoAmbulance: React.FC = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
             {[
-              { step: 'Step 1', title: 'Contact Venkat Ambulance', desc: 'Call 6304935877 or message on WhatsApp.' },
+              { step: 'Step 1', title: 'Contact Venky Ambulance', desc: 'Call 6304935877 or message on WhatsApp.' },
               { step: 'Step 2', title: 'Share Locations', desc: 'Provide your pickup location and destination.' },
               { step: 'Step 3', title: 'Confirm Availability', desc: 'Check vehicle availability and booking details.' },
               { step: 'Step 4', title: 'Finalize Booking', desc: 'Complete coordination with our team.' }
@@ -381,7 +381,7 @@ export const EecoAmbulance: React.FC = () => {
               <Phone className="w-5 h-5" /> Call Now – 6304935877
             </a>
             <a
-              href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20want%20to%20book%20Eeco%20Ambulance."
+              href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20want%20to%20book%20Eeco%20Ambulance."
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#16834A] hover:bg-[#126b3b] text-white font-bold px-8 py-4 rounded-2xl shadow-lg transition flex items-center gap-2"
@@ -510,7 +510,7 @@ export const EecoAmbulance: React.FC = () => {
       {/* SECTION 10 – FINAL CTA SECTION */}
       <CTASection 
         title="Need an Eeco Ambulance in Nellore?" 
-        description="Contact Venkat Ambulance Service for Eeco ambulance booking assistance. Share your travel details and enquire about availability across Nellore and Andhra Pradesh." 
+        description="Contact Venky Ambulance Services for Eeco ambulance booking assistance. Share your travel details and enquire about availability across Nellore and Andhra Pradesh." 
       />
 
       {/* RELATED SERVICES & INTERNAL LINKS */}

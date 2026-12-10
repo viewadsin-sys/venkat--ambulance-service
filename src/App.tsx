@@ -1,13 +1,15 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
+import { GallerySection } from './components/GallerySection';
 import { MobileBookingBar } from './components/MobileBookingBar';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { Home } from './pages/Home';
 import { AboutUs } from './pages/AboutUs';
 import { AmbulanceServices } from './pages/AmbulanceServices';
 import { Contact } from './pages/Contact';
+import { Gallery } from './pages/Gallery';
 import { OmniAmbulance } from './pages/OmniAmbulance';
 import { EecoAmbulance } from './pages/EecoAmbulance';
 import { ForceTempoAmbulance } from './pages/ForceTempoAmbulance';
@@ -18,6 +20,12 @@ import { AmbulanceAndhraPradesh } from './pages/AmbulanceAndhraPradesh';
 import { CityAmbulance } from './pages/CityAmbulance';
 import { citiesData } from './data/cities';
 import { IntercityRoutePage } from './pages/routes/IntercityRoutePage';
+
+/** Gallery strip below the page content on every page, except the gallery page itself. */
+const GalleryStrip: React.FC = () => {
+  const { pathname } = useLocation();
+  return /^\/gallery\/?$/.test(pathname) ? null : <GallerySection />;
+};
 
 export default function App() {
   return (
@@ -30,6 +38,7 @@ export default function App() {
             <Route path="/about-us/" element={<AboutUs />} />
             <Route path="/ambulance-services/" element={<AmbulanceServices />} />
             <Route path="/contact-us/" element={<Contact />} />
+            <Route path="/gallery/" element={<Gallery />} />
             
             {/* Dedicated Service Landing Pages */}
             <Route path="/omni-ambulance-service-nellore/" element={<OmniAmbulance />} />
@@ -55,6 +64,7 @@ export default function App() {
 
           </Routes>
         </main>
+        <GalleryStrip />
         <Footer />
         <MobileBookingBar />
         <FloatingWhatsApp />

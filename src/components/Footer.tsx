@@ -15,11 +15,11 @@ export const Footer: React.FC = () => {
                 <Ambulance className="w-6 h-6" />
               </div>
               <span className="text-xl font-black text-white tracking-tight">
-                VENKAT <span className="text-[#D92332]">AMBULANCE</span>
+                VENKY <span className="text-[#D92332]">AMBULANCE</span>
               </span>
             </div>
             <p className="text-sm text-gray-300 mb-6 leading-relaxed">
-              Venkat Ambulance Service is based in Nellore, Andhra Pradesh, offering ambulance transportation and freezer box service enquiries. Contact us for Omni Ambulance, Eeco Ambulance, Force Tempo Ambulance and Freezer Box Ambulance requirements.
+              Venky Ambulance Services is based in Nellore, Andhra Pradesh, offering ambulance transportation and freezer box service enquiries. Contact us for Omni Ambulance, Eeco Ambulance, Force Tempo Ambulance and Freezer Box Ambulance requirements.
             </p>
             <div className="flex items-center gap-2 text-white font-bold text-sm mb-2">
               <Clock className="w-4 h-4 text-[#D92332]" />
@@ -90,6 +90,11 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/gallery/" className="text-sm hover:text-white hover:translate-x-1 transition inline-block">
+                  • Gallery
+                </Link>
+              </li>
+              <li>
                 <Link to="/contact-us/" className="text-sm hover:text-white hover:translate-x-1 transition inline-block">
                   • Contact Us
                 </Link>
@@ -113,7 +118,7 @@ export const Footer: React.FC = () => {
                 <Phone className="w-5 h-5" /> Call 6304935877
               </a>
               <a
-                href="https://wa.me/916304935877?text=Hello%20Venkat%20Ambulance%20Service,%20I%20need%20booking%20assistance."
+                href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20need%20booking%20assistance."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 bg-[#16834A] hover:bg-[#126b3b] text-white p-3 rounded-xl font-bold text-center justify-center transition shadow-lg"
@@ -126,7 +131,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom copyright */}
         <div className="border-t border-gray-800 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-400 gap-4">
-          <p>© {new Date().getFullYear()} Venkat Ambulance Service, Nellore, Andhra Pradesh. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Venky Ambulance Services, Nellore, Andhra Pradesh. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <Link to="/contact-us/" className="hover:text-white transition">Privacy Policy</Link>
             <Link to="/contact-us/" className="hover:text-white transition">Terms of Service</Link>
