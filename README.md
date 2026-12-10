@@ -168,18 +168,29 @@ npm run build      # writes dist/
 
 Because routing happens in the browser, the host must serve `index.html` for
 unknown paths. Otherwise refreshing a page like
-`/ambulance-service-in-tirupati/` returns 404.
+`/ambulance-service-in-tirupati/` returns 404. Only the home page is a real
+file; every other page is built by JavaScript after the page loads.
 
-- **Netlify / Cloudflare Pages** — already handled: `public/_redirects` contains
-  `/*  /index.html  200`, and Vite copies it into `dist/`.
-- **Vercel** — handled: `vercel.json` rewrites every unknown path to
-  `/index.html`. Static files (JS, CSS, `/gallery/*.jpeg`) are still served
-directly, because Vercel checks the filesystem before it applies a rewrite.
-- **GitHub Pages** — needs a copy of `dist/index.html` as `404.html`, or a
-  SPA-friendly host.
-- **cPanel / shared hosting (Apache)** — handled: `public/.htaccess` sends page
-  URLs to `/index.html`. Upload the contents of `dist/` (including `.htaccess`),
-  not the `dist` folder itself.
+**The build has a fallback for every host.** `npm run build` writes
+`dist/404.html` as a copy of `dist/index.html`. A host that cannot find a page
+serves that copy, the app starts, and the router shows the right page. The
+address in the browser bar stays correct.
+
+| Host | What the build gives you | What you do |
+| --- | --- | --- |
+| Vercel | `vercel.json` rewrite | Nothing. Push, or upload `dist/` |
+| Netlify, Cloudflare Pages | `_redirects` (`/*  /index.html  200`) | Nothing. Upload `dist/` |
+| cPanel, Hostinger, Apache | `.htaccess` rewrite | Upload the **contents** of `dist/`, with hidden files shown so `.htaccess` goes too |
+| GitHub Pages, Firebase, Render, S3 + CloudFront, IIS | `404.html` copy of the app | Set the not-found page to `404.html`. GitHub Pages and Firebase do this by default |
+| Any other static host | `404.html` copy of the app | Set `404.html` as the not-found page |
+| A host with no not-found setting and no rewrite rule (rare) | — | Change one line to hash URLs, below |
+
+**If your host gives you no control at all:** change `BrowserRouter` to
+`HashRouter` in `src/App.tsx`. Every page then loads from `/`, so all hosts work
+with no setup. Page URLs become `/#/gallery/`. The cost is weaker search engine
+indexing, so use this only when the table above cannot help.
+
+**nginx:** add `try_files $uri $uri/ /index.html;` inside `location /`.
 
 ---
 
