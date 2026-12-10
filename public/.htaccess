@@ -4,10 +4,12 @@
 RewriteEngine On
 RewriteBase /
 
-# Real files and folders, including /assets/*, /gallery/*.jpeg and /robots.txt
-RewriteCond %{REQUEST_FILENAME} -f [OR]
-RewriteCond %{REQUEST_FILENAME} -d
+# Real files, including /assets/*, /gallery/*.jpeg and /robots.txt
+RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
+
+# Folders are NOT excluded on purpose. /gallery/ is a real folder that holds
+# only photos, so the server answers 403 for it. Let the app handle it.
 
 # Everything else goes to the single page app
 RewriteRule . /index.html [L]
