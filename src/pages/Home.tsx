@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { Phone, MessageSquare, ShieldCheck, Clock, MapPin, CheckCircle2, Ambulance, ArrowRight, Sparkles } from 'lucide-react';
 import { generalFaqs } from '../data/faqs';
 import { intercityRoutesData } from '../data/intercityRoutes';
@@ -180,13 +181,13 @@ export const Home: React.FC = () => {
               </div>
 
               <div className="pt-2">
-                <a
-                  href="/about-us/"
+                <Link
+                  to="/about-us/"
                   className="inline-flex items-center gap-2 bg-[#142B49] hover:bg-[#1a385d] text-white font-bold px-6 py-3.5 rounded-xl transition shadow-lg"
                 >
                   <span>Know More About Us</span>
                   <ArrowRight className="w-4 h-4" />
-                </a>
+                </Link>
               </div>
             </div>
 
@@ -295,13 +296,13 @@ export const Home: React.FC = () => {
                 If you need transportation from Nellore to another city, or from another location to Nellore, contact our team with your journey details. Service availability will be confirmed based on the pickup location, destination and vehicle requirements.
               </p>
               <div className="pt-2">
-                <a
-                  href="/ambulance-service-locations/"
+                <Link
+                  to="/ambulance-service-locations/"
                   className="inline-flex items-center gap-2 bg-[#D92332] hover:bg-[#b51c28] text-white font-bold px-6 py-3.5 rounded-xl transition shadow-lg"
                 >
                   <span>Explore All Service Locations</span>
                   <ArrowRight className="w-4 h-4" />
-                </a>
+                </Link>
               </div>
             </div>
 
@@ -309,14 +310,14 @@ export const Home: React.FC = () => {
               <h3 className="text-2xl font-bold mb-6 text-white">Popular Route Enquiries</h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {popularRoutes.map((route) => (
-                  <a
+                  <Link
                     key={route.urlSlug}
-                    href={`/${route.urlSlug}/`}
+                    to={`/${route.urlSlug}/`}
                     className="flex items-center gap-3 bg-white/5 p-3.5 rounded-xl border border-white/10 hover:bg-white/10 transition"
                   >
                     <MapPin className="w-4 h-4 text-[#D92332] flex-shrink-0" />
                     <span className="text-sm font-semibold text-gray-200">{route.fromCity} to {route.toCity}</span>
-                  </a>
+                  </Link>
                 ))}
               </div>
             </div>
@@ -374,18 +375,18 @@ export const Home: React.FC = () => {
               <div>
                 <h3 className="text-sm font-bold text-[#142B49] mb-3 uppercase tracking-wider">Service Categories</h3>
                 <div className="flex flex-wrap gap-3">
-                  <a
-                    href="/freezer-box-ambulance-service-nellore/"
+                  <Link
+                    to="/freezer-box-ambulance-service-nellore/"
                     className="inline-flex items-center gap-2 bg-gray-50 border border-gray-200 text-[#142B49] font-semibold px-4 py-2.5 rounded-xl text-sm hover:border-[#D92332] transition"
                   >
                     <CheckCircle2 className="w-4 h-4 text-[#16834A]" /> Freezer Box Ambulance Service
-                  </a>
-                  <a
-                    href="/freezer-box-services-nellore/"
+                  </Link>
+                  <Link
+                    to="/freezer-box-services-nellore/"
                     className="inline-flex items-center gap-2 bg-gray-50 border border-gray-200 text-[#142B49] font-semibold px-4 py-2.5 rounded-xl text-sm hover:border-[#D92332] transition"
                   >
                     <CheckCircle2 className="w-4 h-4 text-[#16834A]" /> Freezer Box Service Enquiries
-                  </a>
+                  </Link>
                 </div>
               </div>
 

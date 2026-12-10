@@ -177,14 +177,9 @@ unknown paths. Otherwise refreshing a page like
 directly, because Vercel checks the filesystem before it applies a rewrite.
 - **GitHub Pages** — needs a copy of `dist/index.html` as `404.html`, or a
   SPA-friendly host.
-- **cPanel / shared hosting** — add a `.htaccess` fallback:
-
-  ```apache
-  RewriteEngine On
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.html [L]
-  ```
+- **cPanel / shared hosting (Apache)** — handled: `public/.htaccess` sends page
+  URLs to `/index.html`. Upload the contents of `dist/` (including `.htaccess`),
+  not the `dist` folder itself.
 
 ---
 
