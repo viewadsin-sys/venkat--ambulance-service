@@ -202,8 +202,8 @@ indexing, so use this only when the table above cannot help.
   site.
 - Route pages include `Service` JSON-LD structured data.
 - `public/sitemap.xml` lists all 40 published URLs and `public/robots.txt` points
-to it. Both are written against `https://venkat-ambulance-service.vercel.app`, the
-address the site is live on today. If the site moves to a custom domain, update
+to it. Both are written against `https://venkyambulanceservicesnellore.com`, the
+address the site is meant to be live on. If the site moves to another domain, update
 the `loc` values and the `Sitemap:` line. When adding a city or route to the data files, add its URL to the
 sitemap too.
 - Copy avoids invented prices, distances, travel times and vehicle availability
