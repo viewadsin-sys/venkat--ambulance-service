@@ -45,7 +45,7 @@ export const Header: React.FC = () => {
           </Link>
 
           {/* Center Navigation Links (Desktop Single Line) */}
-          <nav className="hidden lg:flex items-center gap-5">
+          <nav className="hidden xl:flex items-center gap-5 whitespace-nowrap">
             <Link to="/" className="text-sm font-semibold hover:text-[#D92332] transition py-2">
               Home
             </Link>
@@ -110,7 +110,7 @@ export const Header: React.FC = () => {
           </nav>
 
           {/* Right Action Buttons */}
-          <div className="hidden lg:flex items-center gap-3 flex-shrink-0">
+          <div className="hidden xl:flex items-center gap-3 flex-shrink-0">
             <a
               href="https://wa.me/916304935877?text=Hello%20Venky%20Ambulance%20Services,%20I%20need%20booking%20assistance."
               target="_blank"
@@ -128,7 +128,7 @@ export const Header: React.FC = () => {
           </div>
 
           {/* Mobile / Tablet menu buttons */}
-          <div className="flex items-center gap-2 lg:hidden">
+          <div className="flex items-center gap-2 xl:hidden">
             <a
               href="tel:+916304935877"
               className="bg-[#D92332] text-white p-2 rounded-xl flex items-center justify-center shadow"
@@ -149,7 +149,7 @@ export const Header: React.FC = () => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-[#142B49] border-t border-gray-800 px-4 py-6 space-y-3 shadow-2xl animate-in slide-in-from-top duration-300">
+        <div className="xl:hidden bg-[#142B49] border-t border-gray-800 px-4 py-6 space-y-3 shadow-2xl animate-in slide-in-from-top duration-300">
           <Link
             to="/"
             onClick={() => setMobileMenuOpen(false)}
