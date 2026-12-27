@@ -72,6 +72,11 @@ export const BlogPost: React.FC = () => {
 
       <article className="py-12 sm:py-16 bg-white">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <img
+            src={post.image}
+            alt={post.imageAlt}
+            className="w-full h-56 sm:h-96 object-cover rounded-2xl mb-8"
+          />
           {post.blocks.map((block, index) => {
             if (block.type === 'h3') {
               return (

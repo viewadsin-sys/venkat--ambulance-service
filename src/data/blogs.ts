@@ -9,6 +9,8 @@ export interface BlogPost {
   title: string;
   metaTitle: string;
   metaDescription: string;
+  image: string;
+  imageAlt: string;
   excerpt: string;
   date: string;
   tag: string;

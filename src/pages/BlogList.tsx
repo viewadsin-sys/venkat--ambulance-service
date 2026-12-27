@@ -31,8 +31,17 @@ export const BlogList: React.FC = () => {
             {blogPosts.map((post) => (
               <article
                 key={post.slug}
-                className="flex flex-col rounded-2xl border border-gray-200 bg-white shadow-sm hover:shadow-lg transition p-6"
+                className="flex flex-col rounded-2xl border border-gray-200 bg-white shadow-sm hover:shadow-lg transition overflow-hidden"
               >
+                <Link to={`/blog/${post.slug}/`} className="block">
+                  <img
+                    src={post.image}
+                    alt={post.imageAlt}
+                    loading="lazy"
+                    className="w-full h-48 object-cover"
+                  />
+                </Link>
+                <div className="flex flex-col flex-grow p-6">
                 <div className="flex items-center gap-3 text-xs font-semibold mb-3">
                   <span className="bg-red-50 text-[#D92332] px-2.5 py-1 rounded-full uppercase tracking-wider">
                     {post.tag}
@@ -57,6 +66,7 @@ export const BlogList: React.FC = () => {
                   >
                     Read More <ArrowRight className="w-4 h-4" />
                   </Link>
+                </div>
                 </div>
               </article>
             ))}

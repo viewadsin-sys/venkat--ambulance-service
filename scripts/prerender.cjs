@@ -131,6 +131,7 @@ const blogPages = [
     path: `/blog/${post.slug}/`,
     title: post.metaTitle,
     description: post.metaDescription,
+    image: post.image,
   })),
 ];
 
@@ -161,7 +162,7 @@ const escapeHtml = (value) =>
 
 // Replace the home title and description with this page's values.
 // Also set og:title, og:description, og:url and a canonical link.
-function renderPage({ title, description, pathname }) {
+function renderPage({ title, description, pathname, image }) {
   let html = template;
 
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(title)}</title>`);
@@ -185,6 +186,13 @@ function renderPage({ title, description, pathname }) {
     /<link rel="canonical" href="[^"]*" \/>/,
     `<link rel="canonical" href="${SITE_URL}${pathname}" />`
   );
+
+  if (image) {
+    html = html.replace(
+      /<\/head>/,
+      `    <meta property="og:image" content="${SITE_URL}${image}" />\n  </head>`
+    );
+  }
 
   if (!html.includes(`<title>${escapeHtml(title)}</title>`)) {
     console.error(`prerender: title replacement failed for ${pathname}`);
