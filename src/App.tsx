@@ -21,6 +21,8 @@ import { Locations } from './pages/Locations';
 import { AmbulanceAndhraPradesh } from './pages/AmbulanceAndhraPradesh';
 import { CityAmbulance } from './pages/CityAmbulance';
 import { citiesData } from './data/cities';
+import { nearMePages } from './data/nearMePages';
+import { NearMePage } from './pages/NearMePage';
 import { IntercityRoutePage } from './pages/routes/IntercityRoutePage';
 
 /** Gallery strip below the page content on every page, except the gallery page itself. */
@@ -59,6 +61,14 @@ export default function App() {
                 key={city.slug}
                 path={`/ambulance-service-in-${city.slug}/`}
                 element={<CityAmbulance city={city} />}
+              />
+            ))}
+            {/* "Near me" search landing pages */}
+            {nearMePages.map((page) => (
+              <Route
+                key={page.slug}
+                path={`/${page.slug}/`}
+                element={<NearMePage page={page} />}
               />
             ))}
             {/* Intercity route pages use single-segment URLs (/ambulance-from-nellore-to-tirupati/),

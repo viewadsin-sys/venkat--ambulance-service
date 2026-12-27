@@ -256,6 +256,74 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- "Near me" search pages -->
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/ambulance-service-near-me/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/ambulance-near-me-nellore/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/24-hour-ambulance-near-me/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/emergency-ambulance-near-me/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/icu-ambulance-near-me/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/oxygen-ambulance-near-me/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/private-ambulance-near-me/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/patient-transport-near-me/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/outstation-ambulance-near-me/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/freezer-box-ambulance-near-me/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/mini-ambulance-near-me/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Blog pages -->
   <url>
     <loc>https://venkyambulanceservicesnellore.com/blog/</loc>
@@ -331,6 +399,30 @@
   </url>
   <url>
     <loc>https://venkyambulanceservicesnellore.com/blog/omni-eeco-force-tempo-ambulance-nellore/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/blog/ambulance-near-me-guide/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/blog/private-vs-government-ambulance-near-me/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/blog/mini-ambulance-near-me-guide/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/blog/cardiac-ambulance-near-me/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

@@ -112,12 +112,32 @@ const routePages = [...routesSource.matchAll(routePattern)].map((m) => ({
   description: m[3],
 }));
 
+// "Near me" landing pages: slug, image, seoTitle and metaDescription live in src/data/nearMePages.ts.
+const nearMeSource = fs.readFileSync(
+  path.join(root, 'src', 'data', 'nearMePages.ts'),
+  'utf8'
+);
+const nearMePattern =
+  /slug:\s*'([^']+)',\s*image:\s*'([^']+)',\s*seoTitle:\s*'([^']+)',\s*metaDescription:\s*'([^']+)'/g;
+const nearMePages = [...nearMeSource.matchAll(nearMePattern)].map((m) => ({
+  path: `/${m[1]}/`,
+  image: m[2],
+  title: m[3],
+  description: m[4],
+}));
+
 if (cityPages.length !== 10) {
   console.error(`prerender: expected 10 city pages, found ${cityPages.length} in cities.ts`);
   process.exit(1);
 }
 if (routePages.length !== 19) {
   console.error(`prerender: expected 19 route pages, found ${routePages.length} in intercityRoutes.ts`);
+  process.exit(1);
+}
+if (nearMePages.length !== 11) {
+  console.error(
+    `prerender: expected 11 near me pages, found ${nearMePages.length} in nearMePages.ts`
+  );
   process.exit(1);
 }
 
@@ -135,11 +155,12 @@ const blogPages = [
   })),
 ];
 
-const pageMetas = [...staticPages, ...cityPages, ...routePages, ...blogPages];
+const pageMetas = [...staticPages, ...cityPages, ...routePages, ...nearMePages, ...blogPages];
 
-// Fail the build if two pages would share a path or a title.
+// Fail the build if two pages would share a path, a title or a description.
 const seenPaths = new Set(['/']);
 const seenTitles = new Set();
+const seenDescriptions = new Set();
 for (const meta of pageMetas) {
   if (seenPaths.has(meta.path)) {
     console.error(`prerender: duplicate path ${meta.path}`);
@@ -149,8 +170,13 @@ for (const meta of pageMetas) {
     console.error(`prerender: duplicate title "${meta.title}" at ${meta.path}`);
     process.exit(1);
   }
+  if (seenDescriptions.has(meta.description)) {
+    console.error(`prerender: duplicate description at ${meta.path}`);
+    process.exit(1);
+  }
   seenPaths.add(meta.path);
   seenTitles.add(meta.title);
+  seenDescriptions.add(meta.description);
 }
 
 const escapeHtml = (value) =>
@@ -234,6 +260,7 @@ if (missing.length > 0) {
 
 console.log(
   `prerender: wrote ${pageMetas.length} pages ` +
-    `(${staticPages.length} fixed, ${cityPages.length} cities, ${routePages.length} routes, ${blogPages.length} blog); ` +
+    `(${staticPages.length} fixed, ${cityPages.length} cities, ${routePages.length} routes, ` +
+    `${nearMePages.length} near me, ${blogPages.length} blog); ` +
     `all ${sitemapPaths.length} sitemap URLs have an HTML file`
 );

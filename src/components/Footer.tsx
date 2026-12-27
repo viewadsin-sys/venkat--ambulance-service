@@ -90,6 +90,11 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/ambulance-service-near-me/" className="text-sm hover:text-white hover:translate-x-1 transition inline-block">
+                  • Ambulance Near Me
+                </Link>
+              </li>
+              <li>
                 <Link to="/gallery/" className="text-sm hover:text-white hover:translate-x-1 transition inline-block">
                   • Gallery
                 </Link>

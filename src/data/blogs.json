@@ -336,6 +336,113 @@
         { "type": "h3", "text": "Book the right vehicle" },
         { "type": "p", "text": "Call Venky Ambulance Services at 6304935877 for ambulance booking in Nellore. We send the vehicle that matches the patient. We also take enquiries for hospital to hospital transfer and trips to other cities." }
       ]
+    },
+    {
+      "slug": "ambulance-near-me-guide",
+      "title": "Ambulance Near Me: How to Find the Right Vehicle Fast",
+      "metaTitle": "Ambulance Near Me: How to Find the Right Vehicle Fast",
+      "metaDescription": "Looking for an ambulance near you in Nellore? Learn how to find the right vehicle fast, what to ask on the phone, and what to keep ready. Call 6304935877.",
+      "image": "/gallery/omni-ambulance-front-view-nellore.jpeg",
+      "imageAlt": "Front view of a white Maruti Omni ambulance in Nellore",
+      "excerpt": "A simple guide to finding an ambulance near you in Nellore. Learn what to say on the phone and what to keep ready.",
+      "date": "2026-12-27",
+      "tag": "Quick Guide",
+      "readMinutes": 3,
+      "blocks": [
+        { "type": "p", "text": "When you type ambulance near me into your phone, you need one thing: a vehicle at the door, fast. This guide shows you how to find the right ambulance and what to say on the call." },
+        { "type": "h3", "text": "Start with the patient" },
+        { "type": "p", "text": "Before you call, look at the patient. The health problem decides the vehicle. A stable patient may only need a stretcher. A serious patient may need oxygen or a monitor." },
+        { "type": "ul", "items": ["If the person cannot walk or stand, ask for a stretcher vehicle.", "If the person has chest pain or trouble breathing, call 108 first.", "If the patient must lie flat, say so on the call.", "Tell us how many people will travel with the patient."] },
+        { "type": "h3", "text": "Ask these questions" },
+        { "type": "ol", "items": ["Is a vehicle free at my location now?", "What type of ambulance will come?", "What is the full charge, including waiting time?", "When will the driver call me?"] },
+        { "type": "p", "text": "A good service gives clear answers. If the price or the vehicle is not clear, ask again before you confirm." },
+        { "type": "h3", "text": "Keep this ready" },
+        { "type": "ul", "items": ["Your full address with a landmark.", "The patient age and health problem.", "The hospital name and the gate or block.", "ID papers and past reports in one folder."] },
+        { "type": "h3", "text": "Near me means local help" },
+        { "type": "p", "text": "A local team knows the roads and the hospital gates. Venky Ambulance Services is based in Nellore and takes calls 24 hours a day. We take enquiries for Omni, Eeco, Force Tempo, ICU and oxygen support, and freezer box service." },
+        { "type": "h3", "text": "Call for help" },
+        { "type": "p", "text": "Call Venky Ambulance Services at 6304935877 or message us on WhatsApp. Share your pickup point and destination. Our team confirms the nearest available vehicle and the price before the trip starts." }
+      ]
+    },
+    {
+      "slug": "private-vs-government-ambulance-near-me",
+      "title": "Private or Government Ambulance Near Me: What Is the Difference?",
+      "metaTitle": "Private or Government Ambulance Near Me: Know the Difference",
+      "metaDescription": "Private ambulance or government 108 ambulance? Learn the difference, when to call each, and how private booking works in Nellore. Call Venky Ambulance Services.",
+      "image": "/gallery/ambulance-interior-stretcher-night-nellore.jpeg",
+      "imageAlt": "Interior of a Force Tempo ambulance with stretcher rails, seen at night",
+      "excerpt": "Learn the difference between a government 108 ambulance and a private ambulance, and when to call each.",
+      "date": "2026-12-27",
+      "tag": "Choosing Care",
+      "readMinutes": 3,
+      "blocks": [
+        { "type": "p", "text": "When you search for an ambulance near me, you will see both government and private options. Both help patients, but they work in different ways. This post explains the difference in simple words." },
+        { "type": "h3", "text": "The government ambulance" },
+        { "type": "p", "text": "In Andhra Pradesh, 108 is the government emergency ambulance service. It is free and made for sudden emergencies. Call 108 first if the person has chest pain, heavy bleeding, a road accident or trouble breathing." },
+        { "type": "h3", "text": "The private ambulance" },
+        { "type": "p", "text": "A private ambulance is booked by you, usually by phone or WhatsApp. You can pick the vehicle type and the time. Families use it for planned trips, hospital discharge, outstation travel and freezer box service." },
+        { "type": "ul", "items": ["Planned trips such as a scan, dialysis or a follow up visit.", "Hospital to home after discharge.", "Hospital to hospital shifting with a stretcher.", "Long distance trips to another city.", "Dead body transport with a freezer box."] },
+        { "type": "h3", "text": "Why choose a private ambulance?" },
+        { "type": "p", "text": "A private ambulance gives you a direct booking line and a clear price before the trip. You know the vehicle type, the driver details and the time. You can also ask for a specific vehicle if the patient needs more space." },
+        { "type": "h3", "text": "When to call 108" },
+        { "type": "p", "text": "Call 108 if the patient is in danger and needs help now. Do not wait to compare services. You can call a private service after that for shifting, discharge or a long trip." },
+        { "type": "h3", "text": "Questions to ask a private service" },
+        { "type": "ol", "items": ["What type of ambulance will come?", "What is inside the vehicle?", "What is the full charge and what is extra?", "Can a family member travel along?"] },
+        { "type": "h3", "text": "Private ambulance in Nellore" },
+        { "type": "p", "text": "Venky Ambulance Services is a private ambulance service based in Nellore. We take booking enquiries 24 hours a day for Omni, Eeco and Force Tempo ambulances, and for freezer box service. Call 6304935877 to check availability." }
+      ]
+    },
+    {
+      "slug": "mini-ambulance-near-me-guide",
+      "title": "Mini Ambulance Near Me: When a Small Ambulance Is Enough",
+      "metaTitle": "Mini Ambulance Near Me: When a Small Ambulance Is Enough",
+      "metaDescription": "What is a mini ambulance? Learn when an Omni or Eeco ambulance is enough for patient transport and when you need a bigger vehicle. Call Venky Ambulance Services.",
+      "image": "/gallery/omni-ambulance-interior-blue-stretcher-nellore.jpeg",
+      "imageAlt": "Omni ambulance interior with blue stretcher and bench seat",
+      "excerpt": "What is a mini ambulance? Learn when a small Omni or Eeco ambulance is enough and when to ask for a bigger vehicle.",
+      "date": "2026-12-27",
+      "tag": "Our Fleet",
+      "readMinutes": 3,
+      "blocks": [
+        { "type": "p", "text": "A mini ambulance is a small vehicle fitted with a stretcher. It can reach narrow lanes and tight hospital gates. This post explains when a mini ambulance is enough and when you should ask for a bigger one." },
+        { "type": "h3", "text": "What is a mini ambulance?" },
+        { "type": "p", "text": "A mini ambulance is built on a small van such as the Maruti Omni or the Maruti Eeco. It has a stretcher, a seat for an attendant and space for a small bag. It is not the same as an ICU ambulance." },
+        { "type": "h3", "text": "When it is enough" },
+        { "type": "ul", "items": ["A stable patient who must lie down for a short city trip.", "Home to hospital for a scan or a check up.", "Hospital to home after a simple discharge.", "A narrow street where a large van cannot enter.", "One attendant travelling with the patient."] },
+        { "type": "h3", "text": "When to ask for a bigger vehicle" },
+        { "type": "p", "text": "Ask for a Force Tempo or an ICU ambulance if the patient is critical, needs oxygen or a monitor, or if several family members must travel. A long outstation trip is also more comfortable in a larger vehicle." },
+        { "type": "ul", "items": ["Breathlessness or a low oxygen level: ask for oxygen support.", "Critical patient on a monitor: ask for ICU support.", "Long trip to another city: ask for a Force Tempo.", "More than one attendant: ask for a vehicle with more space."] },
+        { "type": "h3", "text": "Ask about the vehicle" },
+        { "type": "p", "text": "Before you book, ask which vehicle will come and what is inside it. Tell us the patient condition and the pickup lane. We will suggest the right size for the trip." },
+        { "type": "h3", "text": "Mini ambulance in Nellore" },
+        { "type": "p", "text": "Venky Ambulance Services takes booking enquiries for Omni and Eeco ambulances in Nellore, 24 hours a day. Call 6304935877 with your pickup point and destination. Our team confirms the nearest available vehicle and a clear price." }
+      ]
+    },
+    {
+      "slug": "cardiac-ambulance-near-me",
+      "title": "Cardiac Ambulance Near Me: What to Do When Chest Pain Starts",
+      "metaTitle": "Cardiac Ambulance Near Me: What to Do for Chest Pain",
+      "metaDescription": "Chest pain needs fast help. Learn the warning signs, what to do while you wait, and how to ask for a cardiac or ICU ambulance in Nellore. Call 6304935877.",
+      "image": "/gallery/force-tempo-mobile-icu-ambulance-night-nellore.jpeg",
+      "imageAlt": "Force Tempo mobile ICU ambulance of Venky Ambulance Services at night in Nellore",
+      "excerpt": "Chest pain needs fast help. Learn the warning signs and what to do while a cardiac ambulance is on the way.",
+      "date": "2026-12-27",
+      "tag": "Heart Care",
+      "readMinutes": 3,
+      "blocks": [
+        { "type": "p", "text": "Chest pain can be the first sign of a heart problem. It is not a time to wait and watch. This post tells you the warning signs and what to do while help comes." },
+        { "type": "h3", "text": "Warning signs" },
+        { "type": "ul", "items": ["Chest pain or heaviness that lasts more than a few minutes.", "Pain that spreads to the arm, neck, jaw or back.", "Sweating with cold skin and nausea.", "Trouble breathing or a fast heartbeat.", "A feeling of fear or fainting."] },
+        { "type": "p", "text": "In women and older people, the signs may be mild. Do not ignore sudden breathlessness or tiredness with chest discomfort." },
+        { "type": "h3", "text": "Call for help at once" },
+        { "type": "p", "text": "Call 108 or the nearest emergency room first. Do not drive the patient yourself. Then call Venky Ambulance Services at 6304935877 to check for a cardiac or ICU ambulance if you need transport to another hospital." },
+        { "type": "h3", "text": "While you wait" },
+        { "type": "ul", "items": ["Make the person sit or lie down and stay calm.", "Loosen tight clothes around the neck and chest.", "Do not give food or water.", "Keep the gate open and clear the path for the stretcher.", "Send someone to the road to guide the driver."] },
+        { "type": "h3", "text": "Ask about the vehicle" },
+        { "type": "p", "text": "A cardiac patient may need oxygen and a monitor on the way. Ask what is inside the ambulance and who will travel with the patient. The exact equipment depends on the vehicle confirmed for your trip." },
+        { "type": "h3", "text": "Cardiac ambulance enquiry in Nellore" },
+        { "type": "p", "text": "Venky Ambulance Services takes 24/7 booking enquiries for ICU, ventilator and cardiac ambulance transport in Nellore and across Andhra Pradesh. Call 6304935877 and share the patient details." }
+      ]
     }
   ]
 }
