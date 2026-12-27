@@ -4,6 +4,15 @@
 RewriteEngine On
 RewriteBase /
 
+# One address only: send www to https://venkyambulanceservicesnellore.com.
+# This stops Google from seeing a www copy and a non-www copy of each page.
+RewriteCond %{HTTP_HOST} ^www\.venkyambulanceservicesnellore\.com$ [NC]
+RewriteRule ^ https://venkyambulanceservicesnellore.com%{REQUEST_URI} [R=301,L,NE]
+
+# /index.html is the home page, so send it to / instead of a second home URL.
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
+RewriteRule ^index\.html$ / [R=301,L]
+
 # Real files, including /assets/*, /gallery/*.jpeg and /robots.txt
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
