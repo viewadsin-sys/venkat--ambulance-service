@@ -130,8 +130,8 @@ if (cityPages.length !== 10) {
   console.error(`prerender: expected 10 city pages, found ${cityPages.length} in cities.ts`);
   process.exit(1);
 }
-if (routePages.length !== 19) {
-  console.error(`prerender: expected 19 route pages, found ${routePages.length} in intercityRoutes.ts`);
+if (routePages.length !== 20) {
+  console.error(`prerender: expected 20 route pages, found ${routePages.length} in intercityRoutes.ts`);
   process.exit(1);
 }
 if (nearMePages.length !== 11) {

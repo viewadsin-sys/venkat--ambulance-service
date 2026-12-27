@@ -912,7 +912,7 @@ export const intercityRoutesData: IntercityRouteData[] = [
     ctaDescription: 'Contact Venky Ambulance Services for booking information.'
   },
 
-  // 19. Nellore -> Hyderabad (no reverse page)
+  // 19. Nellore -> Hyderabad
   {
     fromCity: 'Nellore',
     toCity: 'Hyderabad',
@@ -982,5 +982,84 @@ export const intercityRoutesData: IntercityRouteData[] = [
     ctaHeading: 'Need an Ambulance from Nellore to Hyderabad?',
     ctaDescription:
       'Contact Venky Ambulance Services to enquire about intercity ambulance transportation, available vehicle options and booking arrangements.'
+  },
+
+  // 20. Hyderabad -> Nellore
+  {
+    fromCity: 'Hyderabad',
+    toCity: 'Nellore',
+    urlSlug: 'ambulance-from-hyderabad-to-nellore',
+    seoTitle: 'Ambulance from Hyderabad to Nellore | Venky Ambulance',
+    metaDescription:
+      'Need an ambulance from Hyderabad to Nellore? Venky Ambulance Services takes intercity booking enquiries for patient shifting, discharge trips and freezer box transport. Call 6304935877.',
+    primaryKeyword: 'Ambulance from Hyderabad to Nellore',
+    h1: 'Ambulance Service from Hyderabad to Nellore',
+    heroDescription:
+      'Need to move a patient from Hyderabad to Nellore? Venky Ambulance Services takes intercity ambulance booking enquiries for this route. Share your pickup location in Hyderabad, the drop address in Nellore and the time of travel so our team can check vehicle availability.',
+    sections: [
+      {
+        title: 'Ambulance Booking from Hyderabad to Nellore',
+        paragraphs: [
+          'Hyderabad has many large hospitals, so families from Nellore often go there for treatment and then need a safe ride home. An ambulance from Hyderabad to Nellore is a long highway trip of more than 500 km, so the vehicle and the timing matter.',
+          'Venky Ambulance Services accepts booking enquiries for this route. You can ask about Omni, Eeco, Force Tempo, oxygen support, ICU ambulance and freezer box options. Vehicle availability and charges are confirmed before the trip.'
+        ]
+      },
+      {
+        title: 'Plan Your Hyderabad to Nellore Ambulance Trip',
+        paragraphs: [
+          'Share the hospital name, block and ward where the patient is admitted. Also share the discharge time, the drop address in Nellore and the patient condition. Our team uses these details to suggest a suitable vehicle and an expected arrival time.',
+          'A long trip needs a little planning. Keep the discharge summary, reports, medicines and ID papers in one folder. Ask the hospital for the discharge time in advance so the vehicle can be scheduled.'
+        ],
+        bullets: [
+          'Pickup hospital or address in Hyderabad.',
+          'Drop address in Nellore or a nearby town.',
+          'Patient condition and whether a stretcher is needed.',
+          'Preferred date, discharge time and number of attendants.',
+          'Any oxygen, ventilator or freezer box requirement.'
+        ]
+      },
+      {
+        title: 'Choose the Right Vehicle for the Highway',
+        paragraphs: [
+          'A Force Tempo ambulance is usually preferred for this long route because it has more room for the patient and family attendants. An Eeco is a more economical choice for a stable patient. If the patient is critical and needs oxygen or a monitor, ask for an ICU or ventilator ambulance. For a body transport, ask for a freezer box ambulance.',
+          'Whatever the need, ask what is inside the vehicle and confirm the full charge on the call before the trip starts.'
+        ]
+      },
+      {
+        title: 'Booking Help on Phone and WhatsApp',
+        paragraphs: [
+          'You can call 6304935877 or message us on WhatsApp with the journey details. Our phone line works 24 hours a day. Advance booking helps us confirm a suitable vehicle for the long trip from Hyderabad to Nellore.'
+        ]
+      }
+    ],
+    faqs: [
+      {
+        question: 'Can I book an ambulance from Hyderabad to Nellore?',
+        answer: 'Yes. Venky Ambulance Services takes intercity booking enquiries for this route. Call 6304935877 with your pickup and drop details to check vehicle availability.'
+      },
+      {
+        question: 'How long does an ambulance from Hyderabad to Nellore take?',
+        answer: 'Travel time depends on the pickup point in Hyderabad, traffic, the route and rest stops. Our team shares an expected duration when confirming the booking.'
+      },
+      {
+        question: 'Which ambulance is best for Hyderabad to Nellore?',
+        answer: 'A Force Tempo ambulance is often chosen for this long route because it has more space for attendants. An Eeco is a budget friendly option for a stable patient. ICU, oxygen and freezer box options can also be discussed.'
+      },
+      {
+        question: 'Can a family member travel with the patient?',
+        answer: 'Yes. Attendants can usually travel along. Tell us how many people will come so we can suggest a vehicle with enough space.'
+      },
+      {
+        question: 'How are the charges for this route decided?',
+        answer: 'Charges depend on the vehicle type, the distance and any waiting time. Our team shares a clear quotation on the call before the trip starts.'
+      },
+      {
+        question: 'Can freezer box transport be arranged from Hyderabad to Nellore?',
+        answer: 'Yes. Freezer box ambulance transport for this route can be enquired about, subject to availability confirmation.'
+      }
+    ],
+    ctaHeading: 'Need an Ambulance from Hyderabad to Nellore?',
+    ctaDescription:
+      'Contact Venky Ambulance Services at 6304935877 for 24/7 booking assistance on the Hyderabad to Nellore route.'
   }
 ];
