@@ -256,4 +256,48 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Blog pages -->
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/blog/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/blog/24-hour-ambulance-service-nellore/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/blog/icu-ambulance-nellore/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/blog/oxygen-ambulance-nellore/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/blog/freezer-box-ambulance-nellore/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/blog/ambulance-charges-nellore/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://venkyambulanceservicesnellore.com/blog/ambulance-from-nellore-to-other-cities/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
 </urlset>

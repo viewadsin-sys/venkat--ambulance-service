@@ -45,7 +45,7 @@ export const Header: React.FC = () => {
           </Link>
 
           {/* Center Navigation Links (Desktop Single Line) */}
-          <nav className="hidden lg:flex items-center gap-7">
+          <nav className="hidden lg:flex items-center gap-5">
             <Link to="/" className="text-sm font-semibold hover:text-[#D92332] transition py-2">
               Home
             </Link>
@@ -98,6 +98,10 @@ export const Header: React.FC = () => {
 
             <Link to="/gallery/" className="text-sm font-semibold hover:text-[#D92332] transition py-2">
               Gallery
+            </Link>
+
+            <Link to="/blog/" className="text-sm font-semibold hover:text-[#D92332] transition py-2">
+              Blog
             </Link>
 
             <Link to="/contact-us/" className="text-sm font-semibold hover:text-[#D92332] transition py-2">
@@ -199,6 +203,13 @@ export const Header: React.FC = () => {
             className="block py-2.5 px-3 rounded-lg text-sm font-semibold hover:bg-white/10 transition"
           >
             Gallery
+          </Link>
+          <Link
+            to="/blog/"
+            onClick={() => setMobileMenuOpen(false)}
+            className="block py-2.5 px-3 rounded-lg text-sm font-semibold hover:bg-white/10 transition"
+          >
+            Blog
           </Link>
           <Link
             to="/contact-us/"

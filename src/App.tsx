@@ -10,6 +10,8 @@ import { AboutUs } from './pages/AboutUs';
 import { AmbulanceServices } from './pages/AmbulanceServices';
 import { Contact } from './pages/Contact';
 import { Gallery } from './pages/Gallery';
+import { BlogList } from './pages/BlogList';
+import { BlogPost } from './pages/BlogPost';
 import { OmniAmbulance } from './pages/OmniAmbulance';
 import { EecoAmbulance } from './pages/EecoAmbulance';
 import { ForceTempoAmbulance } from './pages/ForceTempoAmbulance';
@@ -39,6 +41,8 @@ export default function App() {
             <Route path="/ambulance-services/" element={<AmbulanceServices />} />
             <Route path="/contact-us/" element={<Contact />} />
             <Route path="/gallery/" element={<Gallery />} />
+            <Route path="/blog/" element={<BlogList />} />
+            <Route path="/blog/:slug/" element={<BlogPost />} />
             
             {/* Dedicated Service Landing Pages */}
             <Route path="/omni-ambulance-service-nellore/" element={<OmniAmbulance />} />

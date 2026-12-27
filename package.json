@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/build.cjs",
+    "build": "vite build && node scripts/prerender.cjs && node scripts/build.cjs",
     "start": "vite preview --host",
     "preview": "vite preview",
     "clean": "rm -rf dist build server.js",
